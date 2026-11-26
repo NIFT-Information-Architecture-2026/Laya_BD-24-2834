@@ -240,11 +240,19 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 4. **"Tear a Page from My Diary" (Quarantined Keepsake Sharing for Friends):**
    Simulates physically tearing a perforated note with spiral teeth out of your journal to share with a close friend or family member on WhatsApp or Instagram. Thanks to cryptographic privacy quarantine, only the torn note is exported, while the rest of your private encrypted diary remains 100% locked.
 
-5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Privacy Nudges:**
-   A dedicated sacred board to write your life aspirations. Manifestation requires real action, not just passive daydreaming. The app periodically sends caring, subtle, and **disguised motivational check-ins** inspired by Zomato's conversational tone (e.g., *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*). Bystanders looking at your phone see only an inspiring quote; only you know its secret link to your manifestation!
+5. **Action-Driven Manifestation Board with "Friend Checking In" Coded Nudges (Zomato-Style):**
+   A dedicated sacred board to write your life aspirations. Manifestation requires real action, not just passive daydreaming. The app periodically sends caring, intimate check-ins that feel like **a trusted best friend texting to ask how you are**. Inspired by Zomato's conversational notifications (e.g., *"what you eat for breakfast... matters. so does what you believe in! ✨"*), these nudges are disguised for 100% lock-screen privacy:
+   * *"hey... just checking in. did today treat you gently? don't forget that dream you promised yourself 🤍"*
+   * *"what you eat for breakfast matters... so does what you believe in! take 15 minutes today ✨"*
+   * *"the universe heard your manifestation, but you've gotta make the moves today! grab your coffee ☕"*
+   * *"quick question before you sleep... did today look like the life you're manifesting, or are we resetting tomorrow? 🌙"*
+   Bystanders looking at your phone only see a sweet, caring message from a friend; only YOU know its secret connection to your manifestation, motivating you to take action!
 
-6. **Smart Memory Calendar & 1-Year Milestone Anniversaries (The "Housewarming" Loop):**
-   Special days spoken or tagged in your entries (such as *"Today was our housewarming!"*) are automatically cataloged as calendar milestones. Exactly 365 days later, the app nudges you: *"Remember 1 year ago today? It's your one-year housewarming ✨"*, celebrating personal growth and happy memories over time.
+6. **Smart Memory Calendar & Multi-Year Milestone Anniversaries ("A Friend Who Never Forgets"):**
+   Special days spoken or tagged in your entries (such as *"Today was our housewarming!"* or *"First day at NIFT"*) are automatically cataloged as calendar milestones. Exactly one year or two years later, the app texts you like a close friend who remembered your big day:
+   * *"hey, guess what today is? exactly 1 year ago was your Housewarming Day! so proud of how far you've come 🏡✨"*
+   * *"wait, can you believe it's been two years since your big jury presentation? look at how much you've grown since then 🥹"*
+   * *"365 days ago, you recorded your first day here. just a little reminder from your journal: you're doing amazing 🤍"*
 
 7. **Starred Audio Memory Time-Capsule (Relistening to Past Days):**
    Preserves raw voice recordings alongside transcribed text. Users who love relistening to voice notes (re-experiencing their tone, laughter, and emotional atmosphere) can star (🌟) their voice notes and replay them anytime directly on the page or through the audio filter.

@@ -122,13 +122,14 @@
   ];
 
   const ZOMATO_WHISPERS = [
-    "Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦",
-    "The universe heard your manifestation, but you've gotta make the moves today! Grab your coffee ☕",
-    "Quick question before you sleep... did today look like the life you've been manifesting, or are we hitting reset tomorrow morning? 🌙",
-    "A gentle reminder from your future self: dreams don't work unless you do. What's one tiny thing you can finish right now? ✨",
-    "Just checking in on you. That goal you wrote down? It hasn't forgotten you either. Show up for it today 🌱",
-    "🏡 Memory Milestone: Remember 1 year ago today? It's your one-year Housewarming Day! Take a moment to look back at how far you've come ✨",
-    "Some voice notes from last month are waiting for you tonight... Want to listen back and relive how that day felt? 🎧"
+    "what you eat for breakfast... matters. so does what you believe in! ✨",
+    "hey... just checking in on you. did today treat you gently? don't forget that dream you promised yourself 🤍",
+    "hey, guess what today is? exactly 1 year ago was your Housewarming Day! so proud of how far you've come 🏡✨",
+    "how was your day, really? if nobody told you today: you're doing better than you think. sleep peacefully 🌙",
+    "wait, can you believe it's been two years since your big jury presentation? look at how much you've grown 🥹",
+    "eating on time matters... so does taking 15 minutes for what you believe in! grab your coffee ☕",
+    "the universe heard your manifestation, but you've gotta make the moves today! let's do this ✦",
+    "some voice notes from last month are waiting for you tonight... want to listen back and relive how that day felt? 🎧"
   ];
 
   /* ==========================================================================
