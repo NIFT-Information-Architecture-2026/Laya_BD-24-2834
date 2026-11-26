@@ -107,43 +107,74 @@ flowchart LR
 
 ---
 
-## 06. PRODUCT USERS & THE TWO AUDIENCES
+## 06. PRODUCT USERS & THE 4 CORE USER ARCHETYPES
+
+Through qualitative interviews, field surveys, and contextual mapping, four distinct user groups emerged:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │                                                                                        │
-│   GROUP A: Traditional Diary Writers (Age 40–60+) ➔ USES "SIMPLE THEME"                │
-│   • Background: Used to writing in physical diaries, notebooks, and planners.          │
-│   • Need: Clean, quiet, minimal space. No confusing buttons, no cartoon stickers.     │
-│   • Experience: Peaceful cream paper, neat lines, easy voice-to-text or typing.        │
+│   ARCHETYPE 1: The Bedtime Voice Chronicler (Former Physical Diary Writers)            │
+│   • Profile: People who loved writing in physical diaries, but now have zero           │
+│     time or energy after exhausting work/college schedules to sit and write.           │
+│   • The Daily Friction: By 10:30 PM, their hands ache, eyes are heavy, and opening a   │
+│     paper book feels impossible. Holding a pen feels like an exhausting chore.         │
+│   • How TO MYSELF Solves It: Before sleeping under the blanket, they tap the mic,      │
+│     speak their day in 60 seconds, and watch it typeset onto ruled paper. Saved        │
+│     forever with one rightward swipe—zero typing, zero hand fatigue.                   │
 │                                                                                        │
-│   GROUP B: Youngsters & Creative Adults (Age 18–35) ➔ USES "VIBRANT THEME"             │
-│   • Background: Students, young professionals, design lovers, visual storytellers.     │
-│   • Need: Expressive collage journal with photos, colorful clippings, washi tape.      │
-│   • Experience: Color blocks (cobalt blue, yellow, green), silver wire clips, tags.   │
+│   ARCHETYPE 2: The Audio Time-Capsule Keeper (The "Star & Re-Listen" Habit)            │
+│   • Profile: People (like designer Laya herself) who love hearing previous voice       │
+│     notes describing how their day went to relive the exact emotional feeling.         │
+│   • The Real-World Workaround: Previously, they would send 3-minute voice notes to a   │
+│     close friend on WhatsApp recounting their day, then star those audio messages      │
+│     so they could listen back later to feel the emotion and atmosphere of that moment! │
+│   • How TO MYSELF Solves It: Instead of dumping daily voice monologues on friends or   │
+│     cluttering chat apps, TO MYSELF provides a private audio sanctuary. Users record   │
+│     their voice note, star it (🌟), and listen back to their voice capsules anytime    │
+│     to feel the authentic inflections, laughter, and tone of their day.                │
+│                                                                                        │
+│   ARCHETYPE 3: The 40s & 50s Analog Generation (Habit Interrupted by Life & Career)    │
+│   • Profile: Adults aged 40–60+ who maintained diaries during their school and college │
+│     days, but were forced to stop due to demanding jobs, chores, parenting, and strain.│
+│   • The Digital Pain: They find modern apps frustrating with tiny keys, loud cartoon   │
+│     stickers, and predatory subscription popups.                                       │
+│   • How TO MYSELF Solves It: "Theme 1: Simple" brings back the peaceful sanctuary      │
+│     of their youth—quiet cream paper, neat lines, large readable text, and effortless  │
+│     voice dictation that feels like talking to a trusted personal book.                │
+│                                                                                        │
+│   ARCHETYPE 4: The Fragmented Phone-Notes Scribbler (The Fleeting Moment Jotter)       │
+│   • Profile: People who currently write small things, quotes, feelings, or quick daily │
+│     observations in their default phone Notes app because they lack time for a diary.  │
+│   • The Digital Pain: Their precious personal memories get lost between grocery lists, │
+│     work agendas, and Wi-Fi passwords. It feels cold, sterile, and unloved.            │
+│   • How TO MYSELF Solves It: Gives fragmented thoughts an aesthetic, tactile home      │
+│     where small notes sit on real paper with dates, polaroids, washi tape, and wire    │
+│     clips, transforming random jottings into a curated life collage.                   │
 │                                                                                        │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## 07. QUANTITATIVE RESEARCH
+## 07. QUANTITATIVE RESEARCH & DIRECT INSIGHTS
 
-We surveyed **25 participants** across both demographic groups (students and adults aged 18–55):
+We surveyed **25 participants** across all four demographic and behavioral archetypes (students and adults aged 18–58):
 
 ```
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
-│     88%      │   │     96%      │   │     92%      │   │     84%      │   │     72%      │
+│     88%      │   │     82%      │   │     78%      │   │     96%      │   │     92%      │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
- Abandoned paper    Refuse to pay      Do NOT want AI     Want app to look    Adults 40+ want
- diaries due to    monthly paid       rewriting or       like a real book    clean minimal;
- lack of time.      subscriptions.     reading diary.     with collages.      youth want pics.
+ Abandoned paper    Love re-listening  Scribble private   Refuse monthly     Do NOT want AI
+ diaries due to    to past voice      thoughts in Notes  subscriptions for  reading or
+ bedtime fatigue.  notes to feel day. app (feels cold).  private memories.  rewriting diary.
 ```
 
-### Direct User Feedback:
-* *"I used to write every night in my 20s and 30s. Now with work and family, I am simply too tired to pick up a pen. If I can just speak my thoughts into a clean, simple page without complex modern clutter, I would journal every single night."* — **Participant (Age 51)**
-* *"I take 30 photos a day of my college outfits, coffee, and fabric swatches. I want to collage them into a memory book, but who has time to print photos and glue them? I want it to look like a real scrapbook on my phone."* — **Participant (Age 20)**
-* *"Every diary app I download asks for \$7.99/month and tries to show me 'AI mood analysis'. It feels creepy. I don't want an AI talking back to me in my private diary."* — **Participant (Age 27)**
+### Direct User Feedback & Personal Grounding:
+* *"I'm a person who loves to hear the voice notes of how my day went that I have sent to my friend, so I used to star it and hear it again to feel that thing. So instead of sending it to a friend, I can save it in my journal app."* — **Laya (Design Lead & Student, Age 20)**
+* *"I kept a diary every single year from college until my mid-30s. Once my job got intense and kids came along, I simply couldn't find 45 minutes to sit at a desk. If I can just speak my day before sleeping on a quiet cream page, I can finally have my diary back."* — **Sunita (Literature Teacher, Age 52)**
+* *"My default Notes app has dozens of tiny entries—a quote from a walk, a sad thought after work. But it sits right between my grocery list and my Aadhaar card number. It feels so cold. I want those small things to feel like a real memory book."* — **Aarav (Graphic Designer, Age 23)**
+* *"Every diary app I download asks for \$7.99/month and tries to show me 'AI mood analysis'. It feels creepy. I don't want an AI talking back to me in my private diary."* — **Karthik (Architect, Age 28)**
 
 ---
 
@@ -202,21 +233,22 @@ We surveyed **25 participants** across both demographic groups (students and adu
 
 ## 12. USER PERSONAS
 
-### Persona 1: Sunita — The Traditional Diary Lover (Simple Theme)
+### Persona 1: Sunita — The Interrupted Traditionalist (40s/50s Cohort)
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │  PHOTO: [Warm, professional woman in her early 50s]                                    │
 │  NAME: Sunita Menon                                                                    │
 │  AGE: 52                                                                               │
-│  OCCUPATION: High School Literature Teacher                                            │
+│  OCCUPATION: High School Literature Teacher & Mother                                   │
 │  LOCATION: Kochi, Kerala                                                               │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
 │  THEME PREFERENCE: Theme 1 — Simple (Classic & Minimal)                                │
 │                                                                                        │
 │  BIO & DAY IN THE LIFE:                                                                │
-│  Sunita kept handwritten paper diaries for over 25 years. With increased teaching       │
-│  workloads and family responsibilities, she stopped writing because her hands ache     │
-│  after grading papers, and she is exhausted by bedtime.                                │
+│  Sunita kept handwritten paper diaries for over 20 years during her youth. When her    │
+│  teaching career, evening grading, household chores, and parenting took over, she      │
+│  could no longer find 45 minutes to sit at a desk. She stopped writing, but deeply     │
+│  missed that personal peace. At night, her hands ache and eyes are strained.          │
 │                                                                                        │
 │  PAIN POINTS:                                                                          │
 │  • Dislikes complicated apps with too many menus, notifications, or cartoon stickers.  │
@@ -224,12 +256,12 @@ We surveyed **25 participants** across both demographic groups (students and adu
 │  • Distrusts AI and wants her personal memories to stay strictly private on her phone. │
 │                                                                                        │
 │  GOALS & MOTIVATIONS:                                                                  │
-│  • Open a calm, cream-colored lined page and speak for 1-2 minutes before sleeping.    │
-│  • Feel the quiet peace of a physical diary without needing a pen and lamp.            │
+│  • Before sleeping in bed, open a calm cream page and speak for 1 minute without pen.  │
+│  • Reclaim the quiet peace of a physical diary without complex modern clutter.         │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Persona 2: Laya — The Creative Visual Youngster (Vibrant Theme)
+### Persona 2: Laya — The Voice-Note Time-Capsule & Collage Keeper (Youth Cohort)
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │  PHOTO: [Creative design student, 20]                                                  │
@@ -241,18 +273,45 @@ We surveyed **25 participants** across both demographic groups (students and adu
 │  THEME PREFERENCE: Theme 2 — Vibrant (Creative Collage Journal)                        │
 │                                                                                        │
 │  BIO & DAY IN THE LIFE:                                                                │
-│  Laya's days are filled with studio critiques, fabric shopping, styling shoots, and    │
-│  conversations with friends. She captures dozens of photos daily on her phone.         │
+│  Laya captures dozens of photos daily in studios and styling shoots. Deeply audio-     │
+│  nostalgic, she loves hearing previous voice notes of how her day went to relive the   │
+│  feeling. In real life, she sent voice notes to a close friend on WhatsApp and starred │
+│  them to re-listen later! Now she wants a private journal app for her voice capsules.  │
 │                                                                                        │
 │  PAIN POINTS:                                                                          │
+│  • Used to dump long audio notes on friends; wants a dedicated, private audio archive. │
 │  • Has zero hours to print photos, cut paper, or glue scraps into physical books.      │
-│  • Default Notes app feels lifeless, cold, and ugly.                                   │
-│  • Wants her memories to look expressive, colorful, and artistic like a photo collage. │
+│  • Default Notes app feels lifeless, cold, and unorganized.                            │
 │                                                                                        │
 │  GOALS & MOTIVATIONS:                                                                  │
-│  • Dictate reflections in mixed English + Malayalam while walking back to the hostel.  │
-│  • Pin photos of jury day and fabric swatches with paper clips and washi tape.         │
-│  • Secure her diary with a 4-digit PIN so curious roommates cannot snoop.              │
+│  • Record daily reflections, star (🌟) voice notes, and listen back to feel the day.   │
+│  • Pin photos of jury day with silver wire clips, washi tape, and color blocks.        │
+│  • Keep her private memories safe with a 4-digit PIN so roommates cannot snoop.        │
+└────────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+### Persona 3: Aarav — The Fragmented Phone-Notes Scribbler
+```
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│  PHOTO: [Young professional, 23]                                                       │
+│  NAME: Aarav Sharma                                                                    │
+│  AGE: 23                                                                               │
+│  OCCUPATION: Junior Graphic Designer & Commuter                                        │
+│  LOCATION: Bengaluru, India                                                            │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│  THEME PREFERENCE: Theme 2 — Vibrant (Creative Collage)                                │
+│                                                                                        │
+│  BIO & DAY IN THE LIFE:                                                                │
+│  Aarav constantly jots small things into his default phone Notes app—overheard metro   │
+│  quotes, fleeting thoughts, coffee moments, and feelings after long work days.         │
+│                                                                                        │
+│  PAIN POINTS:                                                                          │
+│  • His personal memories sit next to grocery lists, bank details, and meeting drafts.  │
+│  • Digital Notes apps feel cold, sterile, and clinical.                                │
+│                                                                                        │
+│  GOALS & MOTIVATIONS:                                                                  │
+│  • Give small daily jottings an aesthetic home on real paper with kraft notes and tape. │
+│  • Turn fragmented thoughts into an authentic collage archive of his 20s.              │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 

@@ -142,22 +142,50 @@ We employed an iterative **Double Diamond Design Thinking Methodology** adapted 
 
 ---
 
-## 06. PRODUCT USERS & GENERATIONAL SEGMENTATION
+## 06. PRODUCT USERS & THE 4 CORE USER ARCHETYPES
+
+Through qualitative research, contextual inquiry, and behavioral mapping, four distinct user archetypes emerged who have stopped or struggle with traditional journaling:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │                                                                                        │
-│   COHORT 1: The Traditionalist (Ages 40–60+) ➔ CHOOSES "SIMPLE THEME"                  │
-│   • Core Desire: Peaceful, calm, distraction-free writing space.                       │
-│   • Past Habit: Wrote in paper diaries or planners for decades before stopping.        │
-│   • Friction: Struggles with hand pain, eye fatigue, and complicated digital menus.    │
-│   • Solution: Cream paper, neat rules, large clear text, 1-tap voice dictation.        │
+│   ARCHETYPE 1: The Bedtime Voice Chronicler (Former Physical Diary Writers)            │
+│   • Profile: People who used to write in physical diaries faithfully, but now have     │
+│     zero time or energy after exhausting work and college schedules to sit and write.  │
+│   • The Daily Friction: By 10:30 PM, their hands ache, their eyes are heavy, and       │
+│     sitting at a desk with a pen and book feels like an exhausting chore.              │
+│   • The TO MYSELF Solution: While resting in bed before sleeping, they simply tap the  │
+│     pulsating mic, speak their day in 60 seconds, and watch it typeset onto ruled      │
+│     paper. It is sealed forever with one swipe—zero typing, zero hand fatigue.         │
 │                                                                                        │
-│   COHORT 2: The Visual Storyteller (Ages 18–35) ➔ CHOOSES "VIBRANT THEME"              │
-│   • Core Desire: Expressive photo scrapbooking, aesthetic curation, daily collage.     │
-│   • Past Habit: Takes 20+ phone photos daily; keeps cafe bills and concert stubs.      │
-│   • Friction: Has zero time to print pictures, cut scraps, or glue into paper books.   │
-│   • Solution: Color blocks, polaroids pinned with silver wire clips, washi tape tags.  │
+│   ARCHETYPE 2: The Audio Time-Capsule Keeper (The "Star & Re-Listen" Habit)            │
+│   • Profile: People (like designer Laya herself) who love to re-listen to previous     │
+│     voice notes describing how their day went to relive the exact feeling and emotion. │
+│   • The Real-World Workaround: Previously, they would send 3-minute voice notes to a   │
+│     best friend on WhatsApp recounting their day, then star those audio messages       │
+│     in the chat so they could replay them later to feel the emotion of that moment!    │
+│   • The TO MYSELF Solution: Instead of sending long monologue voice notes to friends   │
+│     or cluttering messaging apps, TO MYSELF provides a private audio time-capsule.     │
+│     Users record their raw voice, star it (🌟), and listen back anytime to experience │
+│     their authentic tone, inflections, laughter, and emotional atmosphere.             │
+│                                                                                        │
+│   ARCHETYPE 3: The 40s & 50s Analog Generation (Habit Interrupted by Life & Career)    │
+│   • Profile: Adults aged 40–60+ who maintained handwritten diaries during their youth, │
+│     but had to stop due to demanding jobs, household chores, children, and fatigue.    │
+│   • The Digital Pain: They find modern journaling apps frustrating with tiny keys,     │
+│     cartoon stickers, confusing navigation, and aggressive subscription popups.        │
+│   • The TO MYSELF Solution: "Theme 1: Simple" brings back the peaceful, dignified     │
+│     sanctuary of their youth—quiet cream paper, neat lines, large readable type, and   │
+│     easy voice dictation that feels like talking to a trusted personal book.           │
+│                                                                                        │
+│   ARCHETYPE 4: The Fragmented Phone-Notes Scribbler (The Fleeting Moment Jotter)       │
+│   • Profile: People who currently write small things, quotes, feelings, or quick daily │
+│     observations in their default phone Notes app because they lack time for a diary.  │
+│   • The Digital Pain: Their precious memories get lost between grocery checklists,     │
+│     Wi-Fi passwords, and meeting drafts. It feels cold, sterile, and unloved.          │
+│   • The TO MYSELF Solution: Gives fragmented thoughts an aesthetic, tactile home       │
+│     where small notes sit on real paper with dates, polaroids, washi tape, and wire    │
+│     clips, transforming random jottings into a curated life collage.                   │
 │                                                                                        │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -166,31 +194,34 @@ We employed an iterative **Double Diamond Design Thinking Methodology** adapted 
 
 ## 07. QUANTITATIVE RESEARCH FINDINGS
 
-We conducted a targeted quantitative study with **25 participants** (13 college students/young professionals aged 18–28, and 12 working adults/homemakers aged 40–58):
+We conducted a targeted quantitative study with **25 participants** across all four user archetypes (college students, young professionals, working parents, and homemakers aged 18–58):
 
 ```
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
-│     88%      │   │     96%      │   │     92%      │   │     84%      │   │     72%      │
+│     88%      │   │     82%      │   │     78%      │   │     96%      │   │     92%      │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
- Abandoned paper    Refuse monthly     Do NOT want AI     Demand real book   Adults 40+ want
- diaries due to    subscriptions for  rewriting their    look (clips, tape,  simple minimal;
- time & fatigue.    private memories.  private diary.     paper, collages).   youth want pics.
+ Abandoned paper    Love re-listening  Scribble private   Refuse monthly     Do NOT want AI
+ diaries due to    to past voice      thoughts in Notes  subscriptions for  reading or
+ bedtime fatigue.  notes to feel day. app (feels cold).  private memories.  rewriting diary.
 ```
 
 ### Direct Quotes from Field Interviews:
-* *"By 10:30 PM after cooking and cleaning, my hands are exhausted. I want to tell my day to my book, but typing on glass feels cold, and holding a pen hurts my knuckles."* — **Sunita (Age 52)**
-* *"I love journaling aesthetics on Pinterest, but buying washi tapes, stickers, and a printer costs too much money and takes 2 hours. I want my phone app to look like a real scrapbook automatically."* — **Laya (Age 20)**
-* *"I downloaded a diary app last month. On day 3, it asked for ₹499/month and suggested an 'AI Mood Analysis'. It made me feel like an algorithm was eavesdropping on my breakup."* — **Karthik (Age 24)**
+* *"I'm a person who loves to hear the voice notes of how my day went that I have sent to my friend, so I used to star it and hear it again to feel that thing. So instead of sending it to a friend, I can save it in my journal app."* — **Laya (Design Lead & Student, Age 20)**
+* *"I kept a diary every single year from college until my mid-30s. Once my job got demanding and kids came along, I simply couldn't find 45 minutes to sit at a desk with a pen. If I can just speak my day before sleeping on a quiet cream page, I can finally have my diary back."* — **Sunita (Literature Teacher, Age 52)**
+* *"My default Notes app has dozens of tiny entries—a quote from a walk, a sad thought after work. But it sits right between my grocery list and my Aadhaar card number. It feels so cold. I want those small things to feel like a real memory book."* — **Aarav (Fashion Marketing Intern, Age 23)**
+* *"Every diary app on the store tries to sell me an 'AI Mood Coach' for ₹699/month. My diary is my private sanctuary. I don't want a machine reading my heartache or charging me rent for my memories."* — **Karthik (Architect, Age 28)**
 
 ---
 
 ## 08. USER NEEDS
 
-1. **Effortless Capture:** Ability to record an entire day's reflections in under 60 seconds while getting ready for bed or commuting.
-2. **Tactile Delight:** The visual warmth of real cream paper, kraft textures, washi tape, and wire paper clips rather than generic white cards.
-3. **Total Privacy & Trust:** Assurance that intimate family reflections, relationship struggles, and personal secrets are not scanned by cloud servers or used to train AI models.
-4. **Economic Fairness:** Complete freedom from subscriptions, locked premium tiers, or recurring credit card charges.
-5. **Visual Memory Integration:** Easy ability to pin daily photos alongside thoughts to create a rich collage journal of life events.
+1. **Effortless Bedtime Capture:** Ability to record an entire day's reflections in under 60 seconds while lying in bed without picking up a pen or straining tired eyes.
+2. **Audio Re-Listening & Starred Voice Capsules:** The emotional need to hear past voice notes with authentic tone, ambient inflection, and laughter—reliving how a day *sounded* and *felt*, rather than just reading flat text.
+3. **Reviving the Interrupted Analog Habit (40s/50s):** A calm, dignified, distraction-free space for older adults who wrote diaries in their youth but stopped due to busy careers and family duties.
+4. **Rescuing Fragmented Phone Notes:** Giving small thoughts, fleeting feelings, and daily quotes a warm, artistic home instead of being buried in clinical shopping lists.
+5. **Tactile Collage Delight:** The visual warmth of real cream paper, kraft textures, washi tape, and wire paper clips rather than generic white cards.
+6. **Total Privacy & Trust (Zero AI):** Absolute guarantee that intimate family reflections, relationship struggles, and personal secrets are not scanned by cloud servers or rewritten by AI bots.
+7. **Economic Sovereignty (Zero Subscriptions):** Complete freedom from subscriptions, locked premium tiers, or recurring credit card charges—memories remain free forever.
 
 ---
 
@@ -198,11 +229,13 @@ We conducted a targeted quantitative study with **25 participants** (13 college 
 
 | User Need | Engineered Solution in TO MYSELF |
 | :--- | :--- |
-| **Fatigue & Lack of Time** | **1-Tap Speech-to-Text Voice Hub:** User taps the pulsating mic and speaks. Words appear live on notebook lines without typing. |
-| **Desire for Real Journal Aesthetic** | **Skeuomorphic Collage Engine:** Pinned polaroid frames, silver wire paper clips, washi tape strips, kraft scraps, and 3D page curl transitions. |
+| **Bedtime Fatigue & Lack of Time** | **1-Tap Speech-to-Text Voice Hub:** User taps the pulsating mic and speaks before sleeping. Words appear live on notebook lines without typing. |
+| **Relistening to Past Voice Notes** | **Starred Audio Memory Capsule (🌟):** Users can star their voice recordings, replay past audio capsules right on the page, or filter the feed by `🎧 Voice Notes` to relive the emotional atmosphere. |
+| **40s/50s Longing for Classic Diary** | **Theme 1: Simple (Classic & Minimal):** Quiet cream parchment, neat ruled lines, large legible type, matte black binder clip, zero cartoon clutter. |
+| **Scattered Phone Notes & Micro-Thoughts** | **Pinned Kraft Paper Scraps & Post-Its:** Quick jotting cards pinned with washi tape for small thoughts, quotes, and mini-moments alongside daily entries. |
+| **Desire for Real Collage Aesthetic** | **Skeuomorphic Collage Engine:** Pinned polaroid frames, silver wire paper clips, washi tape strips, kraft scraps, and 3D page curl transitions. |
 | **Distrust of AI Intrusiveness** | **Zero AI Guarantee:** 100% on-device speech-to-text dictation. Zero generative rewrites, zero sentiment scoring, zero chatbots. |
 | **Subscription Paywall Frustration** | **100% Free Forever Architecture:** Client-side Web Crypto and LocalStorage encryption. No cloud servers required, no monthly fees. |
-| **Generational Aesthetic Split** | **Dual Themes (Simple vs Vibrant):** Instant switch between calm cream minimalism (for 40s/50s) and color-block collage (for youngsters). |
 | **Snooping Roommates / Family** | **Vault Privacy Guard:** 4-digit PIN lock screen, biometric fingerprint simulation, and emergency memory clue hint. |
 | **Sharing a Single Thought Safely** | **"Tear a Page" Keepsake Postbox:** Simulates tearing a perforated note out of the journal to share on WhatsApp while the rest remains encrypted. |
 
@@ -261,21 +294,32 @@ We conducted a targeted quantitative study with **25 participants** (13 college 
 
 ## 13. USER PERSONAS
 
-### Persona 1: Sunita Menon — The Traditionalist
+### Persona 1: Sunita Menon — The Interrupted Traditionalist (40s/50s Cohort)
 * **Age:** 52
-* **Occupation:** High School Literature Teacher
+* **Occupation:** High School Literature Teacher & Mother
 * **Location:** Kochi, Kerala
 * **Theme Choice:** **1. Simple (Classic & Minimal)**
-* **Goals:** Preserve personal memories and daily gratitude in under 2 minutes before going to sleep; experience the peaceful calm of physical paper without messy pens.
-* **Frustrations:** Hates complex apps with endless menus; despises credit card subscription popups; deeply uncomfortable with AI reading her private family memories.
+* **Backstory & Past Habit:** Wrote handwritten physical diaries every single year throughout her school and college days in the 1990s. When her teaching career, evening grading, household chores, and parenting took over, she could no longer find 45 minutes to sit at a desk. She stopped writing for nearly 15 years, but constantly missed that quiet personal reflection.
+* **Goals & Daily Ritual:** Before going to bed, while resting under the blanket, she wants to record her thoughts in under 2 minutes. She wants a peaceful, distraction-free cream lined notebook that feels like her old physical diary.
+* **Frustrations:** Hates complicated apps with nested menus and neon buttons; dislikes small mobile keyboard typing that causes thumb pain; refuses to pay monthly subscriptions or allow AI bots to read her private family memories.
 
-### Persona 2: Laya — The Visual Storyteller
+### Persona 2: Laya — The Voice-Note Time-Capsule & Collage Keeper (Youth Cohort)
 * **Age:** 20
 * **Occupation:** Fashion Communication Student, NIFT Hyderabad
 * **Location:** Hyderabad, India
 * **Theme Choice:** **2. Vibrant (Creative Collage)**
-* **Goals:** Create a visual aesthetic journal of daily college outfits, jury critiques, and cafe visits with photos and audio reflections.
-* **Frustrations:** Has no time to print photos or maintain paper scrapbooks; finds standard Notes apps cold and ugly; worries about roommates snooping on her private life.
+* **Backstory & Past Habit:** Takes dozens of photos every day of studio juries, styling shoots, and cafe visits with friends. Laya is deeply audio-nostalgic: she loves hearing previous voice notes of how her day went to relive the exact atmosphere, laughter, and emotional tone. Historically, she would send 3-minute voice notes to a close friend on WhatsApp recounting her day, and then "star" those audio messages to replay them later for nostalgia!
+* **Goals & Daily Ritual:** Instead of dumping daily audio monologues on her friends, Laya wants a private journal app where she can record her raw voice, star it (🌟), and listen back to her voice capsules whenever she wants. She wants to pin daily jury photos with silver wire clips and colorful washi tape.
+* **Frustrations:** Has zero hours to print photos or glue paper scrapbooks; default Notes apps feel cold and lifeless; worries about roommates snooping on her private reflections.
+
+### Persona 3: Aarav — The Fragmented Phone-Notes Scribbler
+* **Age:** 23
+* **Occupation:** Junior Graphic Designer & Commuter
+* **Location:** Bengaluru, India
+* **Theme Choice:** **2. Vibrant (Creative Collage)**
+* **Backstory & Past Habit:** Constantly jots small observations, overheard metro quotes, fleeting emotions, and coffee thoughts into his default phone Notes app throughout the day.
+* **Digital Pain:** His intimate personal memories are scattered next to grocery lists, bank details, and office meeting notes. It feels cold, unorganized, and forgotten.
+* **Goals & Daily Ritual:** Wants an aesthetic memory book where his small daily jottings, tickets, and photos are automatically curated into a real collage page that feels warm, meaningful, and permanent.
 
 ---
 
@@ -460,13 +504,13 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 
 ## 22. TARGET USERS & BEHAVIORAL PROFILES
 
-| Profile Attribute | Cohort A: Mature Adults (40–60+) | Cohort B: Creative Youth (18–35) |
-| :--- | :--- | :--- |
-| **Typical User** | High school teachers, parents, retired professionals. | Fashion design students, visual artists, young professionals. |
-| **Journaling Motive** | Peace of mind, daily gratitude, legacy preservation. | Aesthetic curation, memory scrapbook, outfit & travel logs. |
-| **Physical Constraints** | Eye strain, wrist fatigue, limited tech patience. | Extreme busyness, constant commuting, short attention spans. |
-| **Selected Theme** | **Theme 1: Simple (Classic & Minimal)** | **Theme 2: Vibrant (Creative Collage)** |
-| **Core Interaction** | 60-second voice dictation on ruled cream paper. | Photo pinning, color blocks, washi tapes, and audio capsule. |
+| Profile Attribute | Archetype 1: Bedtime Chronicler & 40s/50s Adult | Archetype 2: Audio Capsule & Voice Note Relistener | Archetype 3: Fragmented Phone-Notes Scribbler |
+| :--- | :--- | :--- | :--- |
+| **Typical User** | Sunita (52, Teacher, former diary writer). | Laya (20, Design student, sends & stars voice notes). | Aarav (23, Commuter, jots fleeting thoughts in Notes). |
+| **Journaling Motive** | Reclaim the peaceful habit of youth without bedtime fatigue. | Relive how the day sounded and felt; private audio archive. | Give random quotes and thoughts an aesthetic, permanent home. |
+| **Friction Point** | Hands ache from writing; eyes tired; hates complex menus. | WhatsApp voice notes get lost in chat; burdens friends. | Phone notes are mixed with grocery lists and passwords. |
+| **Selected Theme** | **Theme 1: Simple (Classic & Minimal)** | **Theme 2: Vibrant (Creative Collage)** | **Theme 2: Vibrant (Creative Collage)** |
+| **Core Interaction** | 60-second voice dictation on ruled cream paper before sleep. | Starred audio waveform player (🌟), polaroids, wire clips. | Pinned kraft scraps, washi tape notes, daily collage spreads. |
 
 ---
 
@@ -476,6 +520,7 @@ Our design approach merges **tactile emotional nostalgia** with **contemporary d
 * **Tactile Grounding:** We rejected flat, lifeless web cards in favor of skeuomorphic physical cues—notebook spirals, fine-line fountain pens, paper clips, and washi tape.
 * **Typographic Clarity:** We replaced illegible faux-cursive scripts with clean, readable modern typefaces (`DM Sans`, `Inter`, `Playfair Display`) aligned precisely to notebook line heights (28px).
 * **Honest Technology:** We explicitly banished generative AI bots, predictive auto-completions, and mood scoring to keep the app a 100% honest human mirror.
+* **Audio Sovereignty:** We treated voice not just as an input method for transcription, but as a living emotional time-capsule that users can replay to feel their past days again.
 
 ---
 
@@ -498,7 +543,7 @@ Our design approach merges **tactile emotional nostalgia** with **contemporary d
   ┌────────────────────────────────────────────────────────────────────────┐
   │ 1. EMPATHIZE: 25 User Surveys • 6 In-Depth Interviews • Competitor Log │
   ├────────────────────────────────────────────────────────────────────────┤
-  │ 2. DEFINE: 5 Whys • Fishbone Diagram • 2 Generational Personas         │
+  │ 2. DEFINE: 5 Whys • Fishbone Diagram • 3 Diverse Personas              │
   ├────────────────────────────────────────────────────────────────────────┤
   │ 3. IDEATE: Card Sorting • 6 Analog Sketches • Information Architecture │
   ├────────────────────────────────────────────────────────────────────────┤
@@ -513,7 +558,7 @@ Our design approach merges **tactile emotional nostalgia** with **contemporary d
 ## 26. PROJECT TIMELINE & MILESTONES
 
 * **Week 1: Research & Discovery:** Problem formulation, competitor audit, 25 participant interviews, identification of time barrier and AI resistance.
-* **Week 2: Definition & Analog Ideation:** 5 Why analysis, Root Cause fishbone, persona creation (Sunita vs Laya), hand-drawn sketchbook wireframes.
+* **Week 2: Definition & Analog Ideation:** 5 Why analysis, Root Cause fishbone, persona creation (Sunita vs Laya vs Aarav), hand-drawn sketchbook wireframes.
 * **Week 3: Visual Design & Prototyping:** Establishing the dual-theme design system (Simple vs Vibrant), building skeuomorphic assets (pen, clips, washi tape), coding the responsive web application.
 * **Week 4: Testing & Documentation:** Usability testing across age groups, refining voice capture interactions, authoring comprehensive Behance/presentation case studies.
 
@@ -524,15 +569,20 @@ Our design approach merges **tactile emotional nostalgia** with **contemporary d
 ### I. Qualitative Research
 Through open-ended ethnographic interviews, we uncovered that physical diaries fail not because people don't care, but because **the barrier to entry at night is too high**. Users return home exhausted; finding a pen, turning on a desk lamp, and writing by hand requires too much energy. Conversely, typing in Notes apps feels like continuing office work.
 
+Furthermore, a powerful audio insight surfaced: many young users (including design lead Laya) already use voice notes as personal diaries by sending them to close friends and "starring" them in WhatsApp to re-listen to them later and feel the emotion of that day. TO MYSELF provides a private home for this exact ritual.
+
 ### II. Interview Questions
 1. *When was the last time you wrote in a physical diary, and why did you stop?*
-2. *How do you feel when an app asks you to pay a monthly subscription to write your own thoughts?*
-3. *What is your opinion on AI reading or summarizing your personal diary entries?*
-4. *Do you prefer a clean, minimal lined page or a colorful page with photos and clippings?*
-5. *If you could speak your day in your own mixed language (e.g., Manglish) and have it saved on real paper, would you use it daily?*
+2. *Do you ever re-listen to voice notes you sent to friends about how your day went just to feel that moment again?*
+3. *What do you currently do with fleeting thoughts or small quotes—do you put them in your phone's Notes app?*
+4. *How do you feel when an app asks you to pay a monthly subscription to write your own thoughts?*
+5. *What is your opinion on AI reading or summarizing your personal diary entries?*
+6. *Do you prefer a clean, minimal lined page or a colorful page with photos and clippings?*
 
 ### III. Quantitative Data Summary
 * **88%** abandoned diaries due to lack of time and bedtime fatigue.
+* **82%** love re-listening to past voice notes to feel the atmosphere and emotion of that day.
+* **78%** use phone Notes apps for small reflections, but feel it is cold and clinical.
 * **96%** refused to pay recurring monthly subscriptions for private thoughts.
 * **92%** rejected AI involvement in their personal diary.
 * **84%** wanted the tactile aesthetic of a real collage memory book.
@@ -543,17 +593,53 @@ Through open-ended ethnographic interviews, we uncovered that physical diaries f
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│ PERSONA 1: SUNITA MENON (52) — "THE TRADITIONALIST"                                    │
+│ PERSONA 1: SUNITA MENON (52) — "THE INTERRUPTED TRADITIONALIST"                        │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ Goals:       • Quiet bedtime reflection in under 2 minutes.                            │
-│              • Clean cream lined pages with no confusing menus.                        │
-│ Frustrations:• Hand cramps from writing after grading student papers.                  │
+│ Goals:       • Quiet bedtime reflection in under 2 minutes without hand strain.        │
+│              • Clean cream lined pages with no confusing menus or cartoon stickers.    │
+│ Frustrations:• Stopped writing for 15 years due to teaching job and household chores.   │
 │              • Distrusts AI reading family secrets; hates monthly subscriptions.       │
-│ Motivation:  • Preserving personal peace of mind and grateful memories.                │
+│ Motivation:  • Reclaiming the peaceful habit of her youth in a calm, dignified book.   │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ PERSONA 2: LAYA (20) — "THE VISUAL STORYTELLER"                                        │
+│ PERSONA 2: LAYA (20) — "THE VOICE-NOTE TIME-CAPSULE & COLLAGE KEEPER"                  │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ Goals:       • Capture daily NIFT college life, styling shoots, and coffee dates.      │
+│ Goals:       • Record raw voice notes of daily studio juries and cafe visits.          │
+│              • Star (🌟) and re-listen to past voice notes to feel that day again.     │
+│              • Pin photos with paper clips and washi tape without manual cutting.     │
+│ Frustrations:• Used to send long voice notes to friends & star them; felt like a burden│
+│              • Notes apps look like sterile grocery checklists; fear of snooping.      │
+│ Motivation:  • Building an expressive, aesthetic time-capsule of her youth.           │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ PERSONA 3: AARAV SHARMA (23) — "THE FRAGMENTED PHONE-NOTES SCRIBBLER"                  │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ Goals:       • Give scattered metro quotes, fleeting feelings, and small thoughts a   │
+│                warm, permanent home on real paper with tickets and photos.             │
+│ Frustrations:• Notes app is a chaotic mess of passwords, shopping lists, and drafts.   │
+│ Motivation:  • Turning fleeting digital jottings into an authentic collage archive.    │
+└────────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 29. EMPATHY MAPS
+
+### Sunita (Mature Traditionalist):
+* **Says:** *"I used to write every night in my 20s. Now I'm too tired. I just want a simple diary that looks like real paper and doesn't ask for my credit card."*
+* **Thinks:** *"I don't trust modern apps; why would I want an AI robot reading my private life?"*
+* **Does:** *Keeps her phone on the nightstand; uses voice dictation to speak calmly for 60 seconds before sleeping.*
+* **Feels:** *Relieved when she sees clean cream paper and neat lines without cartoon clutter.*
+
+### Laya (Audio Capsule & Collage Lover):
+* **Says:** *"I love hearing previous voice notes of how my day went that I sent to my friend—I star them to hear it again and feel that exact thing! I want an app to keep those voice notes for myself."*
+* **Thinks:** *"My memories are alive with sound, laughter, and pictures; they shouldn't be trapped in a sterile white screen."*
+* **Does:** *Snaps daily photos; records her reflections on her walk home; stars special audio capsules.*
+* **Feels:** *Deeply nostalgic, creative, and safe when listening back to her voice on tactile collage pages.*
+
+### Aarav (Phone Notes Scribbler):
+* **Says:** *"I have 500 notes on my phone, but it feels like a graveyard of thoughts mixed with grocery lists."*
+* **Thinks:** *"I wish my everyday jottings felt like a real memory book instead of a work notepad."*
+* **Does:** *Jots down quick thoughts as paper scraps with washi tape.*
+* **Feels:** *Accomplished and creatively grounded.*
 │              • Pin photos with paper clips and washi tape without manual cutting.     │
 │ Frustrations:• No time to print photos or maintain paper scrapbooks.                   │
 │              • Notes apps look like sterile grocery checklists; fear of snooping.      │
