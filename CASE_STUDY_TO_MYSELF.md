@@ -1,6 +1,6 @@
 # UI/UX CASE STUDY: TO MYSELF
-## The Real Journal Book & Tactile Collage Archive
-### Voice-First • Zero AI • 100% Free Forever • Dual Generational Themes
+## The Editorial Journal Book & Tactile Physical Collage Archive
+### Voice-First • Editorial Publication Craftsmanship • Gold Foil Detailing • Zero AI • 100% Free Forever
 
 * **Academic Institution:** National Institute of Fashion Technology (NIFT), Hyderabad
 * **Department:** Fashion Communication (2024–2028)
@@ -18,8 +18,8 @@
    | || |_| | | |  | | | |  ___) | |___| |___|  __|  
    |_| \___/  |_|  |_| |_| |____/|_____|_____|_|     
    
-   "Your real everyday memories, kept like an authentic collage journal book."
-   [ ZERO AI • 100% FREE • NO SUBSCRIPTIONS • PURE HUMAN REFLECTION ]
+   "Your real everyday memories, kept like an authentic editorial publication & collage journal."
+   [ EDITORIAL BOOK CRAFTSMANSHIP • GOLD FOIL ACCENTS • ZERO AI • 100% FREE FOREVER ]
 ```
 
 ---
@@ -67,14 +67,14 @@
 
 ## 01. BRAND / APP CONCEPT (MEET THE APP)
 
-**TO MYSELF** is an authentic personal journal book app designed to revive the lost intimacy of daily reflection. Rather than treating memories as digital spreadsheets, task lists, or clinical logs, TO MYSELF bridges the physical and digital worlds:
-* It looks, opens, and behaves like an authentic **collage journal book**.
-* It captures thoughts effortlessly through **voice-to-text dictation** in seconds, eliminating bedtime exhaustion.
-* It operates on **Zero AI**—protecting your private vulnerability from synthetic rewriting, machine judgment, or prompt bots.
-* It is **100% Free Forever with No Subscriptions**—because human memories are personal sovereignty, not recurring SaaS revenue.
-* It provides **Two Generational Themes**:
-  1. **Simple Theme:** Clean, minimal, calm cream pages for mature users (40s/50s) and traditional diary writers.
-  2. **Vibrant Theme:** Expressive color blocks, photo slots, washi tapes, and paper clips for youngsters and creative scrapbookers.
+**TO MYSELF** is crafted as an authentic **editorial publication-grade journal book** designed to revive the lost intimacy of daily reflection. Developed within the Fashion Communication department at NIFT Hyderabad, it merges the tactile warmth of a physical diary with the editorial sophistication, gold foil detailing, and balanced typographic elegance of high-end print publications:
+* **The Editorial Publication & Physical Book Aesthetic:** Every screen is meticulously styled to look and feel like a page from an authentic physical book—featuring fine-line technical fountain pen art, gold nib detailing (`#D4AF37`), real cream paper grain, pinned polaroids, washi tape, kraft scraps, and debossed gold titles.
+* **Effortless Voice Dictation (Bedtime Capture):** Captures reflections in 60 seconds before sleeping, eliminating hand fatigue and screen strain.
+* **Zero AI Interference:** 100% on-device speech-to-text dictation without synthetic rewriting, sentiment analysis, or machine judgment.
+* **100% Free Forever (No Subscriptions):** Sovereign memory keeping with zero paywalls, zero monthly fees, and local-first encryption.
+* **Two Generational Themes:**
+  1. **Simple Theme:** The Minimalist Editorial Book (calm cream paper, clean rules, subtle gold accents, quiet peace for mature adults in their 40s/50s).
+  2. **Vibrant Theme:** The Contemporary Editorial Zine & Collage (color blocks, polaroid photo frames, silver wire clips, and artistic daily collage for youth).
 
 ---
 

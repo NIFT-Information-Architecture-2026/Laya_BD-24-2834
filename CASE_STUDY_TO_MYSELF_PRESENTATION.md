@@ -1,8 +1,9 @@
 # UI/UX CASE STUDY: TO MYSELF
-## A Real Journal Book & Tactile Collage Archive (Voice-First • Zero AI • 100% Free Forever)
+## The Editorial Journal Book & Tactile Physical Collage Archive
+### Voice-First • Editorial Publication Craftsmanship • Gold Foil Detailing • Zero AI • 100% Free Forever
 **Course / Department:** Fashion Communication, NIFT Hyderabad  
 **Student Designer & Creative Lead:** Laya (Roll No. BD-24-2834)  
-**Domain:** Mobile Product Design, Tactile Skeuomorphism, Collage Scrapbooking, Memory Keeping  
+**Domain:** Mobile Product Design, Tactile Skeuomorphism, Editorial Book Design, Memory Keeping  
 **Platform:** Mobile App (iOS / Android / PWA)  
 **Live Interactive Prototype:** [https://nift-information-architecture-2026.github.io/Laya_BD-24-2834/](https://nift-information-architecture-2026.github.io/Laya_BD-24-2834/)
 
@@ -15,8 +16,8 @@
    | || |_| | | |  | | | |  ___) | |___| |___|  __|  
    |_| \___/  |_|  |_| |_| |____/|_____|_____|_|     
    
-   "Your real everyday memories, kept like an authentic collage journal book."
-   [ ZERO AI • 100% FREE • NO SUBSCRIPTION • PURE HUMAN REFLECTION ]
+   "Your real everyday memories, kept like an authentic editorial publication & collage journal."
+   [ EDITORIAL BOOK CRAFTSMANSHIP • GOLD FOIL ACCENTS • ZERO AI • 100% FREE FOREVER ]
 ```
 
 ---
@@ -29,13 +30,13 @@ When people turn to their phones, they get trapped between two extremes:
 1. **Cold, sterile Notes apps** that feel like office checklists or grocery lists.
 2. **Childish diary apps** filled with cartoon animal stickers, loud pastel rainbows, and annoying monthly subscription paywalls ($9.99/month just to write in your own diary!).
 
-**TO MYSELF** is designed as a **real, tangible journal book on your phone** that feels authentic, personal, and grounded:
+**TO MYSELF** is crafted as an **editorial publication-grade journal book on your phone** that merges the physical presence of a tangible book with high-fashion editorial craftsmanship (NIFT Fashion Communication standard):
+* **Editorial Publication & Physical Book Aesthetic:** Every screen looks and behaves like an authentic physical book page—featuring fine-line technical fountain pens with gold nib detailing (`#D4AF37`), debossed gold foil typography, real paper grain, pinned polaroids, washi tape, and wire paper clips.
 * **Zero AI Interference:** No artificial intelligence rewriting your thoughts, no automated summaries, no machine judgment. Your voice and words remain 100% human and honest.
 * **100% Free Forever (No Subscriptions):** Memories belong to the human who lived them. You will never encounter a paywall or subscription lock to read or write your personal memories.
-* **A Real Collage Journal Feel:** Designed with real paper textures, pinned polaroids, paper clips, washi tape, ticket stubs, and page-turning physics.
 * **Two Tailored Themes for Two Distinct Generations:**
-  1. **"Simple" (The Classic Minimal Diary):** Calm cream paper, clean notebook rules, distraction-free writing for users in their 40s, 50s, or anyone who loves the peaceful simplicity of a traditional diary.
-  2. **"Vibrant" (The Creative Collage Journal):** Bold, expressive color blocks, silver wire clips, photo slots, and ticket stubs for youngsters and creative storytellers who want to document their days with rich visual memories.
+  1. **"Simple" (The Minimalist Editorial Diary):** Calm cream paper, clean notebook rules, subtle gold accents, and distraction-free writing for users in their 40s, 50s, or traditional diary lovers.
+  2. **"Vibrant" (The Contemporary Editorial Collage Zine):** Bold color blocks, silver wire clips, photo slots, washi tapes, and ticket stubs for youngsters and creative storytellers.
 
 ---
 
