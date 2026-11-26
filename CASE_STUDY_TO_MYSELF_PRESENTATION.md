@@ -194,10 +194,10 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 | :--- | :--- | :--- |
 | **Primary Audience** | **People in their 40s, 50s**, and traditional diary lovers. | **Youngsters, design students**, and visual scrapbookers. |
 | **Design Intention** | Calm, distraction-free, quiet, peaceful physical diary. | Dynamic, expressive, colorful photo collage journal. |
-| **Color Palette** | Soft alabaster cream (`#FDFBF7`), warm kraft (`#B8977E`), soft charcoal ink (`#1F1B18`). | Electric Cobalt Blue (`#0055FF`), Canary Yellow (`#FFDE00`), Avocado Green (`#7DB02B`), Lavender (`#8B5CF6`). |
+| **Color Palette** | **Gray, Black, White, Brown, and Beige** (`#D1CCC0`, `#1F1B18`, `#FDFBF7`, `#5A3825`, `#EADCC9`). | **Pastel Shades of VIBGYOR** (Violet, Indigo, Blue, Green, Yellow, Orange, Red) + Brown, Beige, White. |
 | **Hardware Element** | Classic matte black binder clip, understated ruled lines. | Silver wire paper clip, colorful washi tapes, graphic tags. |
 | **Content Focus** | Text-first reflections, daily thoughts, quiet memories. | Photos of the day, polaroid frames, cafe tickets, quotes. |
-| **Typographic Feel** | Clean, readable sans (`DM Sans` / `Inter`), calm serifs. | Graphic, bold modern fonts (`Space Grotesk` / `DM Sans`). |
+| **Typographic Feel** | Clean, readable sans (`DM Sans` / `Inter`), calm serifs (`Playfair Display`), authentic handwriting (`Chilanka` / `Caveat`). | Graphic modern fonts (`Space Grotesk`), authentic handwriting (`Caveat` / `Patrick Hand`). |
 
 ---
 
@@ -514,7 +514,31 @@ flowchart TD
 
 ---
 
-## 18. WIREFRAME SKETCHES & SCREEN ARCHITECTURE
+## 18. WIREFRAME SKETCHES & CONCEPT NOTES
+
+All interface screens and interaction models originated as hand-drawn concept sketches in a physical spiral-bound notebook:
+
+### Conceptual Ideation Sheets:
+1. **Sheet 1: Onboarding Wireframe Flow (Screens 1 to 4):**
+   * *Sketches:* Two-tone split cover with fountain pen vector and beige writings; "This Journal Belongs To" spiral profile card with photo stamp; Theme selection cards (Simple vs Playful/Vibrant); 4-digit PIN lock with biometric fingerprint.
+   * ![Rough Sketch 1: Cover, Profile, Theme Selection, and PIN Vault](./assets/sketches/sketch_01_cover_and_onboarding.jpg)
+2. **Sheet 2: Recording Interaction, Auto-Pagination & Navigation Dock:**
+   * *Sketches:* Real-time live speech typesetting; smart 3D page turning when filled; analog mechanical Swipe-to-Save slider (*"Another day kept ✨"* / *"Remembered"*); 5 bottom dock buttons (Home, Search, Profile, Tear a Page, Manifestation).
+   * ![Rough Sketch 2: Real-Time Typesetting, Auto-Pagination, Swipe-to-Save, and 5 Bottom Dock Buttons](./assets/sketches/sketch_02_recording_and_navigation.jpg)
+3. **Sheet 3: Home Sanctuary Hub & Editorial Recording Canvas:**
+   * *Sketches:* Screen 6 ("Hello Sandra/xyz", horizontal date ribbon, huge central microphone trigger); Screen 7 (Keyword bar, multi-image placeholders with photo flip-through, audio waveform bar with pause/play/record).
+   * ![Rough Sketch 3: Home Sanctuary Hub, Central Mic, and Editorial Canvas](./assets/sketches/sketch_03_home_hub_and_editor.jpg)
+4. **Sheet 4: Core Requirements, Privacy & Language Engine:**
+   * *Sketches:* The "Stick to This" zero-fluff manifesto (Daily events, voice-to-text, photos, zero unnecessary clutter); local PIN/biometrics; mixed-language engine (Malayalam + English / Manglish); episodic keyword calendar search.
+   * ![Rough Sketch 4: Product Requirements, Zero-Fluff Manifesto, Privacy, Multilingual Manglish, and Episodic Search](./assets/sketches/sketch_04_concept_language_search.jpg)
+5. **Sheet 5: Architectural Systems, Manifestation & Regional Typography:**
+   * *Sketches:* *"Note this day as"* milestone loop (annual reminders for housewarming, wedding); Zero AI & Zero Subscription manifesto; "Tear a page from my diary" with private code; Manifestation vision board with Zomato-style caring notifications; authentic regional handwriting fonts (Malayalam: Chilanka; English: Caveat / Patrick Hand).
+   * ![Rough Sketch 5: Architectural Systems, Anniversary Loops, Tear a Page with Private Code, Manifestations, and Regional Handwriting Fonts](./assets/sketches/sketch_05_manifestation_security_fonts.jpg)
+6. **Sheet 6: Voice Emotion Capsule & 1-Month Auto-Pruning Cache:**
+   * *Sketches:* Audio re-listening ("Hear what emotions were there during recording"); 30-day automatic pruning cache for routine audio to keep the app 100% free with $0 cloud server costs; permanent starred (🌟) audio vault.
+   * ![Rough Sketch 6: Voice Capsule Retention & 1-Month Auto-Pruning Audio Cache](./assets/sketches/sketch_06_voice_capsule_1month_cache.jpg)
+
+---
 
 ```
 SCREEN 1: FRONT COVER          SCREEN 2: PROFILE ("BELONGS TO")    SCREEN 3: THEME SELECTION
@@ -536,7 +560,7 @@ SCREEN 1: FRONT COVER          SCREEN 2: PROFILE ("BELONGS TO")    SCREEN 3: THE
 SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CANVAS STUDIO
 ┌────────────────────────┐     ┌────────────────────────┐          ┌────────────────────────┐
 │      🔒 TO MYSELF      │     │ ⚙️    TO MYSELF     🔍 │          │ ‹ TO MYSELF  14 OCT  💾│
-│    LOCK YOUR STORY     │     │ Hello Laya ✨   [2026] │          │ Keywords: #family #home│
+│    LOCK YOUR STORY     │     │ Hello Sandra ✨ [2026] │          │ Keywords: #family #home│
 │    "Seal your page"    │     │ [11] [12] [13] [14*][15]│         ├────────────────────────┤
 │      ●  ●  ●  ●        │     │                        │          │ 14 OCT 2026       [🌟] │
 │                        │     │         ((🎙️))         │          │ [▶] ılılı| 01:42 [👉S] │
@@ -559,30 +583,61 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
    * **1. Simple:** For 40s, 50s, and classic diary lovers (clean cream paper, neat lines, quiet minimal focus).
    * **2. Vibrant:** For youngsters and creative visual storytellers (photo slots, color blocks, silver wire clips, washi tape).
 4. **"Lock Your Story" (Screen 4):** 4 PIN indicator dots, 12-key tactile numeric pad (default PIN `2428`), memory clue hint, and Touch ID biometric scanner.
-5. **Home Sanctuary Hub (Screen 5):** Dynamic greeting ("Hello Laya ✨" or "Hello Sunita ✨"), 2026 Archive badge, horizontal scrollable Date Ribbon (`Sun 11` to `Sat 17`), Huge central Voice Recorder emblem with pulsating ripple rings ("Tap to Speak Your Day"), quiet write fallback, and 5-button bottom dock (Home, Search, Studio, Profile, Keepsakes).
+5. **Home Sanctuary Hub (Screen 5):** Dynamic greeting ("Hello Sandra ✨"), 2026 Archive badge, horizontal scrollable Date Ribbon (`Sun 11` to `Sat 17`), Huge central Voice Recorder emblem with pulsating ripple rings ("Tap to Speak Your Day"), quiet write fallback, and 5-button bottom dock (Home, Search, Profile, Tear a Page, Manifestation).
 6. **Daily Canvas Studio (Screen 6):** Top Keywords Bar (`#keywordsInput`), clean non-cursive typography, physical hardware clip (matte black clip in Simple; silver wire clip in Vibrant), margin audio waveform pill with **Swipe-to-Save track** ("👉 Swipe to save" ➔ "Remembered / Another day kept ✨"), and 3D page curl.
 
 ---
 
-## 20. DESIGN SYSTEM & MATERIALS
+## 20. COLOR PALETTE ARCHITECTURE & TYPOGRAPHY SYSTEM
 
-```
-THEME 1: "SIMPLE" (CLASSIC & MINIMAL FOR 40s/50s)
-█ #FDFBF7 (Alabaster Cream Paper)   █ #1F1B18 (Charcoal Diary Ink)
-█ #B8977E (Warm Kraft Paper)        █ #1A1A1A (Matte Black Binder Clip)
+### I. The Master Brand Palette: Brown, Beige & White
+*The foundational stationery colors establishing the tactile book aesthetic across all touchpoints.*
 
-THEME 2: "VIBRANT" (CREATIVE COLLAGE FOR YOUTH)
-█ #0055FF (Cobalt Blue Block)       █ #FFDE00 (Canary Yellow Scrap)
-█ #7DB02B (Avocado Green Accent)    █ #8B5CF6 (Lavender Photo Chin)
-█ #C0C0C0 (Silver Wire Paper Clip)  █ #0D0E12 (Crisp Zine Text)
-```
+* **Saddle Brown (`#5A3825`):** Lower leather split cover, spine dock, primary action button.
+* **Deep Chestnut (`#3A2312`):** Perimeter perimeter stitch, debossed typography, ridge shadows.
+* **Oatmeal Beige (`#EADCC9`):** Upper book cover paper grain, torn note backings, tactile tags.
+* **Warm Kraft (`#D4C3A3`):** "This Journal Belongs To" profile card, quote scraps.
+* **Alabaster White (`#FDFBF7`):** Non-glare notebook paper canvas, bedtime reading surface.
+* **Archival White (`#FFFFFF`):** Polaroid photo borders, form card containers.
 
-```
-TYPOGRAPHY (CLEAN & READABLE — NO CURSIVE SCRIPT)
-• Primary Text: 'DM Sans', 'Inter' (Clean, readable, 16px on 28px ruled lines)
-• Titles & Dates: 'Playfair Display', 'Cinzel' (Simple) / 'Space Grotesk' (Vibrant)
-• Folio & Slugs: 'JetBrains Mono' (Archival numbers)
-```
+---
+
+### II. Theme 1: Simple Theme (Classic & Minimal / 40s–50s Cohort)
+*A calm, quiet, distraction-free palette composed strictly of **Gray, Black, White, Brown, and Beige**.*
+
+| Color Tone | Hex Code | What All Colors Come Where (UI Placement & Rationale) |
+| :--- | :--- | :--- |
+| **White** | `#FDFBF7` / `#FFFFFF` | **Page Canvas & Borders:** Warm cream paper background that prevents eye fatigue; crisp white photo borders. |
+| **Beige** | `#EADCC9` / `#D4C3A3` | **Cover Texture & Profile Scraps:** Upper cover natural texture, "Belongs To" index card, and pinned notes. |
+| **Brown** | `#5A3825` / `#3A2312` | **Book Leather & Primary CTAs:** Lower leather dock, spine stitch, and wooden pencil button body. |
+| **Gray** | `#D1CCC0` / `#8E8880` | **Ruled Lines & Inactive States:** Subtle horizontal ruled lines, inactive date ribbon circles, placeholder text. |
+| **Black** | `#1F1B18` / `#111111` | **Primary Ink & Hardware Clip:** High-contrast diary text, section titles, and matte-black steel binder clip. |
+
+---
+
+### III. Theme 2: Vibrant Theme (Creative Collage / Youth Cohort)
+*Combines the **Brown, Beige, and White** stationery base with **Pastel Shades of VIBGYOR**.*
+
+| VIBGYOR Tone | Pastel Shade | Hex Code | What All Colors Come Where (UI Placement & Rationale) |
+| :--- | :--- | :--- | :--- |
+| **V - Violet** | Pastel Lilac Mist | `#E9D8FD` | **Manifestation & Vision Board:** Vision board cards, manifestation pins, spiritual quote tags. |
+| **I - Indigo** | Pastel Periwinkle | `#C7D2FE` | **Voice Waveforms & Audio Capsules:** Live voice recording waveforms, audio scrubbers, 60s timer badges. |
+| **B - Blue** | Pastel Sky Blue | `#BAE6FD` | **Washi Tapes & Date Selector:** Diagonal washi tape strips, active date selector, photo tool pill. |
+| **G - Green** | Pastel Pistachio Mint| `#BBF7D0` | **Save Confirmation & Growth:** Swipe-to-save track (*"Another day kept ✨"* / *"Remembered"*), leaf clips. |
+| **Y - Yellow** | Pastel Buttercream | `#FEF08A` | **Starred Audio & Highlights:** Starred (🌟) voice capsule buttons, handwritten text highlights, post-it notes. |
+| **O - Orange** | Pastel Warm Peach | `#FED7AA` | **Milestone Anniversaries:** *"Note this day as"* milestone badge (1-year housewarming reminder), cafe receipts. |
+| **R - Red** | Pastel Rose Blush | `#FECDD3` | **"Tear a Page" Keepsake:** Friendship envelope cards, heart navigation icon, private access code chips. |
+| **Stationery Base**| Brown, Beige, White | `#5A3825` / `#EADCC9` / `#FDFBF7` | **Physical Materials:** Leather split cover, kraft paper scraps, cream lined page spread. |
+
+---
+
+### IV. Typography System: Editorial Serifs & Authentic Regional Handwriting
+* **Malayalam Journal Entries:** **Chilanka** (authentic human Malayalam handwriting font).
+* **English Journal Entries:** **Caveat** / **Patrick Hand** (warm, organic human cursive/print ink).
+* **Editorial Headlines:** **Playfair Display** (classic high-contrast serif).
+* **Contemporary Zine Display:** **Space Grotesk** (brutalist graphic zine titles).
+* **Ruled Body Text:** **DM Sans** & **Inter** (16px size on 28px notebook rules).
+* **Archival Metadata:** **JetBrains Mono** (timestamps, 60s audio durations, PIN codes).
 
 ---
 

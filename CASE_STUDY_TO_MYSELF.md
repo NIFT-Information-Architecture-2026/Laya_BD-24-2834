@@ -44,7 +44,7 @@
 16. [5 Why Analysis](#16-5-why-analysis)
 17. [Root Cause Analysis (Fishbone / RCA)](#17-root-cause-analysis-rca)
 18. [Taskflows (4 Core User Scenarios)](#18-taskflows)
-19. [Sketches & Analog Ideation](#19-sketches--analog-ideation)
+19. [Wireframe Sketches, Rough Sketches & Concept Notes](#19-wireframe-sketches-rough-sketches--concept-notes)
 20. [Screens & Interface Architecture](#20-screens--interface-architecture)
 21. [Possible Solutions](#21-possible-solutions)
 22. [Target Users & Behavioral Profiles](#22-target-users)
@@ -58,7 +58,7 @@
 30. [Detailed Task Flow Logic](#30-detailed-task-flow-logic)
 31. [Card Sorting & Information Architecture Mapping](#31-card-sorting)
 32. [Information Architecture & Navigation Blueprint](#32-information-architecture)
-33. [Typography & Color Systems](#33-typography--color-systems)
+33. [Color Palette Architecture & Typography System](#33-color-palette-architecture--typography-system)
 34. [Visual Design & Skeuomorphic Materiality](#34-visual-design--skeuomorphic-materiality)
 35. [Key Learnings & Academic Reflections](#35-key-learnings--academic-reflections)
 36. [UI Design Moodboard & Aesthetic Foundations](#36-ui-design-moodboard)
@@ -517,16 +517,132 @@ flowchart TD
 
 ---
 
-## 19. SKETCHES & ANALOG IDEATION
+## 19. WIREFRAME SKETCHES, ROUGH SKETCHES & CONCEPT NOTES
 
-The entire interaction model of TO MYSELF was developed through hand-drawn ideation sketches in a physical spiral-bound notebook:
+The foundational Information Architecture, interaction flows, privacy models, and skeuomorphic visual metaphors of **TO MYSELF** were conceived and rigorously tested through original hand-drawn ideation sketches in a physical spiral-bound notebook. These rough concept sketches served as the definitive blueprint for both the minimalist and vibrant editorial layouts.
 
-1. **Sketch 1 (Front Cover):** Two-tone split cover with upper natural beige paper, vertical technical fountain pen illustration, debossed 2026 header, and saddle brown leather lower dock with `[ Log in / Sign in ➔ ]`.
-2. **Sketch 2 ("This Journal Belongs To"):** Spiral wire notebook binding header, circular photo stamp with `+` icon, structured profile inputs (Name, Age, Language, About Me), and wooden pencil `[ NEXT ➔ ]` CTA.
-3. **Sketch 3 (Theme Selection):** Washi tape header strip with two clear selection options: Simple vs Vibrant (Playful).
-4. **Sketch 4 (Passcode Vault):** Brass padlock graphic, "Lock Your Story / Seal your page", 4-dot PIN tracker, 12-button tactile keypad with fingerprint icon.
-5. **Sketch 5 (Home Sanctuary Hub):** Greeting header (`Hello Laya / 2026`), horizontal Date Ribbon with day circles (`1 2 3 4 5`), huge centered microphone recording button with soundwave aura, and 5-item bottom dock.
-6. **Sketch 6 (Daily Canvas & Collage Studio):** Keywords input bar, real paper lines, polaroid photo placeholders held with clips, kraft paper scrap notes, audio playback pill with swipe-to-save track, and page curl trigger.
+---
+
+### Sheet 01: Onboarding Wireframe Sketches (Screens 1 to 4)
+*The physical transition from opening an editorial book to securing the personal sanctuary.*
+
+![Rough Sketch 1: Cover, Profile, Theme Selection, and PIN Vault](./assets/sketches/sketch_01_cover_and_onboarding.jpg)
+
+* **Sketch 1 (Front Cover & Spine):**
+  * *Handwritten Annotation:* `"In beige: writings. Whole page looks like grains. Brown colour like the texture of diary. DIARY. 2026. Log in / sign in."`
+  * *Interaction Model:* Tactile split-cover aesthetic. Upper half features natural parchment paper with grain texture and technical fountain pen illustration; lower half evokes rich saddle brown leather with perimeter binding stitch and the entry button `[ Log in / sign in ➔ ]`.
+* **Sketch 2 ("This Journal Belongs To" Profile):**
+  * *Handwritten Annotation:* `"Personal details. Can add image. Name, Age, Language, About Me. NEXT."`
+  * *Interaction Model:* Styled as a spiral-bound notebook index card. Features a circular stamp with `+` icon for the user's photo, followed by four clean input lines and an analog wooden HB graphite pencil button `[ NEXT ➔ ]` with brass ferrule and pink eraser.
+* **Sketch 3 (Dual Generational Theme Selection):**
+  * *Handwritten Annotation:* `"THEME 2026. Simple vs Vibrant (Playful). NEXT."`
+  * *Interaction Model:* Wireframe cards presenting the two core design modes: **Simple Theme** (classic cream paper with ruled lines for mature adults) versus **Vibrant / Playful Theme** (colorful collage frames and photo slots for youngsters).
+* **Sketch 4 (Passcode & Biometric Vault):**
+  * *Handwritten Annotation:* `"LOCK YOUR STORY... Seal your page. Reassuring the password / Fingerprint. NEXT."`
+  * *Interaction Model:* Brass-embossed vault lock, 4-dot PIN confirmation, and a 12-key tactile numeric keypad featuring an integrated biometric fingerprint sensor for immediate, frictionless unlock.
+
+---
+
+### Sheet 02: Recording Interaction, Auto-Pagination & 5 Bottom Navigation Buttons
+*The physical mechanics of continuous speech-to-text dictation and primary app navigation.*
+
+![Rough Sketch 2: Real-Time Typesetting, Auto-Pagination, Swipe-to-Save, and 5 Bottom Dock Buttons](./assets/sketches/sketch_02_recording_and_navigation.jpg)
+
+* **Real-Time Typesetting & Voice Capture:**
+  * *Handwritten Annotation:* `"* While recording the text will also show on the page."`
+  * *Interaction Model:* Spoken thoughts stream live onto the notebook rules as handwritten typography without latency or artificial AI summaries.
+* **Smart Auto-Pagination (Physical Book Feel):**
+  * *Handwritten Annotation:* `"* It will automatically turn pages when one side page is filled."`
+  * *Interaction Model:* Once the left or right side of a notebook spread reaches capacity, the page smoothly animates a 3D leaf curl, simulating the physical act of turning to a fresh spread.
+* **Analog Swipe-to-Save Slider:**
+  * *Handwritten Annotation:* `"[ > |||||||||||||||||||| ) When you swipe this to right it will be saved -> 'Another day kept.' / 'Remembered.'"`
+  * *Interaction Model:* Replaces modern save buttons with an analog mechanical slider rail. Swiping to the right securely commits the day's text and audio, stamping it with *"Another day kept ✨"* or *"Remembered."*
+* **The 5 Core Bottom Dock Navigation Buttons:**
+  1. 🏠 **Home:** *"Where recording happens"* — Daily entry canvas, horizontal date ribbon, and central mic.
+  2. 🔍 **Search:** *"Where we can search for a day / Calender. Any special day search with keywords."*
+  3. 👤 **Profile:** *"Personal details, ownership, language preferences, and vault security."*
+  4. 💌 **Tear a Page from my Journal:** Safely share an excerpt or memory capsule with close friends using a unique private access code.
+  5. 🤍 / 🌟 **Manifestation:** Dedicated Vision Board and caring, indirect motivation notifications.
+
+---
+
+### Sheet 03: Home Sanctuary Hub & Editorial Recording Canvas
+*The daily rhythm of date selection, voice dictation, and multimodal collage layout.*
+
+![Rough Sketch 3: Home Sanctuary Hub, Central Mic, and Editorial Canvas](./assets/sketches/sketch_03_home_hub_and_editor.jpg)
+
+* **Screen 6 (Home Sanctuary Hub):**
+  * *Handwritten Annotation:* `"Hello Sandra / xyz. 2026. Dates (1, 2, 3, 4, 5 / Jan, Feb / Mon, Tue, Wed). Search button. Record Button. When you press this button / Record Button ->"`
+  * *Interaction Model:* Warm personalized salutation (`Hello Sandra`), horizontal scrolling date ribbon, and an inviting, oversized central microphone trigger that opens the live writing canvas with a single tap.
+* **Screen 7 (The Editorial Daily Canvas):**
+  * *Handwritten Annotation:*
+    * `"* Edit -> to change the default page settings / How to see the book one/two page."`
+    * `"* Keywords -> should type the keywords."`
+    * `"* Recording button -> can pause, play, record."`
+    * `"* Add Images -> Click on the shapes where images will come. Can add more than 1 pic in given space. So the pictures can also be seen as flipping the pages."`
+    * `"* Clicking on the image space option will pop up limited access to phone / all photo access etc."`
+  * *Interaction Model:*
+    * **Keyword Anchor:** Quick header field to type memory keywords (e.g., `#Housewarming`, `#StudioJury`, `#RainyEvening`).
+    * **Multimodal Flip-Through Photos:** Shapes on the canvas allow multiple photos to be stacked in a single slot, letting users flip through them like physical photo prints.
+    * **Waveform Audio Bar:** Real-time audio waveform displaying pause, play, and live recording states.
+    * **View Mode Toggle:** Switch seamlessly between single-page mobile focus and two-page physical book spread.
+
+---
+
+### Sheet 04: Product Requirements, Zero-Fluff Manifesto, Privacy & Language Engine
+*Defining the non-negotiable core values: strict simplicity, deep privacy, and native language mixing.*
+
+![Rough Sketch 4: Product Requirements, Zero-Fluff Manifesto, Privacy, Multilingual Manglish, and Episodic Search](./assets/sketches/sketch_04_concept_language_search.jpg)
+
+* **The "Stick to This" Zero-Fluff Manifesto:**
+  * *Handwritten Annotation:* `"Daily life events. [Voice to text. Just like the physical diary. Stick to this -> No unnecessary extra features. Add pictures of the day to remember. Can add documents also."`
+  * *Design Philosophy:* Eliminates feature bloat, social feeds, streaks, and AI chatbots. Focused strictly on effortless daily memory preservation.
+* **Privacy Matters (The Master Pillar):**
+  * *Handwritten Annotation:* `"Privacy Matters -> Main point: Password, Fingerprint, Face Recognition."`
+  * *Architecture:* Local-first device encryption. Zero cloud telemetry.
+* **Multilingual & Mixed-Language Voice Engine (Manglish / Mother Tongue):**
+  * *Handwritten Annotation:* `"Users preferable language: [Default English while speaking] -> can mix up languages. Ex: Mother tongue + some english words. Can choose multiple languages. Text: Store in 'chosen language' -> Ex speaks in Malayalam -> store in Manglish (if language selected is eng) / Malayalam + English."`
+  * *Cultural Nuance:* Honors how real people speak. Allows seamless mixing of Malayalam and English (Manglish) without auto-correct destroying colloquial phrases.
+* **Episodic Search Engine & Calendar Anchor:**
+  * *Handwritten Annotation:* `"Calender -> Reminder: 'Keywords for each day.' If I search for 'Housewarming' in search button it will show that day's diary. Day/Date/Month/Year is Mandatory / Ex: - '2-3 Months before', 'April', '15/10/26', '2026'. Anything works but something should be there then only will able to select."`
+  * *Search Architecture:* Enables retrospective retrieval across past months (e.g. searching 6 months ago) using flexible natural-language date filters or specific event keywords.
+
+---
+
+### Sheet 05: Architectural Systems, Anniversary Loops, Tear a Page & Handwriting Fonts
+*The long-term emotional features that transform an app into a lifelong personal keepsake.*
+
+![Rough Sketch 5: Architectural Systems, Anniversary Loops, Tear a Page with Private Code, Manifestations, and Regional Handwriting Fonts](./assets/sketches/sketch_05_manifestation_security_fonts.jpg)
+
+* **"Note This Day As" & 1-Year Milestone Anniversaries:**
+  * *Handwritten Annotation:* `"Option called 'Note this day as' -> so user can note that day and the app will store and remind every year."`
+  * *Emotional Impact:* Automatically anchors special life events (housewarming, wedding, moving to Germany) and triggers warm anniversary notifications exactly 1 or 2 years later.
+* **Zero-AI & Zero-Subscription Architecture:**
+  * *Handwritten Annotation:* `"No AI and NO subscription. No email connected -> password recovery? (fingerprint / FaceID). Voice input without internet possible? If no account connected, how will users get their acc in different device?"`
+  * *Engineered Resolution:* 100% free forever; local-first cryptographic export allows users to transfer their journal safely between devices using an encrypted backup file without cloud subscription servers.
+* **"Tearing a Page from My Diary" (Friendship Keepsake):**
+  * *Handwritten Annotation:* `"Sharing thoughts to other -> like 'Tearing a page from my diary' -> Autobiography -> tearing a page from my journal -> each user have pvt code. Can share the pvt code."`
+  * *Privacy Protocol:* Allows sharing a single beautiful memory with a friend via an encrypted private link/passcode, while the rest of the journal remains private and locked.
+* **Manifestation Vision Board & Caring Notifications:**
+  * *Handwritten Annotation:* `"Manifestation -> Vision Board. Manifestation -> Notification."`
+  * *Interaction Model:* Periodic, discreet, caring notifications modeled after Zomato's conversational tone to nudge the user toward their goals without revealing personal aspirations on the lock screen.
+* **Authentic Regional Handwriting Typography:**
+  * *Handwritten Annotation:* `"Diary - Our own handwriting. If it is difficult to write -> Malayalam: Chilanka, English: Caveat / Patrick Hand."`
+  * *Typographic Craft:* Uses authentic handwriting fonts that look like human ink on paper rather than generic system sans-serifs.
+
+---
+
+### Sheet 06: Voice Emotion Capsule & 1-Month Auto-Pruning Audio Storage
+*Solving the emotional need to hear past voice recordings while maintaining a 100% free subscription model.*
+
+![Rough Sketch 6: Voice Capsule Retention & 1-Month Auto-Pruning Audio Cache](./assets/sketches/sketch_06_voice_capsule_1month_cache.jpg)
+
+* **The Audio Emotion Capsule:**
+  * *Handwritten Annotation:* `"Something directly from the page. If the user want to hear their diary -> Recorded voice can be played. Sometimes want to hear the voice 'what emotions' was there during recording."`
+  * *Emotional Need:* Reading text tells *what* happened; hearing the voice note reveals the *emotion, laughter, pause, and vulnerability* of that day.
+* **30-Day Auto-Pruning Engine (Zero Server Costs):**
+  * *Handwritten Annotation:* `"Voice saved 1 month. After that it will be gone."`
+  * *Technical Solution:* To eliminate expensive cloud storage fees and prevent device memory bloat, routine daily audio notes are kept locally for **30 days** and then automatically pruned. If the user wishes to keep an audio recording forever, they simply tap the **Star (🌟)** icon to save it permanently in their starred audio vault.
 
 ---
 
@@ -840,24 +956,86 @@ Through open and closed card sorting exercises with 10 test participants, 32 pot
 
 ---
 
-## 33. TYPOGRAPHY & COLOR SYSTEMS
+## 33. COLOR PALETTE ARCHITECTURE & TYPOGRAPHY SYSTEM
+
+The visual identity of **TO MYSELF** is grounded in the organic tactility of physical bookbinding, high-end editorial stationery, and warm human craftsmanship. Rather than adopting the cold, sterile blue-gray of corporate productivity tools or the childish neon of generic diary apps, TO MYSELF implements a dedicated three-tier color architecture:
+
+---
+
+### I. The Master Brand Palette: Brown, Beige & White
+*The foundational stationery identity present across all physical materials, book covers, and canvas papers.*
 
 ```
-THEME 1: "SIMPLE" (CLASSIC & MINIMAL FOR 40s/50s)
-█ #FDFBF7 (Alabaster Cream Paper)   █ #1F1B18 (Charcoal Diary Ink)
-█ #B8977E (Warm Kraft Paper)        █ #1A1A1A (Matte Black Binder Clip)
-
-THEME 2: "VIBRANT" (CREATIVE COLLAGE FOR YOUTH)
-█ #0055FF (Cobalt Blue Block)       █ #FFDE00 (Canary Yellow Scrap)
-█ #7DB02B (Avocado Green Accent)    █ #8B5CF6 (Lavender Photo Chin)
-█ #C0C0C0 (Silver Wire Paper Clip)  █ #0D0E12 (Crisp Zine Text)
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│ MASTER BRAND PALETTE: BROWN • BEIGE • WHITE                                            │
+├──────────────────┬──────────────────┬──────────────────┬───────────────────────────────┤
+│ COLOR NAME       │ HEX CODE         │ RGB VALUE        │ BRAND ROLE & APPLICATION      │
+├──────────────────┼──────────────────┼──────────────────┼───────────────────────────────┤
+│ Saddle Brown     │ #5A3825          │ rgb(90, 56, 37)  │ Book cover leather, spine     │
+│ Deep Chestnut    │ #3A2312          │ rgb(58, 35, 18)  │ Debossed logos, binding stitch│
+│ Oatmeal Beige    │ #EADCC9          │ rgb(234, 220, 201│ Upper book cover, paper grain │
+│ Warm Kraft       │ #D4C3A3          │ rgb(212, 195, 163│ Torn memo scraps, index tabs  │
+│ Alabaster White  │ #FDFBF7          │ rgb(253, 251, 247│ Core notebook page canvas     │
+│ Archival White   │ #FFFFFF          │ rgb(255, 255, 255│ Polaroid photo borders, cards │
+└──────────────────┴──────────────────┴──────────────────┴───────────────────────────────┘
 ```
 
+---
+
+### II. Theme 1: Simple Theme (Classic & Minimal / 40s–50s Cohort)
+*Designed for mature adults and traditional diary writers. A serene, quiet palette composed strictly of **Gray, Black, White, Brown, and Beige**.*
+
+#### Color Palette Breakdown (What All Colors Come Where):
+
+| Color Group | Color Name | Hex Code | What All Colors Come Where (UI Placement & Rationale) |
+| :--- | :--- | :--- | :--- |
+| **White** | Alabaster Paper White | `#FDFBF7` | **Main Page Canvas:** The warm, non-glare cream paper background that reduces bedtime eye strain. |
+| **White** | Pure Archival White | `#FFFFFF` | **Photo Frames & Input Fields:** Clean, crisp borders for personal portrait stamps and form text fields. |
+| **Beige** | Warm Oatmeal Linen | `#EADCC9` | **Upper Cover & Desk Flavour:** The natural textured upper half of the split book cover and subtle card backdrops. |
+| **Beige** | Vintage Kraft Paper | `#D4C3A3` | **Profile & Memo Cards:** The "This Journal Belongs To" spiral index card and pinned quote paper scraps. |
+| **Brown** | Saddle Leather Brown | `#5A3825` | **Lower Cover & Primary CTAs:** The rich leather lower split cover, debossed brand headers, and wooden pencil body. |
+| **Brown** | Deep Espresso Brown | `#3A2312` | **Binding Details:** Perimeter cover stitching, book spine ridge shadows, and primary action text accents. |
+| **Gray** | Soft Notebook Gray | `#D1CCC0` | **Ruled Notebook Lines:** Subtle horizontal rules on the writing canvas that guide the eye without competing with text. |
+| **Gray** | Charcoal Slate Gray | `#8E8880` | **Inactive Elements:** Inactive date ribbon circles, placeholder text, secondary timestamps, and audio tracks. |
+| **Black** | Diary Ink Black | `#1F1B18` | **Primary Typography:** Spoken journal text, serif section titles, and high-contrast readability headers. |
+| **Black** | Matte Black Steel | `#111111` | **Hardware Stationery:** The heavy matte-black steel binder clip holding the top margin of the daily page. |
+
+---
+
+### III. Theme 2: Vibrant Theme (Creative Collage / Youth Cohort)
+*Designed for youngsters, design students, and visual scrapbookers. Combines the foundational **Brown, Beige, and White** stationery base with **Pastel Shades of VIBGYOR** (Violet, Indigo, Blue, Green, Yellow, Orange, Red).*
+
+#### Color Palette Breakdown (What All Colors Come Where):
+
+| VIBGYOR Tone | Pastel Shade | Hex Code | What All Colors Come Where (UI Placement & Rationale) |
+| :--- | :--- | :--- | :--- |
+| **V - Violet** | Pastel Lilac Mist | `#E9D8FD` | **Manifestation & Vision Board:** Pinned spiritual quote cards, vision board cards, and night-time intention badges. |
+| **I - Indigo** | Pastel Periwinkle | `#C7D2FE` | **Voice Waveforms & Audio Capsules:** The real-time voice recording waveform bars, audio playback scrubbers, and 60-second timer pills. |
+| **B - Blue** | Pastel Sky Blue | `#BAE6FD` | **Washi Tapes & Date Ribbon:** Diagonal washi tape strips holding polaroids, active date ribbon selectors, and camera triggers. |
+| **G - Green** | Pastel Pistachio Mint| `#BBF7D0` | **Save Confirmation & Growth:** The analog swipe-to-save slider track (*"Another day kept ✨"* / *"Remembered"*), success stamps, and leaf clips. |
+| **Y - Yellow** | Pastel Buttercream | `#FEF08A` | **Starred Audio & Highlights:** The Starred (🌟) voice capsule buttons, handwritten text highlight blocks, and sticky memo notes. |
+| **O - Orange** | Pastel Warm Peach | `#FED7AA` | **Milestone Anniversaries:** The *"Note this day as"* milestone badge (1-year housewarming reminder), cafe receipts, and vintage ticket stubs. |
+| **R - Red** | Pastel Rose Blush | `#FECDD3` | **"Tear a Page" Keepsake:** The perforated friendship share cards, envelope seals, heart navigation icon, and private friend access code chips. |
+| **Base Neutrals**| Brown, Beige, White | `#5A3825` / `#EADCC9` / `#FDFBF7` | **Physical Stationery Foundation:** Two-tone leather book cover, kraft paper base, wire clips, and cream lined writing spread. |
+
+---
+
+### IV. Typography Architecture & Regional Handwriting Fonts
+*Directly realizing the user's sketchbook specification for authentic handwriting and high-contrast editorial craft.*
+
 ```
-TYPOGRAPHY SYSTEM (CONTEMPORARY EDITORIAL — ZERO CURSIVE SCRIPT)
-• Body Text: 'DM Sans', 'Inter' (16px / 28px Line-Height aligned to notebook rules)
-• Primary Display & Dates: 'Playfair Display', 'Cinzel' (Simple) / 'Space Grotesk' (Vibrant)
-• Archival Meta & Folios: 'JetBrains Mono' (Timestamps, PIN digits, audio durations)
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│ TYPOGRAPHY ARCHITECTURE: EDITORIAL HEADS & AUTHENTIC HANDWRITING                       │
+├──────────────────┬──────────────────────────┬──────────────────────────────────────────┤
+│ ROLE             │ FONT FAMILY              │ TYPOGRAPHIC ATTRIBUTES & USAGE           │
+├──────────────────┼──────────────────────────┼──────────────────────────────────────────┤
+│ Malayalam Diary  │ Chilanka                 │ Authentic Malayalam human handwriting.   │
+│ English Diary    │ Caveat / Patrick Hand    │ Spontaneous organic cursive/print ink.   │
+│ Editorial Titles │ Playfair Display         │ High-contrast editorial serif headlines. │
+│ Contemporary Mod │ Space Grotesk            │ Bold, structural zine display typography.│
+│ Lined Body Sans  │ DM Sans / Inter          │ 16px font with 28px line-height on rules.│
+│ Archival Meta    │ JetBrains Mono           │ Timestamps, PIN digits, audio durations. │
+└──────────────────┴──────────────────────────┴──────────────────────────────────────────┘
 ```
 
 ---
