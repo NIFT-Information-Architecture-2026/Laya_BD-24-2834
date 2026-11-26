@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Dear Diary — The Multimodal Memory Archive</title>
+  <title>TO MYSELF — The Editorial Journal Book</title>
   
-  <!-- Typography & Regional Authentic Handwriting Stacks -->
+  <!-- Contemporary Editorial Typography (No Cursive) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Chilanka&family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600;700&family=Kalam:wght@300;400;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -68,7 +68,7 @@
     <header class="editorial-nav-bar">
       <div class="curator-brand">
         <span class="brand-sub">NIFT HYDERABAD • FASHION COMMUNICATION</span>
-        <h1 class="brand-title">DEAR DIARY <span class="badge-tag">BD-24-2834</span></h1>
+        <h1 class="brand-title">TO MYSELF <span class="badge-tag">BD-24-2834</span></h1>
       </div>
 
       <div class="viewport-controls">
@@ -102,97 +102,242 @@
       <main class="app-viewport" id="appViewport">
 
         <!-- ========================================================
-             SCREEN -1: THE DIARY FRONT COVER (EDITORIAL FRONTISPIECE)
+             SCREEN -1: THE DIARY FRONT COVER (TWO-TONE EDITORIAL FRONTISPIECE)
              ======================================================== -->
         <section class="app-screen screen-cover active" id="screenCover">
-          <div class="diary-cover-card" id="diaryCoverCard" title="Tap or swipe to open your diary">
-            <div class="cover-leather-grain"></div>
-            <div class="cover-perimeter-stitching"></div>
-            <div class="cover-brass-corners">
-              <span class="corner tl"></span><span class="corner tr"></span>
-              <span class="corner bl"></span><span class="corner br"></span>
-            </div>
+          <div class="diary-cover-card" id="diaryCoverCard" title="Tap or click to open your journal">
             
-            <div class="cover-center-seal">
-              <div class="cover-padlock-emboss">
-                <svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" fill="var(--brass-fill)"></rect>
-                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  <circle cx="12" cy="16" r="1.5" fill="#2C2523"></circle>
+            <!-- Top Half: Warm Natural Beige with 2026 stamp and Technical Fountain Pen -->
+            <div class="cover-half-beige">
+              <div class="cover-header-meta">
+                <span class="cover-year-stamp">2026</span>
+                <span class="cover-collection-badge">ARCHIVE VOL. 01</span>
+              </div>
+
+              <!-- Technical Fine-Line Fountain Pen Illustration (User Sketch 1) -->
+              <div class="cover-technical-pen" title="Fine-line Technical Fountain Pen">
+                <svg viewBox="0 0 70 280" width="56" height="220" fill="none" class="pen-svg">
+                  <!-- Pen Nib -->
+                  <polygon points="35,10 22,58 48,58" fill="#D4AF37" stroke="#8F6F2B" stroke-width="1.5" />
+                  <!-- Nib breathing hole and slit -->
+                  <line x1="35" y1="18" x2="35" y2="45" stroke="#4A3B18" stroke-width="1.2" />
+                  <circle cx="35" cy="36" r="2" fill="#4A3B18" />
+                  <!-- Nib metallic collar / section -->
+                  <rect x="22" y="58" width="26" height="14" rx="1" fill="#2C2523" stroke="#111" stroke-width="1.2" />
+                  <line x1="22" y1="65" x2="48" y2="65" stroke="#C5A059" stroke-width="1" />
+                  <!-- Grip Section -->
+                  <rect x="24" y="72" width="22" height="38" rx="2" fill="#1F2328" stroke="#111" stroke-width="1.2" />
+                  <line x1="26" y1="84" x2="44" y2="84" stroke="rgba(255,255,255,0.2)" stroke-width="0.8" />
+                  <!-- Thread Ring -->
+                  <rect x="21" y="110" width="28" height="8" rx="1" fill="#D4AF37" stroke="#8F6F2B" stroke-width="1" />
+                  <!-- Upper Barrel (crossing the two-tone border) -->
+                  <path d="M21,118 L21,240 Q21,260 35,260 Q49,260 49,240 L49,118 Z" fill="#2C2523" stroke="#151211" stroke-width="1.5" />
+                  <!-- Pen Metal Pocket Clip -->
+                  <rect x="32" y="125" width="6" height="95" rx="3" fill="#E6C675" stroke="#8F6F2B" stroke-width="1" />
+                  <circle cx="35" cy="216" r="3" fill="#D4AF37" />
                 </svg>
               </div>
-              <h1 class="cover-gold-title">DEAR DIARY</h1>
-              <p class="cover-gold-subtitle">THE MULTIMODAL MEMORY ARCHIVE</p>
-              <div class="cover-divider-flourish">✦ ✦ ✦</div>
-              <span class="cover-gold-dept">NIFT HYDERABAD • BD-24-2834</span>
-            </div>
 
-            <!-- Vertical Elastic Band with Brass Clasp Medallion -->
-            <div class="cover-elastic-band">
-              <span class="brass-clasp-medallion">✦</span>
-            </div>
-
-            <!-- Hanging Satin Ribbon Bookmark Tip -->
-            <div class="cover-ribbon-tip"></div>
-
-            <div class="cover-tap-prompt">
-              <span class="turn-page-icon">📖 ➔</span>
-              <span class="turn-prompt-text">Tap cover to turn page & open</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- ========================================================
-             SCREEN 0B: FIRST-TIME WELCOME & LANGUAGE ONBOARDING
-             ======================================================== -->
-        <section class="app-screen screen-onboarding" id="screenOnboarding">
-          <div class="onboarding-card">
-            <div class="onboarding-header">
-              <span class="onboarding-feather">🪶</span>
-              <h2 class="onboarding-title">Welcome to Your Sanctuary</h2>
-              <p class="onboarding-sub">Select your primary speech & ink handwriting language</p>
-            </div>
-
-            <div class="onboarding-lang-grid">
-              <button class="lang-choice-card active" data-lang="ml-IN">
-                <span class="lang-native">മലയാളം</span>
-                <span class="lang-roman">Malayalam (Chilanka)</span>
-              </button>
-              <button class="lang-choice-card" data-lang="en-IN">
-                <span class="lang-native">English</span>
-                <span class="lang-roman">India (Caveat)</span>
-              </button>
-              <button class="lang-choice-card" data-lang="hi-IN">
-                <span class="lang-native">हिंदी</span>
-                <span class="lang-roman">Hindi (Kalam)</span>
-              </button>
-              <button class="lang-choice-card" data-lang="ta-IN">
-                <span class="lang-native">தமிழ்</span>
-                <span class="lang-roman">Tamil</span>
-              </button>
-              <button class="lang-choice-card" data-lang="te-IN">
-                <span class="lang-native">తెలుగు</span>
-                <span class="lang-roman">Telugu</span>
-              </button>
-            </div>
-
-            <div class="onboarding-binding-select">
-              <label>Choose Your Journal Binding:</label>
-              <div class="binding-pill-group">
-                <button class="binding-pill active" data-theme="theme-traveler">🧭 Traveler's Leather</button>
-                <button class="binding-pill" data-theme="theme-spiral">🌀 Silver Spiral</button>
-                <button class="binding-pill" data-theme="theme-pastel">🎀 Muted Pastel</button>
+              <!-- Cover Subtle Debossed Title -->
+              <div class="cover-title-wrap">
+                <h1 class="cover-brand-title">TO MYSELF</h1>
+                <p class="cover-brand-sub">THE EDITORIAL JOURNAL BOOK</p>
               </div>
             </div>
 
-            <button class="btn-primary-wide" id="btnContinueFromOnboarding">
-              Open Privacy Vault 🔒
-            </button>
+            <!-- Bottom Half: Rich Saddle Brown Leather / Cloth Grain -->
+            <div class="cover-half-brown">
+              <div class="cover-leather-grain"></div>
+              <div class="cover-perimeter-stitching"></div>
+              
+              <div class="cover-bottom-action-dock">
+                <button class="btn-cover-login" id="btnCoverLogin" title="Begin with your journal">
+                  <span class="btn-login-text">Log in / Sign in</span>
+                  <span class="btn-login-arrow">➔</span>
+                </button>
+                <span class="cover-first-time-hint">First time on app • Tap to enter</span>
+                <span class="cover-author-tag">Laya • BD-24-2834 • NIFT Hyderabad</span>
+              </div>
+            </div>
+
+            <!-- Vertical Satin Ribbon Bookmark Tip -->
+            <div class="cover-ribbon-tip"></div>
           </div>
         </section>
 
         <!-- ========================================================
-             SCREEN 0: THE PRIVACY VAULT (PASSCODE LOCK SCREEN)
+             SCREEN 0A: THIS JOURNAL BELONGS TO (PROFILE SETUP - SKETCH 2)
+             ======================================================== -->
+        <section class="app-screen screen-onboarding" id="screenOnboarding">
+          <div class="onboarding-card journal-belongs-card">
+            
+            <!-- Spiral Binding Header Coil -->
+            <div class="card-spiral-binding">
+              <span class="spiral-ring"></span><span class="spiral-ring"></span>
+              <span class="spiral-ring"></span><span class="spiral-ring"></span>
+              <span class="spiral-ring"></span><span class="spiral-ring"></span>
+              <span class="spiral-ring"></span><span class="spiral-ring"></span>
+              <span class="spiral-ring"></span><span class="spiral-ring"></span>
+            </div>
+
+            <div class="belongs-header">
+              <span class="belongs-year">2026</span>
+              <h2 class="belongs-title">THIS JOURNAL<br>BELONGS TO</h2>
+              <div class="belongs-separator">✦ ✦ ✦</div>
+            </div>
+
+            <!-- Circular Photo Stamp (Personal Details - Add Image) -->
+            <div class="profile-photo-stage">
+              <label class="profile-photo-circle" id="profilePhotoLabel" title="Click to upload profile photo">
+                <img src="assets/editorial_showcase.jpg" alt="Profile" id="profilePreviewImg" class="profile-preview-img">
+                <div class="photo-upload-overlay">
+                  <span class="photo-plus-symbol">+</span>
+                  <span class="photo-upload-hint">Add Image</span>
+                </div>
+                <input type="file" id="inputProfileAvatar" accept="image/*" style="display: none;">
+              </label>
+              <span class="photo-caption-note">Personal Details • Tap circle to update picture</span>
+            </div>
+
+            <!-- Form Fields -->
+            <div class="belongs-form-group">
+              <div class="belongs-input-row">
+                <label for="inputProfileName">Name:</label>
+                <input type="text" id="inputProfileName" class="belongs-input-field" value="Laya" placeholder="Enter your name">
+              </div>
+
+              <div class="belongs-input-row">
+                <label for="inputProfileAge">Age:</label>
+                <input type="number" id="inputProfileAge" class="belongs-input-field" value="20" placeholder="Your age">
+              </div>
+
+              <div class="belongs-input-row">
+                <label for="selectProfileLang">Language:</label>
+                <select id="selectProfileLang" class="belongs-input-field belongs-select">
+                  <option value="en-ml" selected>English + Malayalam (Manglish)</option>
+                  <option value="en-IN">English (India)</option>
+                  <option value="ml-IN">മലയാളം (Malayalam)</option>
+                  <option value="hi-IN">हिंदी (Hindi)</option>
+                  <option value="ta-IN">தமிழ் (Tamil)</option>
+                  <option value="te-IN">తెలుగు (Telugu)</option>
+                </select>
+              </div>
+
+              <div class="belongs-input-row vertical">
+                <label for="inputProfileAbout">About Me:</label>
+                <textarea id="inputProfileAbout" class="belongs-textarea-field" rows="2" placeholder="Tell your journal about you...">Fashion Communication student at NIFT Hyderabad. Archiving my daily thoughts, design juries, and memories.</textarea>
+              </div>
+            </div>
+
+            <!-- Hand-drawn Wooden Pencil Shaped Next Button (Sketch 2) -->
+            <div class="pencil-button-wrapper">
+              <button class="btn-pencil-next" id="btnNextFromProfile" title="Proceed to Aesthetic Theme selection">
+                <div class="pencil-body">
+                  <span class="pencil-ferrule"></span>
+                  <span class="pencil-eraser"></span>
+                  <span class="pencil-label">NEXT</span>
+                </div>
+                <div class="pencil-cone">
+                  <div class="pencil-wood"></div>
+                  <div class="pencil-graphite">➔</div>
+                </div>
+              </button>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             SCREEN 0B: CHOOSE YOUR AESTHETIC (THEME SELECTION - SKETCH 3)
+             ======================================================== -->
+        <section class="app-screen screen-theme-select" id="screenThemeSelect">
+          <div class="theme-select-card">
+            
+            <!-- Simulated Washi Tape Header Strip -->
+            <div class="theme-card-tape">
+              <span class="tape-text">THEME • 2026</span>
+            </div>
+
+            <div class="theme-header">
+              <h2 class="theme-headline">CHOOSE YOUR AESTHETIC</h2>
+              <p class="theme-subtext">Two distinct editorial design languages. Professional, tactile, zero cartoonish clutter.</p>
+            </div>
+
+            <!-- Two Interactive Selection Cards: Simple vs Vibrant -->
+            <div class="theme-cards-stack">
+              
+              <!-- 1. The Simple Theme (Minimalist Archival Book) -->
+              <div class="theme-choice-card active" id="themeCardSimple" data-theme="theme-simple">
+                <div class="theme-card-topbar">
+                  <span class="theme-badge-pill">Aesthetic 01</span>
+                  <span class="theme-select-indicator">✓ Active</span>
+                </div>
+                <h3 class="theme-card-name">1. Simple</h3>
+                <p class="theme-card-genre">The Minimalist Archival Book</p>
+                <div class="theme-card-swatches">
+                  <span class="swatch-circle" style="background: #FDFBF7; border: 1px solid #D8D2C5;" title="Cream Paper"></span>
+                  <span class="swatch-circle" style="background: #2C2523;" title="Charcoal Ink"></span>
+                  <span class="swatch-circle" style="background: #B8977E;" title="Kraft Paper"></span>
+                  <span class="swatch-circle" style="background: #111111;" title="Matte Black Clip"></span>
+                </div>
+                <p class="theme-card-manifesto">
+                  Monochrome B&W, warm alabaster cream, kraft paper texture, matte black binder clip, clean Kinfolk editorial typography.
+                </p>
+                <div class="theme-card-mini-preview preview-simple">
+                  <span class="mini-clip-binder"></span>
+                  <span class="mini-line l1"></span>
+                  <span class="mini-line l2"></span>
+                  <span class="mini-line l3"></span>
+                </div>
+              </div>
+
+              <!-- 2. The Vibrant Theme (The Contemporary Pop Zine) -->
+              <div class="theme-choice-card" id="themeCardVibrant" data-theme="theme-vibrant">
+                <div class="theme-card-topbar">
+                  <span class="theme-badge-pill">Aesthetic 02</span>
+                  <span class="theme-select-indicator">Select</span>
+                </div>
+                <h3 class="theme-card-name">2. Vibrant</h3>
+                <p class="theme-card-genre">The Contemporary Color-Block Zine</p>
+                <div class="theme-card-swatches">
+                  <span class="swatch-circle" style="background: #0055FF;" title="Cobalt Blue"></span>
+                  <span class="swatch-circle" style="background: #FFDE00;" title="Canary Yellow"></span>
+                  <span class="swatch-circle" style="background: #7DB02B;" title="Avocado Green"></span>
+                  <span class="swatch-circle" style="background: #8B5CF6;" title="Lavender Purple"></span>
+                </div>
+                <p class="theme-card-manifesto">
+                  Bold graphic color blocks, silver wire paper clip, barcode labels, graphic typography (Seoul & Tokyo contemporary zine aesthetic).
+                </p>
+                <div class="theme-card-mini-preview preview-vibrant">
+                  <span class="mini-clip-silver-wire"></span>
+                  <span class="mini-block b-blue"></span>
+                  <span class="mini-block b-yellow"></span>
+                  <span class="mini-barcode">||||||||</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Hand-drawn Wooden Pencil Shaped Next Button (Sketch 3) -->
+            <div class="pencil-button-wrapper">
+              <button class="btn-pencil-next" id="btnNextFromTheme" title="Proceed to Passcode Vault setup">
+                <div class="pencil-body">
+                  <span class="pencil-ferrule"></span>
+                  <span class="pencil-eraser"></span>
+                  <span class="pencil-label">NEXT</span>
+                </div>
+                <div class="pencil-cone">
+                  <div class="pencil-wood"></div>
+                  <div class="pencil-graphite">➔</div>
+                </div>
+              </button>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             SCREEN 0C: THE PRIVACY VAULT (PASSCODE LOCK SCREEN - SKETCH 4)
              ======================================================== -->
         <section class="app-screen screen-lock" id="screenLock">
           <div class="lock-backdrop">
@@ -204,8 +349,8 @@
                   <circle cx="12" cy="16" r="1.5" fill="#2C2523"></circle>
                 </svg>
               </div>
-              <h2 class="lock-title">DEAR DIARY</h2>
-              <p class="lock-tagline">"A quiet sanctuary for your voice."</p>
+              <h2 class="lock-title">LOCK YOUR STORY</h2>
+              <p class="lock-tagline">"Seal your page with 4-digit security."</p>
             </div>
 
             <!-- PIN Display Dots -->
@@ -248,7 +393,7 @@
         </section>
 
         <!-- ========================================================
-             SCREEN: THE SANCTUARY VOICE HUB (HUGE VOICE RECORDER GATE)
+             SCREEN 1: THE SANCTUARY VOICE HUB (SKETCHES 5 & 6)
              ======================================================== -->
         <section class="app-screen screen-sanctuary" id="screenSanctuary">
           <!-- Top Utility Bar -->
@@ -258,23 +403,62 @@
             </button>
             <div class="topbar-branding">
               <span class="topbar-lock-icon">🔒</span>
-              <span class="topbar-title">DEAR DIARY</span>
+              <span class="topbar-title">TO MYSELF</span>
             </div>
             <div class="topbar-right-actions">
-              <button class="icon-btn-text" id="btnOpenArchiveFromSanctuary" title="View Past Diary Pages">
-                <span class="btn-icon">📖</span>
-                <span class="btn-label">Archive</span>
+              <button class="icon-btn" id="btnSanctuarySearch" title="Search Memory Archive">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
               </button>
             </div>
           </header>
 
           <div class="sanctuary-hub-body">
-            <div class="sanctuary-hub-date">
-              <span class="hub-day-name" id="hubDayName">Tuesday, 14 October 2026</span>
-              <span class="hub-whisper-motto">"A quiet sanctuary for your voice."</span>
+            
+            <!-- User Greeting & 2026 Archive Badge (Sketch 6) -->
+            <div class="sanctuary-hub-header">
+              <div class="hub-user-col">
+                <h2 class="hub-user-greeting" id="hubGreeting">Hello Laya ✨</h2>
+                <p class="hub-whisper-motto">"A quiet sanctuary for your voice."</p>
+              </div>
+              <span class="hub-year-pill">2026 ARCHIVE</span>
             </div>
 
-            <!-- THE HUGE VOICE RECORDER ICON EMBLEM -->
+            <!-- Horizontal Scrollable Date Ribbon (Sketch 6) -->
+            <div class="date-ribbon-container">
+              <div class="date-ribbon" id="dateRibbon">
+                <button class="date-chip" data-date="2026-10-11">
+                  <span class="date-day-abbr">Sun</span>
+                  <span class="date-day-num">11</span>
+                </button>
+                <button class="date-chip" data-date="2026-10-12">
+                  <span class="date-day-abbr">Mon</span>
+                  <span class="date-day-num">12</span>
+                </button>
+                <button class="date-chip" data-date="2026-10-13">
+                  <span class="date-day-abbr">Tue</span>
+                  <span class="date-day-num">13</span>
+                </button>
+                <button class="date-chip active" data-date="2026-10-14">
+                  <span class="date-day-abbr">Wed</span>
+                  <span class="date-day-num">14</span>
+                  <span class="date-dot"></span>
+                </button>
+                <button class="date-chip" data-date="2026-10-15">
+                  <span class="date-day-abbr">Thu</span>
+                  <span class="date-day-num">15</span>
+                </button>
+                <button class="date-chip" data-date="2026-10-16">
+                  <span class="date-day-abbr">Fri</span>
+                  <span class="date-day-num">16</span>
+                </button>
+                <button class="date-chip" data-date="2026-10-17">
+                  <span class="date-day-abbr">Sat</span>
+                  <span class="date-day-num">17</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- THE HUGE VOICE RECORDER ICON EMBLEM (Sketch 6) -->
             <div class="huge-voice-recorder-stage">
               <div class="recorder-aura-ring r1"></div>
               <div class="recorder-aura-ring r2"></div>
@@ -287,13 +471,13 @@
               </button>
               
               <h3 class="huge-mic-title">Tap to Speak Your Day</h3>
-              <p class="huge-mic-caption" id="hubLangCaption">Transcribing live into മലയാളം Chilanka cursive ink</p>
+              <p class="huge-mic-caption" id="hubLangCaption">Live Speech-to-Text transcribing into clean editorial typography</p>
             </div>
 
             <!-- Quiet Fallback Action & Quick Memory Preview -->
             <div class="sanctuary-hub-footer">
               <button class="btn-quiet-write" id="btnQuietWrite" title="Write with keyboard directly on the lines">
-                <span>⌨️</span> Or tap to write quietly with ink pen
+                <span>⌨️</span> Or tap to write quietly with pen
               </button>
               
               <div class="recent-memory-glance" id="btnRecentGlance" title="Click to view latest journal page">
@@ -301,7 +485,34 @@
                 <p class="glance-text">"ഇന്ന് കോളേജിൽ വച്ച് ജൂറി കഴിഞ്ഞു... It went well! NIFT Jury Day ✨"</p>
               </div>
             </div>
+
           </div>
+
+          <!-- 5-BUTTON BOTTOM DOCK (Sketches 5 & 6) -->
+          <nav class="sanctuary-bottom-dock" id="sanctuaryBottomDock">
+            <button class="dock-btn active" id="dockBtnHome" title="Home Sanctuary">
+              <span class="dock-btn-icon">🏠</span>
+              <span class="dock-btn-label">Home</span>
+            </button>
+            <button class="dock-btn" id="dockBtnSearch" title="Search Keywords & Dates">
+              <span class="dock-btn-icon">🔍</span>
+              <span class="dock-btn-label">Search</span>
+            </button>
+            <button class="dock-btn dock-btn-center" id="dockBtnStudio" title="Open Daily Canvas Page">
+              <div class="center-btn-disc">
+                <span class="dock-btn-icon">📖</span>
+              </div>
+              <span class="dock-btn-label">Studio</span>
+            </button>
+            <button class="dock-btn" id="dockBtnProfile" title="Profile Details">
+              <span class="dock-btn-icon">👤</span>
+              <span class="dock-btn-label">Profile</span>
+            </button>
+            <button class="dock-btn" id="dockBtnKeepsakes" title="Keepsakes & Manifestations">
+              <span class="dock-btn-icon">💌</span>
+              <span class="dock-btn-label">Keepsakes</span>
+            </button>
+          </nav>
         </section>
 
         <!-- ========================================================
@@ -429,6 +640,12 @@
             </button>
           </header>
 
+          <!-- Top Keywords Bar (User Sketch 7) -->
+          <div class="canvas-keywords-bar" id="canvasKeywordsBar">
+            <span class="keywords-label">Keywords:</span>
+            <input type="text" id="keywordsInput" class="keywords-input" placeholder="#nift #juryday #fashion (type keywords to index this day)" value="#nift #juryday #fashion">
+          </div>
+
           <!-- Perforated Tear-Line Notice in Top Corner -->
           <div class="corner-tear-tag" id="btnTriggerTear" title="Tear a Page to create a safe keepsake letter">
             <span class="tear-scissors">✂</span>
@@ -441,11 +658,8 @@
             <div class="selector-item">
               <label>Theme:</label>
               <select id="selectTheme">
-                <option value="theme-traveler">1. 🧭 Traveler's Leather</option>
-                <option value="theme-spiral">2. 🌀 Silver Spiral Zine</option>
-                <option value="theme-pastel">3. 🎀 Muted Pastel Cloth</option>
-                <option value="theme-paper">4. Classic Paper</option>
-                <option value="theme-midnight">5. Midnight Noir</option>
+                <option value="theme-simple" selected>1. 📄 Simple (Minimalist Archive)</option>
+                <option value="theme-vibrant">2. 🎨 Vibrant (Color-Block Pop Zine)</option>
               </select>
             </div>
             <div class="selector-item">
@@ -469,8 +683,9 @@
             <div class="selector-item">
               <label>Speech:</label>
               <select id="selectSpeechLang">
-                <option value="ml-IN">മലയാളം (Malayalam)</option>
+                <option value="en-ml">English + Malayalam</option>
                 <option value="en-IN">English (India)</option>
+                <option value="ml-IN">മലയാളം (Malayalam)</option>
                 <option value="hi-IN">हिंदी (Hindi)</option>
                 <option value="ta-IN">தமிழ் (Tamil)</option>
                 <option value="te-IN">తెలుగు (Telugu)</option>
@@ -500,7 +715,7 @@
 
               <!-- Page Title / Date in Editorial Serif -->
               <div class="sheet-header">
-                <h2 class="sheet-title">DEAR DIARY</h2>
+                <h2 class="sheet-title">TO MYSELF</h2>
                 <div class="sheet-meta">
                   <span class="sheet-date-text" id="sheetDateDisplay">Tuesday, 14 October 2026</span>
                   <button class="milestone-star-btn" id="btnToggleMilestone" title="Mark this day as a Milestone (🌟)">
@@ -510,7 +725,7 @@
                 </div>
               </div>
 
-              <!-- Margin Audio Player Pill -->
+              <!-- Margin Audio Player Pill with Swipe-to-Save (Sketch 6 & 7) -->
               <div class="margin-audio-pill" id="marginAudioPill" title="Audio recording for today">
                 <button class="audio-play-toggle" id="btnToggleAudio">
                   <span class="audio-play-icon">▶</span>
@@ -521,12 +736,19 @@
                   <span class="sw-bar"></span><span class="sw-bar"></span>
                 </div>
                 <span class="audio-time-pill" id="audioTimeLabel">01:42</span>
+
+                <!-- Swipe to Save Track (User Sketch 6 & 7) -->
+                <div class="audio-swipe-save-track" id="audioSwipeSaveTrack" title="Swipe right to save today's page">
+                  <div class="swipe-handle" id="swipeHandle">👉</div>
+                  <span class="swipe-track-text">Swipe to save</span>
+                </div>
+
                 <button class="btn-pin-voice" id="btnPinVoice" title="Pin Voice Permanently (Zero Expiry)">
                   <span class="pin-icon">📌</span>
                 </button>
               </div>
 
-              <!-- Main Bilingual Handwriting Transcript Area -->
+              <!-- Main Bilingual Handwriting Transcript Area (Clean Editorial Typography, No Cursive!) -->
               <div class="transcript-ruled-area">
                 <div 
                   class="transcript-content-editable" 
@@ -544,8 +766,11 @@ It went well! I presented my latest fashion designs. The feedback was encouragin
               <!-- Tactile Scrapbook Ephemera Container -->
               <div class="ephemera-stage" id="ephemeraStage">
                 
-                <!-- 1. Slightly tilted Vintage Polaroid Photo -->
+                <!-- 1. Slightly tilted Photo Frame with Physical Hardware Clip -->
                 <div class="polaroid-frame" id="activePolaroid" style="transform: rotate(-2.5deg);">
+                  <!-- Dynamic Hardware Clip (Matte Black Binder Clip in Simple / Silver Wire Clip in Vibrant) -->
+                  <div class="photo-hardware-clip" id="photoHardwareClip"></div>
+                  
                   <div class="polaroid-pin-tape"></div>
                   <div class="polaroid-photo-box">
                     <img src="assets/editorial_showcase.jpg" alt="Fashion Jury Snapshot" id="polaroidImage" class="polaroid-img">
@@ -554,7 +779,7 @@ It went well! I presented my latest fashion designs. The feedback was encouragin
                     </div>
                   </div>
                   <div class="polaroid-chin">
-                    <input type="text" class="chin-caption-input" id="polaroidCaption" value="NIFT Jury Day ✨" placeholder="Add handwritten caption...">
+                    <input type="text" class="chin-caption-input" id="polaroidCaption" value="NIFT Jury Day ✨" placeholder="Add caption...">
                   </div>
                 </div>
 
@@ -745,34 +970,44 @@ It went well! I presented my latest fashion designs. The feedback was encouragin
             <button class="icon-btn" id="btnCloseSettings">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
             </button>
-            <span class="topbar-title">ATELIER SETTINGS</span>
+            <span class="topbar-title">TO MYSELF • ATELIER SETTINGS</span>
             <div style="width: 32px;"></div>
           </header>
 
           <div class="settings-body">
             
             <div class="settings-section">
-              <h4 class="section-heading">🎨 THE 3 LOCKED BINDINGS & MOODBOARD PALETTES</h4>
-              <div class="palette-swatches" id="paletteSwatches">
-                <button class="palette-swatch p-traveler active" data-theme="theme-traveler" title="The Traveler's Leather (Midori)">
-                  <span class="swatch-color" style="background: #5C3A21; border: 1px solid #7A5C43;"></span>
-                  <span class="swatch-name">Leather</span>
+              <h4 class="section-heading">🎨 THE 2 EDITORIAL THEMES (SIMPLE vs VIBRANT)</h4>
+              <p class="section-subtext">Toggle between the Minimalist Archival Book and the Contemporary Pop Zine:</p>
+              
+              <div class="settings-theme-toggle-row">
+                <button class="settings-theme-card active" id="btnSetThemeSimple" data-theme="theme-simple">
+                  <div class="st-header">
+                    <span class="st-radio">●</span>
+                    <strong>1. Simple</strong>
+                  </div>
+                  <span class="st-genre">Minimalist Archival Book</span>
+                  <div class="st-swatches">
+                    <span class="st-dot" style="background:#FDFBF7; border:1px solid #D8D2C5;"></span>
+                    <span class="st-dot" style="background:#1A1A1A;"></span>
+                    <span class="st-dot" style="background:#B8977E;"></span>
+                  </div>
+                  <span class="st-note">Cream, kraft, matte black clip, Kinfolk typography</span>
                 </button>
-                <button class="palette-swatch p-spiral" data-theme="theme-spiral" title="The Silver Spiral (Studio Zine)">
-                  <span class="swatch-color" style="background: #EFEFEB; border: 1px solid #6B6B70;"></span>
-                  <span class="swatch-name">Spiral</span>
-                </button>
-                <button class="palette-swatch p-pastel" data-theme="theme-pastel" title="The Muted Pastel Hardbound">
-                  <span class="swatch-color" style="background: #E4EAEE; border: 1px solid #8E9AAF;"></span>
-                  <span class="swatch-name">Pastel</span>
-                </button>
-                <button class="palette-swatch p-paper" data-theme="theme-paper" title="Classic Warm Paper">
-                  <span class="swatch-color" style="background: #FDFBF7; border: 1px solid #D6CEBE;"></span>
-                  <span class="swatch-name">Paper</span>
-                </button>
-                <button class="palette-swatch p-midnight" data-theme="theme-midnight" title="Midnight Noir">
-                  <span class="swatch-color" style="background: #141824; border: 1px solid #3A445D;"></span>
-                  <span class="swatch-name">Midnight</span>
+
+                <button class="settings-theme-card" id="btnSetThemeVibrant" data-theme="theme-vibrant">
+                  <div class="st-header">
+                    <span class="st-radio">○</span>
+                    <strong>2. Vibrant</strong>
+                  </div>
+                  <span class="st-genre">Contemporary Pop Zine</span>
+                  <div class="st-swatches">
+                    <span class="st-dot" style="background:#0055FF;"></span>
+                    <span class="st-dot" style="background:#FFDE00;"></span>
+                    <span class="st-dot" style="background:#7DB02B;"></span>
+                    <span class="st-dot" style="background:#8B5CF6;"></span>
+                  </div>
+                  <span class="st-note">Color blocks, silver wire clips, Seoul/Tokyo pop zine</span>
                 </button>
               </div>
 
@@ -791,15 +1026,16 @@ It went well! I presented my latest fashion designs. The feedback was encouragin
 
               <div class="setting-row">
                 <div>
-                  <span class="setting-title">Voice & Ink Handwriting</span>
-                  <span class="setting-desc">Regional dialect & cursive ink font</span>
+                  <span class="setting-title">Language & Dictation</span>
+                  <span class="setting-desc">Speech dialect & bilingual typography</span>
                 </div>
                 <select id="selectSpeechLangSettings" class="settings-select">
-                  <option value="ml-IN">മലയാളം (Chilanka Ink)</option>
-                  <option value="en-IN">English (Caveat Fountain)</option>
-                  <option value="hi-IN">हिंदी (Kalam Pen)</option>
-                  <option value="ta-IN">தமிழ் (Tamil Script)</option>
-                  <option value="te-IN">తెలుగు (Telugu Script)</option>
+                  <option value="en-ml">English + Malayalam (Manglish)</option>
+                  <option value="en-IN">English (India)</option>
+                  <option value="ml-IN">മലയാളം (Malayalam)</option>
+                  <option value="hi-IN">हिंदी (Hindi)</option>
+                  <option value="ta-IN">தமிழ் (Tamil)</option>
+                  <option value="te-IN">తెలుగు (Telugu)</option>
                 </select>
               </div>
 
@@ -862,7 +1098,7 @@ It went well! I presented my latest fashion designs. The feedback was encouragin
             </div>
 
             <div class="settings-footer">
-              <span>Dear Diary v1.0.0</span>
+              <span>TO MYSELF v2.0.0</span>
               <span>Design: Laya (BD-24-2834, NIFT Hyderabad)</span>
             </div>
           </div>

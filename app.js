@@ -17,10 +17,13 @@
     passcode: '2428', // BD-24-2834
     passcodeHint: 'NIFT Student Roll Number (BD-24-2834)',
     autoLock: true,
-    theme: 'theme-traveler',
+    theme: 'theme-simple', // Default: Simple (The Minimalist Archival Book)
+    userName: 'Laya',
+    userAge: 20,
+    aboutMe: 'Fashion Communication student at NIFT Hyderabad. Archiving my daily thoughts, design juries, and memories.',
     paperLayout: 'layout-lined',
     layoutMode: 'layout-ephemera',
-    speechLang: 'ml-IN',
+    speechLang: 'en-ml',
     onboarded: false
   };
 
@@ -195,23 +198,50 @@
     screens: document.querySelectorAll('.app-screen'),
     screenCover: document.getElementById('screenCover'),
     diaryCoverCard: document.getElementById('diaryCoverCard'),
+    btnCoverLogin: document.getElementById('btnCoverLogin'),
     screenOnboarding: document.getElementById('screenOnboarding'),
+    screenThemeSelect: document.getElementById('screenThemeSelect'),
+    btnNextFromProfile: document.getElementById('btnNextFromProfile'),
+    inputProfileName: document.getElementById('inputProfileName'),
+    inputProfileAge: document.getElementById('inputProfileAge'),
+    selectProfileLang: document.getElementById('selectProfileLang'),
+    inputProfileAbout: document.getElementById('inputProfileAbout'),
+    inputProfileAvatar: document.getElementById('inputProfileAvatar'),
+    profilePreviewImg: document.getElementById('profilePreviewImg'),
+    themeCardSimple: document.getElementById('themeCardSimple'),
+    themeCardVibrant: document.getElementById('themeCardVibrant'),
+    btnNextFromTheme: document.getElementById('btnNextFromTheme'),
     btnContinueFromOnboarding: document.getElementById('btnContinueFromOnboarding'),
     screenLock: document.getElementById('screenLock'),
     screenSanctuary: document.getElementById('screenSanctuary'),
     btnSanctuarySettings: document.getElementById('btnSanctuarySettings'),
+    btnSanctuarySearch: document.getElementById('btnSanctuarySearch'),
     btnOpenArchiveFromSanctuary: document.getElementById('btnOpenArchiveFromSanctuary'),
     btnHugeMic: document.getElementById('btnHugeMic'),
     btnQuietWrite: document.getElementById('btnQuietWrite'),
     btnRecentGlance: document.getElementById('btnRecentGlance'),
+    hubGreeting: document.getElementById('hubGreeting'),
     hubDayName: document.getElementById('hubDayName'),
     hubLangCaption: document.getElementById('hubLangCaption'),
+    dateRibbon: document.getElementById('dateRibbon'),
     screenHome: document.getElementById('screenHome'),
     screenCanvas: document.getElementById('screenCanvas'),
     btnCornerTurn: document.getElementById('btnCornerTurn'),
+    keywordsInput: document.getElementById('keywordsInput'),
+    audioSwipeSaveTrack: document.getElementById('audioSwipeSaveTrack'),
     screenSearch: document.getElementById('screenSearch'),
     screenVision: document.getElementById('screenVision'),
     screenSettings: document.getElementById('screenSettings'),
+    btnSetThemeSimple: document.getElementById('btnSetThemeSimple'),
+    btnSetThemeVibrant: document.getElementById('btnSetThemeVibrant'),
+    
+    // Sanctuary Bottom Dock
+    sanctuaryBottomDock: document.getElementById('sanctuaryBottomDock'),
+    dockBtnHome: document.getElementById('dockBtnHome'),
+    dockBtnSearch: document.getElementById('dockBtnSearch'),
+    dockBtnStudio: document.getElementById('dockBtnStudio'),
+    dockBtnProfile: document.getElementById('dockBtnProfile'),
+    dockBtnKeepsakes: document.getElementById('dockBtnKeepsakes'),
     
     // Viewport Mode Buttons
     btnModeDesk: document.getElementById('btnModeDesk'),
@@ -357,22 +387,28 @@
      INITIALIZATION & BOOTSTRAP
      ========================================================================== */
   function init() {
-    applyTheme(state.config.theme || 'theme-traveler');
+    applyTheme(state.config.theme || 'theme-simple');
     applyPaperLayout(state.config.paperLayout || 'layout-lined');
     applyLayoutMode(state.config.layoutMode || 'layout-ephemera');
-    updateHandwritingFont(state.config.speechLang || 'ml-IN');
+    updateHandwritingFont(state.config.speechLang || 'en-ml');
     
-    if (DOM.selectTheme) DOM.selectTheme.value = state.config.theme || 'theme-traveler';
+    if (DOM.selectTheme) DOM.selectTheme.value = state.config.theme || 'theme-simple';
     if (DOM.selectLayoutMode) DOM.selectLayoutMode.value = state.config.layoutMode || 'layout-ephemera';
-    if (DOM.selectPaperStyle) DOM.selectPaperStyle.value = state.config.paperLayout;
-    if (DOM.selectSpeechLang) DOM.selectSpeechLang.value = state.config.speechLang;
+    if (DOM.selectPaperStyle) DOM.selectPaperStyle.value = state.config.paperLayout || 'layout-lined';
+    if (DOM.selectSpeechLang) DOM.selectSpeechLang.value = state.config.speechLang || 'en-ml';
 
     if (DOM.selectPaperStyleSettings) DOM.selectPaperStyleSettings.value = state.config.paperLayout || 'layout-lined';
-    if (DOM.selectSpeechLangSettings) DOM.selectSpeechLangSettings.value = state.config.speechLang || 'ml-IN';
+    if (DOM.selectSpeechLangSettings) DOM.selectSpeechLangSettings.value = state.config.speechLang || 'en-ml';
     if (DOM.selectLayoutModeSettings) DOM.selectLayoutModeSettings.value = state.config.layoutMode || 'layout-ephemera';
 
-    DOM.settingHintDisplay.textContent = `"${state.config.passcodeHint}"`;
-    DOM.chkAutoLock.checked = state.config.autoLock;
+    // Prefill profile onboarding fields
+    if (DOM.inputProfileName && state.config.userName) DOM.inputProfileName.value = state.config.userName;
+    if (DOM.inputProfileAge && state.config.userAge) DOM.inputProfileAge.value = state.config.userAge;
+    if (DOM.inputProfileAbout && state.config.aboutMe) DOM.inputProfileAbout.value = state.config.aboutMe;
+    if (DOM.selectProfileLang && state.config.speechLang) DOM.selectProfileLang.value = state.config.speechLang;
+
+    if (DOM.settingHintDisplay) DOM.settingHintDisplay.textContent = `"${state.config.passcodeHint}"`;
+    if (DOM.chkAutoLock) DOM.chkAutoLock.checked = state.config.autoLock;
 
     bindEvents();
     bindSwipeGestures();
@@ -636,6 +672,9 @@
     DOM.btnToggleMilestone.classList.toggle('active', !!entry.isMilestone);
     DOM.audioTimeLabel.textContent = entry.audioDuration || '01:42';
     DOM.btnPinVoice.classList.toggle('pinned', !!entry.isAudioPinned);
+    if (DOM.keywordsInput && entry.tags) {
+      DOM.keywordsInput.value = entry.tags.join(' ');
+    }
 
     renderActivePage();
   }
@@ -1023,6 +1062,8 @@
      ========================================================================== */
   function applyTheme(themeName) {
     DOM.body.classList.remove(
+      'theme-simple',
+      'theme-vibrant',
       'theme-traveler',
       'theme-spiral',
       'theme-pastel',
@@ -1039,12 +1080,9 @@
     // Toggle corresponding spine variant
     const spineVariants = document.querySelectorAll('.spine-variant');
     spineVariants.forEach(v => v.classList.remove('active'));
-    if (themeName === 'theme-spiral') {
+    if (themeName === 'theme-vibrant') {
       const sp = document.querySelector('.spine-variant-spiral');
       if (sp) sp.classList.add('active');
-    } else if (themeName === 'theme-pastel') {
-      const pa = document.querySelector('.spine-variant-pastel');
-      if (pa) pa.classList.add('active');
     } else {
       const le = document.querySelector('.spine-variant-leather');
       if (le) le.classList.add('active');
@@ -1054,13 +1092,45 @@
       DOM.selectTheme.value = themeName;
     }
 
-    DOM.paletteSwatches.forEach(swatch => {
-      if (swatch.dataset.theme === themeName) {
-        swatch.classList.add('active');
+    // Toggle active state on Settings theme cards
+    if (DOM.btnSetThemeSimple && DOM.btnSetThemeVibrant) {
+      if (themeName === 'theme-vibrant') {
+        DOM.btnSetThemeVibrant.classList.add('active');
+        DOM.btnSetThemeSimple.classList.remove('active');
+        const rV = DOM.btnSetThemeVibrant.querySelector('.st-radio');
+        const rS = DOM.btnSetThemeSimple.querySelector('.st-radio');
+        if (rV) rV.textContent = '●';
+        if (rS) rS.textContent = '○';
       } else {
-        swatch.classList.remove('active');
+        DOM.btnSetThemeSimple.classList.add('active');
+        DOM.btnSetThemeVibrant.classList.remove('active');
+        const rV = DOM.btnSetThemeVibrant.querySelector('.st-radio');
+        const rS = DOM.btnSetThemeSimple.querySelector('.st-radio');
+        if (rS) rS.textContent = '●';
+        if (rV) rV.textContent = '○';
       }
-    });
+    }
+
+    // Toggle active state on Onboarding Theme selection cards
+    if (DOM.themeCardSimple && DOM.themeCardVibrant) {
+      if (themeName === 'theme-vibrant') {
+        DOM.themeCardVibrant.classList.add('active');
+        DOM.themeCardSimple.classList.remove('active');
+        const iV = DOM.themeCardVibrant.querySelector('.theme-select-indicator');
+        const iS = DOM.themeCardSimple.querySelector('.theme-select-indicator');
+        if (iV) iV.textContent = '✓ Active';
+        if (iS) iS.textContent = 'Select';
+      } else {
+        DOM.themeCardSimple.classList.add('active');
+        DOM.themeCardVibrant.classList.remove('active');
+        const iV = DOM.themeCardVibrant.querySelector('.theme-select-indicator');
+        const iS = DOM.themeCardSimple.querySelector('.theme-select-indicator');
+        if (iS) iS.textContent = '✓ Active';
+        if (iV) iV.textContent = 'Select';
+      }
+    }
+
+    updateHandwritingFont();
   }
 
   function applyPaperLayout(layoutName) {
@@ -1110,15 +1180,12 @@
      SANCTUARY HUB & BILINGUAL HANDWRITING CONTROLS
      ========================================================================== */
   function updateHandwritingFont(lang) {
-    if (!lang) lang = state.config.speechLang || 'ml-IN';
-    let fontStack = "'Chilanka', 'Caveat', 'Kalam', cursive";
-    if (lang === 'en-IN') {
-      fontStack = "'Caveat', cursive";
-    } else if (lang === 'hi-IN') {
-      fontStack = "'Kalam', cursive";
-    } else if (lang === 'ml-IN') {
-      fontStack = "'Chilanka', cursive";
+    // Zero cursive ink per user requirement: clean, professional editorial typography
+    let fontStack = "'DM Sans', 'Inter', -apple-system, sans-serif";
+    if (state.config.theme === 'theme-vibrant') {
+      fontStack = "'Space Grotesk', 'DM Sans', sans-serif";
     }
+    document.documentElement.style.setProperty('--font-editorial', fontStack);
     document.documentElement.style.setProperty('--font-handwriting', fontStack);
   }
 
@@ -1127,16 +1194,22 @@
     const formatted = today.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     if (DOM.hubDayName) DOM.hubDayName.textContent = formatted;
 
+    const userName = state.config.userName || 'Laya';
+    if (DOM.hubGreeting) {
+      DOM.hubGreeting.textContent = `Hello ${userName} ✨`;
+    }
+
     const langNames = {
-      'ml-IN': 'മലയാളം (Chilanka cursive ink)',
-      'en-IN': 'English (Caveat fountain ink)',
-      'hi-IN': 'हिंदी (Kalam pen script)',
-      'ta-IN': 'தமிழ் (Tamil ink script)',
-      'te-IN': 'తెలుగు (Telugu ink script)'
+      'en-ml': 'English + Malayalam (Manglish)',
+      'ml-IN': 'മലയാളം (Malayalam)',
+      'en-IN': 'English (India)',
+      'hi-IN': 'हिंदी (Hindi)',
+      'ta-IN': 'தமிழ் (Tamil)',
+      'te-IN': 'తెలుగు (Telugu)'
     };
-    const activeLang = state.config.speechLang || 'ml-IN';
+    const activeLang = state.config.speechLang || 'en-ml';
     if (DOM.hubLangCaption) {
-      DOM.hubLangCaption.textContent = `Transcribing live into ${langNames[activeLang] || 'cursive ink'}`;
+      DOM.hubLangCaption.textContent = `Live speech recognition transcribing in ${langNames[activeLang] || 'English'}`;
     }
 
     if (DOM.btnRecentGlance && state.entries.length > 0) {
@@ -1282,9 +1355,9 @@
      EVENT BINDINGS
      ========================================================================== */
   function bindEvents() {
-    // Front Diary Cover Page Turn Interaction
-    if (DOM.diaryCoverCard) {
-      DOM.diaryCoverCard.addEventListener('click', () => {
+    // Front Diary Cover Page Turn Interaction (Sketch 1)
+    function handleCoverOpen() {
+      if (DOM.diaryCoverCard) {
         DOM.diaryCoverCard.classList.add('cover-opening');
         setTimeout(() => {
           DOM.diaryCoverCard.classList.remove('cover-opening');
@@ -1294,40 +1367,125 @@
             navigateTo('screenLock');
           }
         }, 550);
+      }
+    }
+
+    if (DOM.diaryCoverCard) {
+      DOM.diaryCoverCard.addEventListener('click', handleCoverOpen);
+    }
+    if (DOM.btnCoverLogin) {
+      DOM.btnCoverLogin.addEventListener('click', (e) => {
+        e.stopPropagation();
+        handleCoverOpen();
       });
     }
 
-    // Language Onboarding Choices
-    document.querySelectorAll('.lang-choice-card').forEach(card => {
-      card.addEventListener('click', () => {
-        document.querySelectorAll('.lang-choice-card').forEach(c => c.classList.remove('active'));
-        card.classList.add('active');
-        const lang = card.dataset.lang;
-        state.config.speechLang = lang;
+    // Screen 0A: Profile Onboarding ("THIS JOURNAL BELONGS TO" - Sketch 2)
+    if (DOM.btnNextFromProfile) {
+      DOM.btnNextFromProfile.addEventListener('click', () => {
+        if (DOM.inputProfileName && DOM.inputProfileName.value.trim()) {
+          state.config.userName = DOM.inputProfileName.value.trim();
+        }
+        if (DOM.inputProfileAge && DOM.inputProfileAge.value) {
+          state.config.userAge = parseInt(DOM.inputProfileAge.value) || 20;
+        }
+        if (DOM.selectProfileLang) {
+          state.config.speechLang = DOM.selectProfileLang.value;
+        }
+        if (DOM.inputProfileAbout) {
+          state.config.aboutMe = DOM.inputProfileAbout.value.trim();
+        }
         saveConfig();
-        updateHandwritingFont(lang);
-        if (DOM.selectSpeechLang) DOM.selectSpeechLang.value = lang;
-        if (DOM.selectSpeechLangSettings) DOM.selectSpeechLangSettings.value = lang;
         updateSanctuaryHub();
+        navigateTo('screenThemeSelect');
+        showToast(`Profile saved. Welcome, ${state.config.userName}!`);
       });
-    });
+    }
 
-    document.querySelectorAll('.binding-pill').forEach(pill => {
-      pill.addEventListener('click', () => {
-        document.querySelectorAll('.binding-pill').forEach(p => p.classList.remove('active'));
-        pill.classList.add('active');
-        const theme = pill.dataset.theme;
-        applyTheme(theme);
-        if (DOM.selectTheme) DOM.selectTheme.value = theme;
+    if (DOM.inputProfileAvatar) {
+      DOM.inputProfileAvatar.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file) {
+          const reader = new FileReader();
+          reader.onload = (event) => {
+            if (DOM.profilePreviewImg) {
+              DOM.profilePreviewImg.src = event.target.result;
+            }
+            showToast('Profile image updated');
+          };
+          reader.readAsDataURL(file);
+        }
       });
-    });
+    }
 
-    if (DOM.btnContinueFromOnboarding) {
-      DOM.btnContinueFromOnboarding.addEventListener('click', () => {
+    // Screen 0B: Choose Your Aesthetic (Sketch 3)
+    if (DOM.themeCardSimple) {
+      DOM.themeCardSimple.addEventListener('click', () => {
+        applyTheme('theme-simple');
+        showToast('Selected: 1. Simple (Minimalist Archive)');
+      });
+    }
+    if (DOM.themeCardVibrant) {
+      DOM.themeCardVibrant.addEventListener('click', () => {
+        applyTheme('theme-vibrant');
+        showToast('Selected: 2. Vibrant (Color-Block Pop Zine)');
+      });
+    }
+    if (DOM.btnNextFromTheme) {
+      DOM.btnNextFromTheme.addEventListener('click', () => {
         state.config.onboarded = true;
         saveConfig();
         navigateTo('screenLock');
-        showToast('Sanctuary locked & ready. Enter default PIN: 2428');
+        showToast('Aesthetic locked! Enter 4-digit PIN (default: 2428)');
+      });
+    }
+
+    // Sanctuary Hub Date Ribbon (Sketch 6)
+    if (DOM.dateRibbon) {
+      DOM.dateRibbon.querySelectorAll('.date-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          DOM.dateRibbon.querySelectorAll('.date-chip').forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          state.selectedCalDate = chip.dataset.date;
+          showToast(`Viewing date: ${chip.dataset.date}`);
+        });
+      });
+    }
+
+    // Sanctuary 5-Button Bottom Dock (Sketches 5 & 6)
+    if (DOM.dockBtnHome) {
+      DOM.dockBtnHome.addEventListener('click', () => {
+        navigateTo('screenSanctuary');
+      });
+    }
+    if (DOM.dockBtnSearch) {
+      DOM.dockBtnSearch.addEventListener('click', () => {
+        navigateTo('screenSearch');
+        if (DOM.searchInput) DOM.searchInput.focus();
+      });
+    }
+    if (DOM.dockBtnStudio) {
+      DOM.dockBtnStudio.addEventListener('click', () => {
+        loadEntryIntoCanvas(state.activeEntryId);
+        navigateTo('screenCanvas');
+      });
+    }
+    if (DOM.dockBtnProfile) {
+      DOM.dockBtnProfile.addEventListener('click', () => {
+        navigateTo('screenOnboarding');
+      });
+    }
+    if (DOM.dockBtnKeepsakes) {
+      DOM.dockBtnKeepsakes.addEventListener('click', () => {
+        navigateTo('screenVision');
+      });
+    }
+
+    // Sanctuary Topbar Search
+    if (DOM.btnSanctuarySearch) {
+      DOM.btnSanctuarySearch.addEventListener('click', () => {
+        navigateTo('screenSearch');
+        if (DOM.searchInput) DOM.searchInput.focus();
       });
     }
 
@@ -1373,6 +1531,48 @@
       DOM.btnRecentGlance.addEventListener('click', () => {
         loadEntryIntoCanvas(state.activeEntryId);
         navigateTo('screenCanvas');
+      });
+    }
+
+    // Canvas Keywords Bar (User Sketch 7)
+    if (DOM.keywordsInput) {
+      DOM.keywordsInput.addEventListener('change', (e) => {
+        const entry = state.entries.find(entryItem => entryItem.id === state.activeEntryId);
+        if (entry) {
+          const tags = e.target.value.split(/\s+/).filter(t => t.startsWith('#'));
+          if (tags.length > 0) {
+            entry.tags = tags;
+            renderTags(entry.tags);
+            saveEntries();
+            showToast('Keywords updated on canvas');
+          }
+        }
+      });
+    }
+
+    // Audio Margin Pill Swipe-to-Save (User Sketch 6 & 7)
+    if (DOM.audioSwipeSaveTrack) {
+      DOM.audioSwipeSaveTrack.addEventListener('click', () => {
+        DOM.audioSwipeSaveTrack.classList.add('swiped');
+        saveActivePageToState();
+        showToast('Remembered / Another day kept ✨');
+        setTimeout(() => {
+          DOM.audioSwipeSaveTrack.classList.remove('swiped');
+        }, 1600);
+      });
+    }
+
+    // Settings Theme Toggle Cards
+    if (DOM.btnSetThemeSimple) {
+      DOM.btnSetThemeSimple.addEventListener('click', () => {
+        applyTheme('theme-simple');
+        showToast('Switched to Simple (Minimalist Archive)');
+      });
+    }
+    if (DOM.btnSetThemeVibrant) {
+      DOM.btnSetThemeVibrant.addEventListener('click', () => {
+        applyTheme('theme-vibrant');
+        showToast('Switched to Vibrant (Color-Block Pop Zine)');
       });
     }
 
