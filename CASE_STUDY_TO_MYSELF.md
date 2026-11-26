@@ -219,9 +219,11 @@ We conducted a targeted quantitative study with **25 participants** across all f
 2. **Audio Re-Listening & Starred Voice Capsules:** The emotional need to hear past voice notes with authentic tone, ambient inflection, and laughter—reliving how a day *sounded* and *felt*, rather than just reading flat text.
 3. **Reviving the Interrupted Analog Habit (40s/50s):** A calm, dignified, distraction-free space for older adults who wrote diaries in their youth but stopped due to busy careers and family duties.
 4. **Rescuing Fragmented Phone Notes:** Giving small thoughts, fleeting feelings, and daily quotes a warm, artistic home instead of being buried in clinical shopping lists.
-5. **Tactile Collage Delight:** The visual warmth of real cream paper, kraft textures, washi tape, and wire paper clips rather than generic white cards.
-6. **Total Privacy & Trust (Zero AI):** Absolute guarantee that intimate family reflections, relationship struggles, and personal secrets are not scanned by cloud servers or rewritten by AI bots.
-7. **Economic Sovereignty (Zero Subscriptions):** Complete freedom from subscriptions, locked premium tiers, or recurring credit card charges—memories remain free forever.
+5. **Long-Term Milestone Continuity (Anniversary Memory Loop):** The emotional desire to remember milestone days (e.g. housewarming, moving to a new city, wedding, first jury) exactly one year later, triggering nostalgic celebration.
+6. **Action-Driven Manifestation with Zero-Leakage Privacy:** Manifesting dreams requires consistent action, not idle daydreaming. Users need gentle, caring, non-daily motivational nudges inspired by Zomato's conversational notifications that remind them to put in the work—*without exposing the private content of the manifestation to bystanders looking at their lock screen*.
+7. **Tactile Collage Delight:** The visual warmth of real cream paper, kraft textures, washi tape, and wire paper clips rather than generic white cards.
+8. **Total Privacy & Trust (Zero AI):** Absolute guarantee that intimate family reflections, relationship struggles, and personal secrets are not scanned by cloud servers or rewritten by AI bots.
+9. **Economic Sovereignty (Zero Subscriptions):** Complete freedom from subscriptions, locked premium tiers, or recurring credit card charges—memories remain free forever.
 
 ---
 
@@ -231,6 +233,8 @@ We conducted a targeted quantitative study with **25 participants** across all f
 | :--- | :--- |
 | **Bedtime Fatigue & Lack of Time** | **1-Tap Speech-to-Text Voice Hub:** User taps the pulsating mic and speaks before sleeping. Words appear live on notebook lines without typing. |
 | **Relistening to Past Voice Notes** | **Starred Audio Memory Capsule (🌟):** Users can star their voice recordings, replay past audio capsules right on the page, or filter the feed by `🎧 Voice Notes` to relive the emotional atmosphere. |
+| **1-Year Milestone Anniversaries** | **Smart Memory Calendar & Anniversary Loop:** Spoken or tagged events (e.g., "Housewarming Day", "First Car") are saved to the calendar. Exactly one year later, a caring anniversary notification arrives: *"Remember 1 year ago today? It's your one-year housewarming ✨"*. |
+| **Action-Driven Manifestation & Privacy** | **Action Manifestation Board & Zomato-Style Coded Nudges:** A sacred space to write dreams. Sends periodic, caring, indirect notifications that motivate action without disclosing the private goal to onlookers (e.g., *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*). |
 | **40s/50s Longing for Classic Diary** | **Theme 1: Simple (Classic & Minimal):** Quiet cream parchment, neat ruled lines, large legible type, matte black binder clip, zero cartoon clutter. |
 | **Scattered Phone Notes & Micro-Thoughts** | **Pinned Kraft Paper Scraps & Post-Its:** Quick jotting cards pinned with washi tape for small thoughts, quotes, and mini-moments alongside daily entries. |
 | **Desire for Real Collage Aesthetic** | **Skeuomorphic Collage Engine:** Pinned polaroid frames, silver wire paper clips, washi tape strips, kraft scraps, and 3D page curl transitions. |
@@ -287,8 +291,10 @@ We conducted a targeted quantitative study with **25 participants** across all f
 1. **Two-Tone Split Book Cover:** Evokes the sensory feeling of holding a physical diary. Features a natural beige upper half with a fine-line technical fountain pen vector illustration, and a rich saddle brown leather-grained lower half with perimeter stitching.
 2. **Hand-Drawn Wooden Pencil CTAs:** Primary progression buttons are shaped like an HB graphite pencil with a metallic brass ferrule, pink rubber eraser, and sharpened wood pencil point (`[ NEXT ➔ ]`).
 3. **Swipe-to-Save Audio Capsule:** Users physically drag the voice player thumb across the page ruling to seal the day's reflection, triggering the emotional confirmation: *"Remembered / Another day kept ✨"*.
-4. **"Tear a Page" Keepsake Postbox:** Enables users to tear a perforated kraft note from their journal to export to WhatsApp or Instagram without unlocking the rest of their private encrypted diary.
-5. **Real Hardware Skeuomorphism:** Authentic matte black binder clips in the Simple Theme, and shiny silver wire paper clips in the Vibrant Theme holding polaroids and kraft paper scraps.
+4. **Smart Memory Calendar & 1-Year Milestone Anniversaries:** Spoken or tagged special days (e.g., *"Today was our housewarming!"*) are indexed as dedicated milestones on the Calendar. Exactly 365 days later, the app nudges the user with a nostalgic milestone banner: *"Remember 1 year ago today? It's your one-year housewarming ✨"*, bringing back the emotional warmth of past celebrations.
+5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Nudges:** A sacred space to write life manifestations and aspirations. Grounded in the philosophy that *manifestation requires real action, not just passive daydreaming*, the app sends periodic, non-annoying motivational nudges. Inspired by Zomato's conversational notifications, these check-ins are witty, caring, and **disguised for 100% privacy** (e.g., *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*). Bystanders glancing at your lock screen only see a sweet inspirational quote; only you know its secret connection to your manifestation!
+6. **"Tear a Page" Keepsake Postbox:** Enables users to tear a perforated kraft note from their journal to export to WhatsApp or Instagram without unlocking the rest of their private encrypted diary.
+7. **Real Hardware Skeuomorphism:** Authentic matte black binder clips in the Simple Theme, and shiny silver wire paper clips in the Vibrant Theme holding polaroids and kraft paper scraps.
 
 ---
 
@@ -439,6 +445,24 @@ flowchart TD
 │ BOTTOM DOCK  │ ──► │ SEARCH VIEW  │ ──► │ ENTER WORD   │ ──► │ FILTER LIST  │ ──► │ OPEN CANVAS  │
 │ Tap Search   │     │ Date ribbon  │     │ "Jury Day"   │     │ Instant live │     │ Exact entry  │
 │ Icon (🔍)    │     │ or calendar  │     │ or #family   │     │ results      │     │ displayed    │
+└──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
+```
+
+### Scenario 5: Smart Memory Calendar 1-Year Milestone (The "Housewarming" Loop)
+```
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+│ SPOKEN DAY   │ ──► │ AUTO-TAGGED  │ ──► │ 365 DAYS     │ ──► │ GENTLE NUDGE │ ──► │ RE-OPEN DAY  │
+│ "Today is our│     │ Calendar:    │     │ PASSES       │     │ "Remember 1  │     │ Relive photo │
+│ housewarming"│     │ 'Housewarm'  │     │ (Background) │     │ yr ago today?│     │ & voice note │
+└──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
+```
+
+### Scenario 6: Action-Driven Manifestation (Zomato-Style Coded Privacy Nudge)
+```
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+│ WRITE DREAM  │ ──► │ LOCK IN VAULT│ ──► │ PERIODIC     │ ──► │ DISGUISED    │ ──► │ TAKE ACTION  │
+│ Manifest in  │     │ Hidden from  │     │ NUDGE        │     │ "Did today   │     │ Work 15 mins │
+│ Vision Board │     │ prying eyes  │     │ (Not daily)  │     │ build dream?"│     │ for the goal │
 └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
 ```
 

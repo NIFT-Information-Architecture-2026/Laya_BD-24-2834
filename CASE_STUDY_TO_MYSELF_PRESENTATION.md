@@ -193,10 +193,13 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 
 ## 09. USER NEEDS & RESOLUTIONS
 
-* **Need 1: Zero Time Waste:** Users can speak their thoughts in 60 seconds; voice is transcribed directly onto notebook lines.
+* **Need 1: Zero Time Waste (Bedtime Recording):** Users can speak their thoughts in 60 seconds before sleeping; voice is transcribed directly onto notebook lines with zero hand fatigue.
 * **Need 2: Tactile Collage Delight:** Pinned photos, paper clips, washi tape, and kraft scraps make entries look like a handcrafted physical memory book.
-* **Need 3: No Predatory Fees:** 100% free forever with no recurring subscriptions or locked features.
-* **Need 4: Privacy & Zero AI:** No server-side AI bots processing intimate thoughts; secured with 4-digit PIN and fingerprint lock.
+* **Need 3: Audio Time-Capsule & Re-Listening:** Keep raw voice notes to listen back later, reliving how the day felt, sounded, and breathed.
+* **Need 4: 1-Year Milestone Anniversaries (e.g. Housewarming):** Spoken events are saved to the calendar and trigger nostalgic reminders exactly 365 days later: *"It's your one-year housewarming ✨"*.
+* **Need 5: Action-Driven Manifestation with Zero-Leakage Privacy:** A vision board to write life intentions that motivates action through periodic, gentle, disguised notifications inspired by Zomato (never revealing the private dream on the lock screen).
+* **Need 6: No Predatory Fees:** 100% free forever with no recurring subscriptions or locked features.
+* **Need 7: Privacy & Zero AI:** No server-side AI bots processing intimate thoughts; secured with 4-digit PIN and fingerprint lock.
 
 ---
 
@@ -225,9 +228,12 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 ## 11. UNIQUE PRODUCT FEATURES
 
 1. **Two-Tone Split Book Cover:** Evokes the tactile nostalgia of opening a real physical journal (beige paper top with technical ink pen illustration + rich brown leather grain bottom).
-2. **Wooden Pencil-Shaped Action Buttons:** Charming yet functional tactile buttons shaped like an HB graphite pencil with brass ferrule, pink eraser, and sharpened wood lead point (`[ NEXT ➔ ]`).
-3. **Swipe-to-Save Audio Pill:** Users physically slide the voice recording pill across the page to seal the day with the confirmation: *"Remembered / Another day kept ✨"*.
-4. **"Tear a Page" Keepsake Note:** Lets users tear a perforated note out of their journal to share with family or friends without unlocking the rest of their private diary book.
+2. **Hand-Drawn Wooden Pencil CTAs:** Primary progression buttons are shaped like an HB graphite pencil with brass ferrule, pink eraser, and sharpened wood lead point (`[ NEXT ➔ ]`).
+3. **Swipe-to-Save Audio Capsule:** Users physically slide the voice recording pill across the page to seal the day with the confirmation: *"Remembered / Another day kept ✨"*.
+4. **Smart Memory Calendar & 1-Year Milestone Anniversaries:** Spoken or tagged events (e.g. *"Today is our housewarming!"*) are indexed as calendar milestones. Exactly one year later, a caring anniversary banner appears: *"Remember 1 year ago today? It's your one-year housewarming ✨"*.
+5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Nudges:** Manifestation is not passive sitting—it requires working for your dreams. The app periodically sends caring, indirect motivational notifications inspired by Zomato's conversational tone. **100% Private:** It never names the secret goal (e.g. *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*), so onlookers see only a sweet quote, but the user is motivated to take action!
+6. **"Tear a Page" Keepsake Note:** Lets users tear a perforated note out of their journal to share with family or friends without unlocking the rest of their private diary book.
+7. **Real Hardware Skeuomorphism:** Authentic matte black binder clips in Simple, and shiny silver wire paper clips in Vibrant holding polaroids and kraft paper scraps.
 
 ---
 
