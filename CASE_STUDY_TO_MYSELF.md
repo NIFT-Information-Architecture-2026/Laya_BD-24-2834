@@ -216,8 +216,9 @@ We conducted a targeted quantitative study with **25 participants** across all f
 
 ### Direct Quotes from Field Interviews:
 * *"I'm a person who loves to hear the voice notes of how my day went that I have sent to my friend, so I used to star it and hear it again to feel that thing. So instead of sending it to a friend, I can save it in my journal app."* — **Laya (Design Lead & Student, Age 20)**
+* *"I used to write diaries from childhood, but now with 9-hour remote coding shifts and daily household chores, I have no energy to sit down with a pen. Being able to just record my voice while making tea and have it kept safely without paying any subscription lets me maintain my childhood habit."* — **Sandra (Software Engineer, Age 26, Kottayam, Kerala)**
+* *"Between intense 12-hour hospital shifts, German nursing coursework, and part-time jobs, I don't even have time to think about my day. I used to send voice notes to friends just to hear how my day went and star them. Recording a 60-second voice capsule while doing chores or commuting keeps my memories alive abroad."* — **Ujjwal Jayendran (Nurse in Germany, Age 22)**
 * *"I kept a diary every single year from college until my mid-30s. Once my job got demanding and kids came along, I simply couldn't find 45 minutes to sit at a desk with a pen. If I can just speak my day before sleeping on a quiet cream page, I can finally have my diary back."* — **Sunita (Literature Teacher, Age 52)**
-* *"My default Notes app has dozens of tiny entries—a quote from a walk, a sad thought after work. But it sits right between my grocery list and my Aadhaar card number. It feels so cold. I want those small things to feel like a real memory book."* — **Aarav (Fashion Marketing Intern, Age 23)**
 * *"Every diary app on the store tries to sell me an 'AI Mood Coach' for ₹699/month. My diary is my private sanctuary. I don't want a machine reading my heartache or charging me rent for my memories."* — **Karthik (Architect, Age 28)**
 
 ---
@@ -339,16 +340,25 @@ We conducted a targeted quantitative study with **25 participants** across all f
 
 ## 13. USER PERSONAS
 
-### Persona 1: Sunita Menon — The Interrupted Traditionalist (40s/50s Cohort)
-* **Age:** 52
-* **Occupation:** High School Literature Teacher & Mother
-* **Location:** Kochi, Kerala
-* **Theme Choice:** **1. Simple (Classic & Minimal)**
-* **Backstory & Past Habit:** Wrote handwritten physical diaries every single year throughout her school and college days in the 1990s. When her teaching career, evening grading, household chores, and parenting took over, she could no longer find 45 minutes to sit at a desk. She stopped writing for nearly 15 years, but constantly missed that quiet personal reflection.
-* **Goals & Daily Ritual:** Before going to bed, while resting under the blanket, she wants to record her thoughts in under 2 minutes. She wants a peaceful, distraction-free cream lined notebook that feels like her old physical diary.
-* **Frustrations:** Hates complicated apps with nested menus and neon buttons; dislikes small mobile keyboard typing that causes thumb pain; refuses to pay monthly subscriptions or allow AI bots to read her private family memories.
+### Persona 1: Sandra — The Remote Software Engineer & Busy Chore Chronicler
+* **Age:** 26
+* **Occupation:** Software Engineer (Work From Home)
+* **Location:** Kottayam, Kerala
+* **Theme Choice:** **1. Simple (Classic & Minimal)** / Hybrid
+* **Backstory & Past Habit:** Sandra wrote physical diaries faithfully from her childhood, treasuring the habit of keeping her memories. Now, working long hours as a remote software engineer from her home in Kottayam, her days are packed with coding sprints, client calls, and continuous screen time. Between demanding work deadlines and managing daily home chores (cooking meals, folding laundry, washing dishes), she has zero time or energy to sit down at a desk with a pen and book.
+* **Goals & Daily Ritual:** While doing home chores—such as making evening tea, chopping vegetables, or folding clothes—she simply taps the mic, speaks freely about her day, and records her thoughts without interrupting her routine. TO MYSELF allows her to reclaim her cherished childhood diary habit without demanding extra hours from her hectic day!
+* **Frustrations:** Fatigued by endless laptop screen time; physical notebooks require uninterrupted sitting time she simply doesn't have; hates apps that lock features behind monthly fees or push creepy AI rewriting.
 
-### Persona 2: Laya — The Voice-Note Time-Capsule & Collage Keeper (Youth Cohort)
+### Persona 2: Ujjwal Jayendran — The Overworked Healthcare Worker & Student Abroad
+* **Age:** 22
+* **Occupation:** Nursing Trainee / Nurse with Part-Time Jobs
+* **Location:** Frankfurt / Berlin, Germany
+* **Theme Choice:** **2. Vibrant (Creative Collage)** / Simple
+* **Backstory & Past Habit:** Ujjwal moved from Kerala to Germany to pursue his nursing career. His daily schedule is relentless: 8-to-12-hour hospital shifts on his feet, demanding nursing coursework, language exams, and multiple part-time jobs to support himself abroad. He is so exhausted that he barely has time to even sit down and think about his day, let alone maintain a traditional paper diary.
+* **Goals & Daily Ritual:** While commuting on the train, walking between hospital shifts, or taking a quick study break during his coursework, he taps the mic, speaks for 60 seconds (often in Manglish: Malayalam + English), and saves his raw voice capsule. It gives him an emotional outlet to decompress, document his survival and growth living abroad, and preserve his youth far away from home.
+* **Frustrations:** Total physical exhaustion after shifts; no time for manual writing or printing photos; standard Notes apps feel cold and clinical; needs an app that is 100% free with zero subscription costs.
+
+### Persona 3: Laya — The Voice-Note Time-Capsule & Collage Keeper (Youth Cohort)
 * **Age:** 20
 * **Occupation:** Fashion Communication Student, NIFT Hyderabad
 * **Location:** Hyderabad, India
@@ -357,14 +367,14 @@ We conducted a targeted quantitative study with **25 participants** across all f
 * **Goals & Daily Ritual:** Instead of dumping daily audio monologues on her friends, Laya wants a private journal app where she can record her raw voice, star it (🌟), and listen back to her voice capsules whenever she wants. She wants to pin daily jury photos with silver wire clips and colorful washi tape.
 * **Frustrations:** Has zero hours to print photos or glue paper scrapbooks; default Notes apps feel cold and lifeless; worries about roommates snooping on her private reflections.
 
-### Persona 3: Aarav — The Fragmented Phone-Notes Scribbler
-* **Age:** 23
-* **Occupation:** Junior Graphic Designer & Commuter
-* **Location:** Bengaluru, India
-* **Theme Choice:** **2. Vibrant (Creative Collage)**
-* **Backstory & Past Habit:** Constantly jots small observations, overheard metro quotes, fleeting emotions, and coffee thoughts into his default phone Notes app throughout the day.
-* **Digital Pain:** His intimate personal memories are scattered next to grocery lists, bank details, and office meeting notes. It feels cold, unorganized, and forgotten.
-* **Goals & Daily Ritual:** Wants an aesthetic memory book where his small daily jottings, tickets, and photos are automatically curated into a real collage page that feels warm, meaningful, and permanent.
+### Persona 4: Sunita Menon — The Interrupted Traditionalist (40s/50s Cohort)
+* **Age:** 52
+* **Occupation:** High School Literature Teacher & Mother
+* **Location:** Kochi, Kerala
+* **Theme Choice:** **1. Simple (Classic & Minimal)**
+* **Backstory & Past Habit:** Wrote handwritten physical diaries every single year throughout her school and college days in the 1990s. When her teaching career, evening grading, household chores, and parenting took over, she could no longer find 45 minutes to sit at a desk. She stopped writing for nearly 15 years, but constantly missed that quiet personal reflection.
+* **Goals & Daily Ritual:** Before going to bed, while resting under the blanket, she wants to record her thoughts in under 2 minutes. She wants a peaceful, distraction-free cream lined notebook that feels like her old physical diary.
+* **Frustrations:** Hates complicated apps with nested menus and neon buttons; dislikes small mobile keyboard typing that causes thumb pain; refuses to pay monthly subscriptions or allow AI bots to read her private family memories.
 
 ---
 
@@ -567,13 +577,13 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 
 ## 22. TARGET USERS & BEHAVIORAL PROFILES
 
-| Profile Attribute | Archetype 1: Bedtime Chronicler & 40s/50s Adult | Archetype 2: Audio Capsule & Voice Note Relistener | Archetype 3: Fragmented Phone-Notes Scribbler |
-| :--- | :--- | :--- | :--- |
-| **Typical User** | Sunita (52, Teacher, former diary writer). | Laya (20, Design student, sends & stars voice notes). | Aarav (23, Commuter, jots fleeting thoughts in Notes). |
-| **Journaling Motive** | Reclaim the peaceful habit of youth without bedtime fatigue. | Relive how the day sounded and felt; private audio archive. | Give random quotes and thoughts an aesthetic, permanent home. |
-| **Friction Point** | Hands ache from writing; eyes tired; hates complex menus. | WhatsApp voice notes get lost in chat; burdens friends. | Phone notes are mixed with grocery lists and passwords. |
-| **Selected Theme** | **Theme 1: Simple (Classic & Minimal)** | **Theme 2: Vibrant (Creative Collage)** | **Theme 2: Vibrant (Creative Collage)** |
-| **Core Interaction** | 60-second voice dictation on ruled cream paper before sleep. | Starred audio waveform player (🌟), polaroids, wire clips. | Pinned kraft scraps, washi tape notes, daily collage spreads. |
+| Profile Attribute | Sandra (Remote Software Engineer, 26) | Ujjwal Jayendran (Nurse in Germany, 22) | Laya (NIFT Student, 20) | Sunita Menon (Teacher & Mother, 52) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Location & Life Context** | WFH in Kottayam, Kerala. Long coding hours + daily home chores. | Frankfurt, Germany. Hectic hospital shifts, courses, part-time jobs. | NIFT Hyderabad. Design juries, styling shoots, campus memories. | Kochi, Kerala. High school literature teacher & homemaker. |
+| **Past Diary Habit** | Kept diaries faithfully from childhood until work took over. | No time to even sit down and think about his day. | Takes photos daily; used to star WhatsApp voice notes to friends. | Kept handwritten diaries for 20+ years during her youth. |
+| **Daily Pain Point** | Exhausted by screen time; cannot sit with pen while doing chores. | Physical exhaustion after 12-hour shifts; living far from home. | Physical scrapbooking takes 2 hours; phone notes feel lifeless. | Hand cramps after grading papers; hates monthly subscriptions. |
+| **How TO MYSELF Solves It** | Records voice freely while doing home chores (cooking, laundry). | Records 60-second voice capsules during commute or between shifts. | Saves private voice notes (🌟) & pins photos with washi tape/clips. | Speaks 60s before sleep on quiet cream ruled paper (No AI). |
+| **Preferred Theme** | **Theme 1: Simple** / Minimal | **Theme 2: Vibrant** (Youth) | **Theme 2: Vibrant** (Collage) | **Theme 1: Simple** (Classic) |
 
 ---
 
@@ -621,7 +631,7 @@ Our design approach merges **tactile emotional nostalgia** with **contemporary d
 ## 26. PROJECT TIMELINE & MILESTONES
 
 * **Week 1: Research & Discovery:** Problem formulation, competitor audit, 25 participant interviews, identification of time barrier and AI resistance.
-* **Week 2: Definition & Analog Ideation:** 5 Why analysis, Root Cause fishbone, persona creation (Sunita vs Laya vs Aarav), hand-drawn sketchbook wireframes.
+* **Week 2: Definition & Analog Ideation:** 5 Why analysis, Root Cause fishbone, persona creation (Sandra, Ujjwal, Laya, Sunita), hand-drawn sketchbook wireframes.
 * **Week 3: Visual Design & Prototyping:** Establishing the dual-theme design system (Simple vs Vibrant), building skeuomorphic assets (pen, clips, washi tape), coding the responsive web application.
 * **Week 4: Testing & Documentation:** Usability testing across age groups, refining voice capture interactions, authoring comprehensive Behance/presentation case studies.
 
@@ -656,29 +666,54 @@ Furthermore, a powerful audio insight surfaced: many young users (including desi
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│ PERSONA 1: SUNITA MENON (52) — "THE INTERRUPTED TRADITIONALIST"                        │
+│ PERSONA 1: SANDRA (26) — "THE BUSY REMOTE CHORE & VOICE CHRONICLER"                    │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ Goals:       • Quiet bedtime reflection in under 2 minutes without hand strain.        │
-│              • Clean cream lined pages with no confusing menus or cartoon stickers.    │
-│ Frustrations:• Stopped writing for 15 years due to teaching job and household chores.   │
-│              • Distrusts AI reading family secrets; hates monthly subscriptions.       │
-│ Motivation:  • Reclaiming the peaceful habit of her youth in a calm, dignified book.   │
+│ Role/Location: Software Engineer (Work From Home), Kottayam, Kerala                    │
+│ Goals:       • Maintain the cherished physical diary habit she had since childhood.    │
+│              • Hands-free voice recording while doing daily home chores (tea, cooking). │
+│              • Clean editorial page that turns spoken Malayalee/English thoughts into  │
+│                lined handwritten entries without touching the phone with wet hands.    │
+│ Frustrations:• Exhausting 10-hour coding shifts leave zero mental energy to sit and    │
+│                handwrite in a physical book before bed.                                │
+│              • Refuses intrusive AI summarizers or paid monthly subscriptions.         │
+│ Motivation:  • Reclaiming her mindful childhood habit without adding to her screen     │
+│                fatigue or work stress.                                                 │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ PERSONA 2: LAYA (20) — "THE VOICE-NOTE TIME-CAPSULE & COLLAGE KEEPER"                  │
+│ PERSONA 2: UJJWAL JAYENDRAN (22) — "THE DIASPORA SHIFT-WORKER & TIME-CAPSULE SEEKER"   │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ Goals:       • Record raw voice notes of daily studio juries and cafe visits.          │
-│              • Star (🌟) and re-listen to past voice notes to feel that day again.     │
-│              • Pin photos with paper clips and washi tape without manual cutting.     │
-│ Frustrations:• Used to send long voice notes to friends & star them; felt like a burden│
-│              • Notes apps look like sterile grocery checklists; fear of snooping.      │
-│ Motivation:  • Building an expressive, aesthetic time-capsule of her youth.           │
+│ Role/Location: Registered Nurse & Nursing Trainee, Frankfurt / Munich, Germany          │
+│ Goals:       • Capture raw daily voice notes in 60 seconds while doing evening chores   │
+│                or commuting back from demanding hospital shifts.                       │
+│              • Star (🌟) and listen back to his own voice to hear the emotion, relief,  │
+│                and loneliness of life as an Indian healthcare worker abroad.           │
+│              • Maintain an authentic archive of his journey without paid subscriptions.│
+│ Frustrations:• Relentless hospital shifts, language exams, and part-time survival jobs │
+│                leave zero free time to reflect or write.                               │
+│              • Used to send long voice notes to friends just to hear how his day went,  │
+│                but felt self-conscious burdening them.                                 │
+│ Motivation:  • Keeping his memory alive, feeling his own emotional evolution abroad,   │
+│                and honoring his journey through his own spoken voice.                  │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ PERSONA 3: AARAV SHARMA (23) — "THE FRAGMENTED PHONE-NOTES SCRIBBLER"                  │
+│ PERSONA 3: LAYA (20) — "THE TACTILE COLLAGE & VOICE-CAPSULE KEEPER"                    │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ Goals:       • Give scattered metro quotes, fleeting feelings, and small thoughts a   │
-│                warm, permanent home on real paper with tickets and photos.             │
-│ Frustrations:• Notes app is a chaotic mess of passwords, shopping lists, and drafts.   │
-│ Motivation:  • Turning fleeting digital jottings into an authentic collage archive.    │
+│ Role/Location: Fashion Communication & Design Student, NIFT Hyderabad                  │
+│ Goals:       • Build a rich, visual scrapbook with photos, tape, paper scraps & audio. │
+│              • Re-listen to starred WhatsApp-style voice capsules of studio critiques  │
+│                and late-night tea conversations to re-live the real vibe.              │
+│ Frustrations:• Flat, sterile Notes apps that feel like grocery lists; no soul.         │
+│              • Cloud apps charging monthly fees to store a few voice notes.            │
+│ Motivation:  • Preserving youth, artistic projects, and raw voice memories in a tactile│
+│                editorial keepsake.                                                     │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ PERSONA 4: SUNITA MENON (52) — "THE INTERRUPTED TRADITIONALIST"                        │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ Role/Location: High School Literature Teacher, Kochi, Kerala                           │
+│ Goals:       • Simple, dignified cream lined paper for 2-minute bedtime reflection.    │
+│              • Large, legible serif typography with no confusing stickers or AI popups.│
+│ Frustrations:• Abandoned writing 15 years ago due to joint fatigue and hectic routine. │
+│              • Distrusts AI reading family secrets; refuses to enter credit card info. │
+│ Motivation:  • Reclaiming the peaceful habit of her youth in a calm, distraction-free  │
+│                physical book aesthetic.                                                │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -686,45 +721,29 @@ Furthermore, a powerful audio insight surfaced: many young users (including desi
 
 ## 29. EMPATHY MAPS
 
-### Sunita (Mature Traditionalist):
-* **Says:** *"I used to write every night in my 20s. Now I'm too tired. I just want a simple diary that looks like real paper and doesn't ask for my credit card."*
-* **Thinks:** *"I don't trust modern apps; why would I want an AI robot reading my private life?"*
-* **Does:** *Keeps her phone on the nightstand; uses voice dictation to speak calmly for 60 seconds before sleeping.*
-* **Feels:** *Relieved when she sees clean cream paper and neat lines without cartoon clutter.*
+### Sandra (26, Remote Software Engineer, Kottayam, Kerala):
+* **Says:** *"I’ve loved writing diaries since I was 10 years old. But after 9 hours of coding in front of a laptop and doing evening cooking, my hands and eyes are completely drained. If I can just speak while boiling tea and see it appear on real cream paper, I have my childhood peace back."*
+* **Thinks:** *"I don't need an AI bot telling me how my day went or charging me ₹499/month. My thoughts are private."*
+* **Does:** *Places her phone on the kitchen counter while doing chores; taps the big wooden pencil or central mic; speaks her heart in Malayalam + English.*
+* **Feels:** *Relieved, grounded, and emotionally decompressed after a demanding day of work and domestic responsibilities.*
 
-### Laya (Audio Capsule & Collage Lover):
-* **Says:** *"I love hearing previous voice notes of how my day went that I sent to my friend—I star them to hear it again and feel that exact thing! I want an app to keep those voice notes for myself."*
-* **Thinks:** *"My memories are alive with sound, laughter, and pictures; they shouldn't be trapped in a sterile white screen."*
-* **Does:** *Snaps daily photos; records her reflections on her walk home; stars special audio capsules.*
-* **Feels:** *Deeply nostalgic, creative, and safe when listening back to her voice on tactile collage pages.*
+### Ujjwal Jayendran (22, Nurse in Germany):
+* **Says:** *"Between 12-hour hospital shifts, German nursing coursework, and part-time survival jobs, I don't even have time to think about my day. I used to send 3-minute voice notes to my best friend back in Kerala and star them just so I could listen back and feel that moment again. I need an app that saves my voice for me without asking for money."*
+* **Thinks:** *"Living alone in Germany is tough. Hearing my own voice from 6 months ago reminds me of how strong I'm becoming."*
+* **Does:** *Records a 60-second voice capsule while walking home from the train station in the cold; stars key milestone shifts; lets routine audio expire in 30 days to save device memory.*
+* **Feels:** *Connected to his roots, comforted by his own spoken narrative, and proud of his quiet daily resilience.*
 
-### Aarav (Phone Notes Scribbler):
-* **Says:** *"I have 500 notes on my phone, but it feels like a graveyard of thoughts mixed with grocery lists."*
-* **Thinks:** *"I wish my everyday jottings felt like a real memory book instead of a work notepad."*
-* **Does:** *Jots down quick thoughts as paper scraps with washi tape.*
-* **Feels:** *Accomplished and creatively grounded.*
-│              • Pin photos with paper clips and washi tape without manual cutting.     │
-│ Frustrations:• No time to print photos or maintain paper scrapbooks.                   │
-│              • Notes apps look like sterile grocery checklists; fear of snooping.      │
-│ Motivation:  • Building an aesthetic, expressive keepsake of her youth.                │
-└────────────────────────────────────────────────────────────────────────────────────────┘
-```
+### Laya (20, Fashion Communication Student, NIFT):
+* **Says:** *"A diary isn't just text—it's cafe receipts, polaroids pinned with paper clips, washi tape, and the sound of my laughter on voice notes. I want my journal to look like a physical editorial publication."*
+* **Thinks:** *"Default Notes apps are ugly and cold. I want an art piece that feels like my personal magazine."*
+* **Does:** *Takes candid studio photos; drops them into the Tactile Collage canvas; bookmarks voice notes of design juries.*
+* **Feels:** *Aesthetically inspired, creatively fulfilled, and deeply nostalgic.*
 
----
-
-## 29. EMPATHY MAPS
-
-### Sunita (Mature Traditionalist):
-* **Says:** *"I just want a simple diary that looks like real paper and doesn't ask for my credit card."*
-* **Thinks:** *"I don't trust modern apps; why would I want an AI robot reading my private life?"*
-* **Does:** *Keeps her phone on the nightstand; uses voice dictation to speak calmly before sleeping.*
-* **Feels:** *Relieved when she sees clean cream paper and neat lines without cartoon clutter.*
-
-### Laya (Creative Youngster):
-* **Says:** *"I want my memories to look like a Pinterest collage journal without spending 2 hours cutting paper."*
-* **Thinks:** *"My memories are too colorful to be stored in an ugly, flat Notes app."*
-* **Does:** *Snaps photos all day; speaks in mixed English + Malayalam on her walk home.*
-* **Feels:** *Excited and creative when pinning photos with silver wire clips and colorful washi tape.*
+### Sunita Menon (52, Mature Traditionalist, Kochi):
+* **Says:** *"Just give me a clean page that looks like my old physical diary. No complex menus, no cartoons, and no subscription fees."*
+* **Thinks:** *"My diary is between me and my soul. No AI should ever analyze or train on my reflections."*
+* **Does:** *Keeps the phone by the bedside; speaks calmly for two minutes in Simple Minimalist Mode; falls asleep in peace.*
+* **Feels:** *Restored, dignified, and securely protected in her private sanctuary.*
 
 ---
 

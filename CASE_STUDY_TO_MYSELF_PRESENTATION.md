@@ -181,8 +181,9 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 
 ### Direct User Feedback & Personal Grounding:
 * *"I'm a person who loves to hear the voice notes of how my day went that I have sent to my friend, so I used to star it and hear it again to feel that thing. So instead of sending it to a friend, I can save it in my journal app."* — **Laya (Design Lead & Student, Age 20)**
+* *"I used to write diaries from childhood, but now with 9-hour remote coding shifts and daily household chores, I have no energy to sit down with a pen. Being able to just record my voice while making tea and have it kept safely without paying any subscription lets me maintain my childhood habit."* — **Sandra (Software Engineer, Age 26, Kottayam, Kerala)**
+* *"Between intense 12-hour hospital shifts, German nursing coursework, and part-time jobs, I don't even have time to think about my day. I used to send voice notes to friends just to hear how my day went and star them. Recording a 60-second voice capsule while doing chores or commuting keeps my memories alive abroad."* — **Ujjwal Jayendran (Nurse in Germany, Age 22)**
 * *"I kept a diary every single year from college until my mid-30s. Once my job got intense and kids came along, I simply couldn't find 45 minutes to sit at a desk. If I can just speak my day before sleeping on a quiet cream page, I can finally have my diary back."* — **Sunita (Literature Teacher, Age 52)**
-* *"My default Notes app has dozens of tiny entries—a quote from a walk, a sad thought after work. But it sits right between my grocery list and my Aadhaar card number. It feels so cold. I want those small things to feel like a real memory book."* — **Aarav (Graphic Designer, Age 23)**
 * *"Every diary app I download asks for \$7.99/month and tries to show me 'AI mood analysis'. It feels creepy. I don't want an AI talking back to me in my private diary."* — **Karthik (Architect, Age 28)**
 
 ---
@@ -278,35 +279,68 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 
 ## 12. USER PERSONAS
 
-### Persona 1: Sunita — The Interrupted Traditionalist (40s/50s Cohort)
+### Persona 1: Sandra — The Busy Remote Chore & Voice Chronicler (Young Professional Cohort)
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│  PHOTO: [Warm, professional woman in her early 50s]                                    │
-│  NAME: Sunita Menon                                                                    │
-│  AGE: 52                                                                               │
-│  OCCUPATION: High School Literature Teacher & Mother                                   │
-│  LOCATION: Kochi, Kerala                                                               │
+│  PHOTO: [Young female tech professional working remotely, 26]                          │
+│  NAME: Sandra                                                                          │
+│  AGE: 26                                                                               │
+│  OCCUPATION: Software Engineer (Work From Home)                                        │
+│  LOCATION: Kottayam, Kerala                                                            │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│  THEME PREFERENCE: Theme 1 — Simple (Classic & Minimal)                                │
+│  THEME PREFERENCE: Flexible (Prefers Minimal Simple Theme for quick reflection)        │
 │                                                                                        │
 │  BIO & DAY IN THE LIFE:                                                                │
-│  Sunita kept handwritten paper diaries for over 20 years during her youth. When her    │
-│  teaching career, evening grading, household chores, and parenting took over, she      │
-│  could no longer find 45 minutes to sit at a desk. She stopped writing, but deeply     │
-│  missed that personal peace. At night, her hands ache and eyes are strained.          │
+│  Sandra has loved writing physical diaries since her school days. Now working remotely │
+│  as a software developer in Kottayam, she faces grueling 9-hour coding marathons       │
+│  followed immediately by evening household chores (making tea, cooking dinner, laundry)│
+│  By 10 PM, her eyes are exhausted from screens and her hands ache; she cannot sit at a │
+│  desk with a notebook.                                                                 │
 │                                                                                        │
 │  PAIN POINTS:                                                                          │
-│  • Dislikes complicated apps with too many menus, notifications, or cartoon stickers.  │
-│  • Hates apps asking for monthly credit card subscriptions.                            │
-│  • Distrusts AI and wants her personal memories to stay strictly private on her phone. │
+│  • Screen fatigue prevents her from typing or writing manually after a day of code.    │
+│  • Dislikes AI summarizing bots that rewrite private emotions or charge subscriptions. │
+│  • Touching her phone with wet hands while cooking or cleaning is inconvenient.        │
 │                                                                                        │
 │  GOALS & MOTIVATIONS:                                                                  │
-│  • Before sleeping in bed, open a calm cream page and speak for 1 minute without pen.  │
-│  • Reclaim the quiet peace of a physical diary without complex modern clutter.         │
+│  • Prop her phone on the kitchen counter and speak her heart hands-free in Malayalam / │
+│    English while finishing evening tea or folding laundry.                             │
+│  • Reclaim the soothing childhood ritual of diary writing without any subscription fee.│
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Persona 2: Laya — The Voice-Note Time-Capsule & Collage Keeper (Youth Cohort)
+### Persona 2: Ujjwal Jayendran — The Diaspora Shift-Worker & Time-Capsule Seeker
+```
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│  PHOTO: [Young Indian nurse/student living abroad, 22]                                 │
+│  NAME: Ujjwal Jayendran                                                                │
+│  AGE: 22                                                                               │
+│  OCCUPATION: Registered Nurse & Nursing Trainee                                        │
+│  LOCATION: Frankfurt / Munich, Germany                                                 │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│  THEME PREFERENCE: Theme 2 — Vibrant (Creative Collage & Audio Capsules)               │
+│                                                                                        │
+│  BIO & DAY IN THE LIFE:                                                                │
+│  Ujjwal moved from Kerala to Germany for nursing. Between grueling 12-hour hospital    │
+│  rotations, German language coursework, and part-time survival shifts, he rarely has   │
+│  even 5 minutes of stillness to reflect on his day. He used to send long WhatsApp     │
+│  voice notes to friends back home just so he could star them and listen back to his    │
+│  own voice when homesick.                                                              │
+│                                                                                        │
+│  PAIN POINTS:                                                                          │
+│  • Feels guilty dumping daily audio logs on busy friends just to archive his thoughts. │
+│  • Exhausted; has no time to maintain paper journals or write essays.                  │
+│  • App store journals demand expensive subscriptions in Euros which he can't afford.  │
+│                                                                                        │
+│  GOALS & MOTIVATIONS:                                                                  │
+│  • Record raw 60-second voice notes during his walk to the train station or while     │
+│    making dinner.                                                                      │
+│  • Star (🌟) milestone voice notes to hear the emotional texture of his life in Germany│
+│    6 months later, keeping his story alive 100% free forever.                          │
+└────────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+### Persona 3: Laya — The Tactile Collage & Starred Audio Keeper (Youth / Design Cohort)
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │  PHOTO: [Creative design student, 20]                                                  │
@@ -335,28 +369,31 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Persona 3: Aarav — The Fragmented Phone-Notes Scribbler
+### Persona 4: Sunita Menon — The Interrupted Traditionalist (40s/50s Cohort)
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│  PHOTO: [Young professional, 23]                                                       │
-│  NAME: Aarav Sharma                                                                    │
-│  AGE: 23                                                                               │
-│  OCCUPATION: Junior Graphic Designer & Commuter                                        │
-│  LOCATION: Bengaluru, India                                                            │
+│  PHOTO: [Warm, professional woman in her early 50s]                                    │
+│  NAME: Sunita Menon                                                                    │
+│  AGE: 52                                                                               │
+│  OCCUPATION: High School Literature Teacher & Mother                                   │
+│  LOCATION: Kochi, Kerala                                                               │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│  THEME PREFERENCE: Theme 2 — Vibrant (Creative Collage)                                │
+│  THEME PREFERENCE: Theme 1 — Simple (Classic & Minimal)                                │
 │                                                                                        │
 │  BIO & DAY IN THE LIFE:                                                                │
-│  Aarav constantly jots small things into his default phone Notes app—overheard metro   │
-│  quotes, fleeting thoughts, coffee moments, and feelings after long work days.         │
+│  Sunita kept handwritten paper diaries for over 20 years during her youth. When her    │
+│  teaching career, evening grading, household chores, and parenting took over, she      │
+│  could no longer find 45 minutes to sit at a desk. She stopped writing, but deeply     │
+│  missed that personal peace. At night, her hands ache and eyes are strained.          │
 │                                                                                        │
 │  PAIN POINTS:                                                                          │
-│  • His personal memories sit next to grocery lists, bank details, and meeting drafts.  │
-│  • Digital Notes apps feel cold, sterile, and clinical.                                │
+│  • Dislikes complicated apps with too many menus, notifications, or cartoon stickers.  │
+│  • Hates apps asking for monthly credit card subscriptions.                            │
+│  • Distrusts AI and wants her personal memories to stay strictly private on her phone. │
 │                                                                                        │
 │  GOALS & MOTIVATIONS:                                                                  │
-│  • Give small daily jottings an aesthetic home on real paper with kraft notes and tape. │
-│  • Turn fragmented thoughts into an authentic collage archive of his 20s.              │
+│  • Before sleeping in bed, open a calm cream page and speak for 1 minute without pen.  │
+│  • Reclaim the quiet peace of a physical diary without complex modern clutter.         │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
