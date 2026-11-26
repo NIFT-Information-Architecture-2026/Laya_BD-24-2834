@@ -99,17 +99,26 @@
 ## 03. OBJECTIVES & GOALS
 
 ```mermaid
-flowchart LR
-    A["1. Real Collage Journal\n(Paper • Clips • Tape • Photos)"] --> B["2. Zero AI\n(100% Raw Human Voice Dictation)"]
-    B --> C["3. No Subscription\n(100% Free • Private • Sovereign)"]
-    C --> D["4. Two Inclusive Themes\n(Simple for 40s/50s • Vibrant for Youth)"]
+flowchart TD
+    A["1. Real Collage Journal\n(Paper • Clips • Tape • Photos)"] --> B["2. Zero AI Voice Dictation\n(100% Raw Human Authenticity)"]
+    B --> C["3. 100% Free Forever\n(No Subscriptions • Local Vault)"]
+    C --> D["4. Dual Generational Themes\n(Simple for 40s/50s • Vibrant for Youth)"]
+    D --> E["5. Action-Driven Manifestation\n(Work for Dreams • Coded Privacy Nudges)"]
+    E --> F["6. Retrospective Time-Travel\n(Search 6+ Months Ago by Keyword/Date)"]
 ```
 
-1. **Recreate Tangible Tactility:** Provide the comforting sensation of turning real paper pages, sliding physical bookmarks, pinning photos with metal clips, and writing with fountain pens.
-2. **Eliminate Time Burden via Voice:** Enable busy individuals to capture an entire day in under 60 seconds using natural on-device speech-to-text without typing.
+1. **Recreate Tangible Tactility:** Provide the comforting sensation of turning real paper pages, sliding physical bookmarks, pinning photos with metal clips, and writing with fine-line fountain pens.
+2. **Eliminate Time Burden via Voice:** Enable busy individuals to capture an entire day in under 60 seconds before sleeping using natural on-device speech-to-text without typing.
 3. **Protect Human Authenticity (Zero AI):** Ensure no artificial intelligence rewrites, analyzes, or summarizes the user's authentic thoughts.
-4. **Democratize Memory Keeping (Zero Subscriptions):** Remove all paywalls, monthly fees, and credit card traps so users own their archive forever.
-5. **Generational Harmony:** Deliver an interface simple and peaceful enough for adults in their 50s, while vibrant and visual enough for teenagers and college students.
+4. **Democratize Memory Keeping (Zero Subscriptions):** Remove all paywalls, monthly fees, and credit card traps so users own their archive forever via local storage.
+5. **Generational Harmony:** Deliver an interface simple and peaceful enough for adults in their 50s (Theme 1: Simple), while vibrant and visual enough for teenagers and college students (Theme 2: Vibrant).
+6. **Action-Driven Manifestation & Goal Accountability:**
+   * Provide a sacred, private board where users can write down their life manifestations and dreams.
+   * Grounded in the core philosophy that *manifestation is not passive daydreaming; you have to work for what you manifest*.
+   * Keep users consistently motivated without guilt through periodic, caring, disguised check-ins (inspired by Zomato's conversational notifications) that protect lock-screen privacy.
+7. **Effortless Retrospective Search & Time-Travel ("Search Before 6 Months"):**
+   * Overcome the physical limitation of paper diaries where memories from **3 months, 6 months, or 2 years ago** get buried and forgotten in dusty notebooks.
+   * Enable users to instantly search and travel back to past entries—whether searching for a specific date from 6 months ago, filtering by past calendar months, or typing a keyword (e.g. *"Housewarming"*, *"Jury Day"*, *"Coffee with Ananya"*)—to re-read thoughts, see photos, and re-listen to raw voice notes, observing personal growth over time.
 
 ---
 

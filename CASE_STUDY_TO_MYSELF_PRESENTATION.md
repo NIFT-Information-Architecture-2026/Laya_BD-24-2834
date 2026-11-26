@@ -66,10 +66,12 @@ When people turn to their phones, they get trapped between two extremes:
 ## 03. OBJECTIVES & PILLARS
 
 ```mermaid
-flowchart LR
-    A["1. Real Collage Journal\n(Paper • Clips • Tape • Photos)"] --> B["2. Zero AI\n(100% Raw Human Voice Dictation)"]
-    B --> C["3. No Subscription\n(100% Free • Private • Yours Forever)"]
-    C --> D["4. Two Inclusive Themes\n(Simple for 40s/50s • Vibrant for Youth)"]
+flowchart TD
+    A["1. Real Collage Journal\n(Paper • Clips • Tape • Photos)"] --> B["2. Zero AI Voice Dictation\n(100% Raw Human Authenticity)"]
+    B --> C["3. 100% Free Forever\n(No Subscriptions • Local Vault)"]
+    C --> D["4. Dual Generational Themes\n(Simple for 40s/50s • Vibrant for Youth)"]
+    D --> E["5. Action-Driven Manifestation\n(Work for Dreams • Coded Privacy Nudges)"]
+    E --> F["6. Retrospective Time-Travel\n(Search 6+ Months Ago by Keyword/Date)"]
 ```
 
 * **Pillar 1: A True Collage Journal:** Recreate the sensory delight of a real scrapbook—photos held with paper clips, torn kraft paper notes, vintage cafe tickets, and page-turning gestures.
@@ -78,6 +80,12 @@ flowchart LR
 * **Pillar 4: Multi-Generational Inclusivity:**
   * **Simple Theme:** Clean, minimal, quiet traditional diary for users in their **40s and 50s**.
   * **Vibrant Theme:** Expressive, colorful photo collage journal for **youngsters and students**.
+* **Pillar 5: Action-Driven Manifestation & Goal Accountability:**
+  * Provide a sacred space to write life intentions. Grounded in the truth that *manifestation requires action and working for your dreams, not just sitting idle*.
+  * Periodically motivates action through gentle, caring Zomato-style check-ins that protect lock-screen privacy.
+* **Pillar 6: Retrospective Search & Time-Travel ("Search Before 6 Months"):**
+  * Eliminate the physical diary limitation where memories from **3 months, 6 months, or 2 years ago** get lost in stacks of books.
+  * Search by past date or keyword (e.g. *"Housewarming"*, *"Jury Day"*) to instantly travel back, re-read thoughts, see photos, and re-listen to raw audio capsules, observing personal growth.
 
 ---
 
