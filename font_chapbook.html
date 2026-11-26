@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO MYSELF — The Editorial Font Chapbook & Type Specimen</title>
+  
+  <!-- Google Fonts Preconnect & Family Declarations -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Chilanka&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-cream: #FDFBF7;
+      --bg-oatmeal: #EADCC9;
+      --bg-kraft: #D4C3A3;
+      --leather-brown: #5A3825;
+      --espresso: #3A2312;
+      --ink-charcoal: #1F1B18;
+      --ink-subtle: #6B655D;
+      --rule-gray: #D1CCC0;
+      --steel-clip: #111111;
+      --gold-accent: #C5A059;
+
+      /* Pastel VIBGYOR Tokens */
+      --pastel-v: #E9D8FD;
+      --pastel-i: #C7D2FE;
+      --pastel-b: #BAE6FD;
+      --pastel-g: #BBF7D0;
+      --pastel-y: #FEF08A;
+      --pastel-o: #FED7AA;
+      --pastel-r: #FECDD3;
+
+      --rhythm-rule: 28px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #24201D;
+      color: var(--ink-charcoal);
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .chapbook-container {
+      width: 100%;
+      max-width: 900px;
+      background: var(--bg-cream);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #D9D2C5;
+      position: relative;
+    }
+
+    /* Cover Header */
+    .chapbook-cover {
+      background: linear-gradient(180deg, var(--bg-oatmeal) 0%, var(--bg-oatmeal) 65%, var(--leather-brown) 65%, var(--espresso) 100%);
+      padding: 60px 48px;
+      color: #FFF;
+      position: relative;
+      border-bottom: 2px solid var(--gold-accent);
+    }
+
+    .chapbook-cover .top-meta {
+      color: var(--espresso);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .chapbook-cover h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 46px;
+      color: var(--espresso);
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .chapbook-cover .sub-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      color: #6A442A;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 54px;
+    }
+
+    .chapbook-cover .bottom-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--gold-accent);
+      letter-spacing: 1.5px;
+    }
+
+    /* Content Layout */
+    .chapbook-body {
+      padding: 48px;
+    }
+
+    .editorial-quote {
+      border-left: 3px solid var(--gold-accent);
+      padding: 16px 24px;
+      background: #F7F3EB;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 19px;
+      color: var(--espresso);
+      margin-bottom: 40px;
+      line-height: 1.5;
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+      border-bottom: 1px solid var(--rule-gray);
+      padding-bottom: 8px;
+      margin: 48px 0 24px 0;
+      font-weight: 700;
+    }
+
+    /* Type Card Component */
+    .type-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E0D8;
+      border-radius: 4px;
+      padding: 28px;
+      margin-bottom: 32px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+    }
+
+    .type-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 14px;
+      border-bottom: 1px dashed #E0DAD0;
+      padding-bottom: 10px;
+    }
+
+    .type-header h2 {
+      font-size: 24px;
+      color: var(--leather-brown);
+      font-weight: 700;
+    }
+
+    .type-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--ink-subtle);
+    }
+
+    .glyph-display {
+      font-size: 32px;
+      line-height: 1.3;
+      margin: 16px 0;
+      color: var(--ink-charcoal);
+      word-break: break-word;
+    }
+
+    .glyph-alphabet {
+      font-size: 16px;
+      color: var(--ink-subtle);
+      line-height: 1.6;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    /* Ruled Specimen Box */
+    .ruled-specimen {
+      background: repeating-linear-gradient(
+        transparent,
+        transparent 27px,
+        var(--rule-gray) 27px,
+        var(--rule-gray) 28px
+      );
+      padding: 14px 20px 20px 20px;
+      line-height: 28px;
+      font-size: 17px;
+      color: #1A1816;
+      border-radius: 2px;
+      background-color: var(--bg-cream);
+      border: 1px solid #E0DAD0;
+    }
+
+    /* Manglish Pill */
+    .manglish-box {
+      background: #FDF9F0;
+      border: 1px solid #EAD8B5;
+      padding: 20px;
+      border-radius: 4px;
+      line-height: 30px;
+      font-size: 18px;
+      margin-top: 14px;
+    }
+
+    /* Color Chips */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .color-chip {
+      padding: 14px 10px;
+      border-radius: 4px;
+      border: 1px solid rgba(0,0,0,0.08);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Navigation link */
+    .top-nav {
+      background: var(--espresso);
+      color: #FFF;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+    }
+
+    .top-nav a {
+      color: var(--gold-accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="chapbook-container">
+    <div class="top-nav">
+      <span>NIFT HYDERABAD • FASHION COMMUNICATION 2026</span>
+      <a href="index.html">‹ Back to Live App</a>
+    </div>
+
+    <!-- Cover Page -->
+    <header class="chapbook-cover">
+      <div class="top-meta">TYPOGRAPHIC SPECIMEN CHAPBOOK • VOL. 01</div>
+      <h1>TO MYSELF</h1>
+      <div class="sub-title">The Editorial Font Chapbook & Type Specimen</div>
+      <div class="bottom-bar">
+        <span>PRODUCT LEAD: LAYA (BD-24-2834)</span>
+        <span>ZERO AI • LOCAL FIRST</span>
+      </div>
+    </header>
+
+    <div class="chapbook-body">
+
+      <blockquote class="editorial-quote">
+        "A diary is not a database. It is the intimate, tactile texture of human vulnerability. When a person speaks or writes their soul at midnight, the typography must breathe with ink, paper, and memory."
+      </blockquote>
+
+      <!-- Type Family 01: Chilanka -->
+      <div class="section-title">01 / Indic Mother-Tongue Script</div>
+      <div class="type-card">
+        <div class="type-header">
+          <h2 style="font-family: 'Chilanka', cursive;">ചിലങ്ക (Chilanka)</h2>
+          <span class="type-meta">Santhosh Thottingal • Malayalam Handwriting</span>
+        </div>
+        <div class="glyph-display" style="font-family: 'Chilanka', cursive;">
+          അ ആ ഇ ഈ ഉ ഊ ഋ എ ഏ ഐ ഒ ഓ ഔ
+        </div>
+        <div class="glyph-alphabet" style="font-family: 'Chilanka', cursive;">
+          ക ഖ ഗ ഘ ങ • ച ഛ ജ ഝ ഞ • ട ഠ ഡ ഢ ണ • ത ഥ ദ ധ ന • പ ഫ ബ ഭ മ • യ ര ല വ ശ ഷ സ ഹ ള ഴ റ
+        </div>
+        <div class="ruled-specimen" style="font-family: 'Chilanka', cursive; font-size: 18px;">
+          ഇന്ന് വൈകുന്നേരം അടുക്കളയിൽ ചായ ഉണ്ടാക്കിക്കൊണ്ടിരുന്നപ്പോൾ പെട്ടെന്ന് മഴ പെയ്യാൻ തുടങ്ങി. ആ തണുത്ത കാറ്റും നനഞ്ഞ മണ്ണിന്റെ മണവും എന്നെ പത്തു കൊല്ലം പുറകിലേക്ക് കൊണ്ടുപോയി. സ്കൂൾ കഴിഞ്ഞു വരുമ്പോൾ അമ്മയുടെ കൂടെ നടന്ന ആ വൈകുന്നേരങ്ങൾ...
+        </div>
+      </div>
+
+      <!-- Type Family 02: Caveat -->
+      <div class="section-title">02 / Casual Human Handwriting</div>
+      <div class="type-card">
+        <div class="type-header">
+          <h2 style="font-family: 'Caveat', cursive; font-size: 30px;">Caveat & Patrick Hand</h2>
+          <span class="type-meta">Pablo Impallari & Patrick Neve • Fountain Pen Script</span>
+        </div>
+        <div class="glyph-display" style="font-family: 'Caveat', cursive;">
+          The quick brown fox jumps over the lazy dog.
+        </div>
+        <div class="glyph-alphabet" style="font-family: 'Patrick Hand', cursive;">
+          A B C D E F G H I J K L M N O P Q R S T U V W X Y Z • 0 1 2 3 4 5 6 7 8 9 • ! ? @ # $ % & *
+        </div>
+        <div class="ruled-specimen" style="font-family: 'Caveat', cursive; font-size: 22px; line-height: 28px;">
+          Dear Diary, today I realized that the things that broke my heart also built my spine. Late night coffee in Kottayam while listening to the rain on the tin roof... I'm manifesting peace and relentless discipline. ✨
+        </div>
+      </div>
+
+      <!-- Type Family 03: Playfair Display -->
+      <div class="section-title">03 / Editorial Publication Serif</div>
+      <div class="type-card">
+        <div class="type-header">
+          <h2 style="font-family: 'Playfair Display', serif;">Playfair Display</h2>
+          <span class="type-meta">Claus Eggers Sørensen • Transitional Book Serif</span>
+        </div>
+        <div class="glyph-display" style="font-family: 'Playfair Display', serif;">
+          THE SANCTUARY OF MEMORY
+        </div>
+        <div class="glyph-alphabet" style="font-family: 'Playfair Display', serif;">
+          A B C D E F G H I J K L M N O P Q R S T U V W X Y Z • a b c d e f g h i j k l m n o p q r s t u v w x y z
+        </div>
+        <div class="ruled-specimen" style="font-family: 'Playfair Display', serif; font-size: 16px;">
+          Volume 2026: The tactile editorial book for quiet reflection. Designed with high stroke contrast, delicate hairlines, and round ball terminals reminiscent of fine Italian leather journals.
+        </div>
+      </div>
+
+      <!-- Type Family 04: Space Grotesk -->
+      <div class="section-title">04 / Brutalist Zine Display</div>
+      <div class="type-card">
+        <div class="type-header">
+          <h2 style="font-family: 'Space Grotesk', sans-serif;">Space Grotesk</h2>
+          <span class="type-meta">Florian Karsten • Geometric Zine Sans</span>
+        </div>
+        <div class="glyph-display" style="font-family: 'Space Grotesk', sans-serif; font-size: 26px;">
+          COLLAGE • TIME-CAPSULE • 2026
+        </div>
+        <div class="ruled-specimen" style="font-family: 'Space Grotesk', sans-serif; font-size: 15px;">
+          WHAT YOU MANIFEST REQUIRES WORK, NOT JUST WISHES. NOTE THIS DAY AS: ONE-YEAR HOUSEWARMING ANNIVERSARY.
+        </div>
+      </div>
+
+      <!-- Type Family 05: Bilingual Manglish Harmony -->
+      <div class="section-title">05 / Bilingual Typographic Harmony (The Manglish Specimen)</div>
+      <div class="type-card">
+        <div class="type-header">
+          <h2>Chilanka + Caveat Optical Match</h2>
+          <span class="type-meta">Natural Multilingual Mixing</span>
+        </div>
+        <p style="font-size: 14px; color: var(--ink-subtle); margin-bottom: 12px;">
+          Bilingual speakers seamlessly mix Malayalam and English. Both typefaces share matched x-height and organic stroke modulation for smooth reading:
+        </p>
+        <div class="manglish-box">
+          <span style="font-family: 'Caveat', cursive; font-size: 22px;">Today I was walking back from the clinic, and suddenly </span>
+          <span style="font-family: 'Chilanka', cursive; font-size: 18px;">എനിക്ക് പഴയ ഒരു ഓർമ്മ വന്നു. </span>
+          <span style="font-family: 'Caveat', cursive; font-size: 22px;">It started raining heavily near the church, so I stopped for tea at that </span>
+          <span style="font-family: 'Chilanka', cursive; font-size: 18px;">ചെറിയ കട. </span>
+          <span style="font-family: 'Caveat', cursive; font-size: 22px;">Life moves so fast abroad, but those small moments keep me grounded. ✨</span>
+        </div>
+      </div>
+
+      <!-- Section 06: Palette & Stationery Roles -->
+      <div class="section-title">06 / Color Palette & Stationery Hierarchy</div>
+      <div class="palette-grid">
+        <div class="color-chip" style="background: var(--leather-brown); color: #FFF;">#5A3825<br>Brown</div>
+        <div class="color-chip" style="background: var(--bg-oatmeal); color: var(--espresso);">#EADCC9<br>Beige</div>
+        <div class="color-chip" style="background: var(--bg-cream); color: var(--espresso);">#FDFBF7<br>White</div>
+        <div class="color-chip" style="background: var(--pastel-v); color: #5B21B6;">#E9D8FD<br>V - Violet</div>
+        <div class="color-chip" style="background: var(--pastel-i); color: #3730A3;">#C7D2FE<br>I - Indigo</div>
+        <div class="color-chip" style="background: var(--pastel-b); color: #0369A1;">#BAE6FD<br>B - Blue</div>
+        <div class="color-chip" style="background: var(--pastel-g); color: #15803D;">#BBF7D0<br>G - Green</div>
+        <div class="color-chip" style="background: var(--pastel-y); color: #854D0E;">#FEF08A<br>Y - Yellow</div>
+        <div class="color-chip" style="background: var(--pastel-o); color: #9A3412;">#FED7AA<br>O - Orange</div>
+        <div class="color-chip" style="background: var(--pastel-r); color: #9F1239;">#FECDD3<br>R - Red</div>
+      </div>
+
+      <div style="margin-top: 48px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--ink-subtle);">
+        TO MYSELF • FASHION COMMUNICATION • NIFT HYDERABAD 2026
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

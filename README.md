@@ -13,8 +13,9 @@ You can share or upload these links directly to Claude, ChatGPT, or portfolio re
 | Resource | Direct Usable Link | Description |
 | :--- | :--- | :--- |
 | 🚀 **Live Interactive App** | **[Launch Live App](https://nift-information-architecture-2026.github.io/Laya_BD-24-2834/)** | Live interactive web prototype running on GitHub Pages (Passcode: `2428` or click **👆 Bio**) |
-| 📄 **Full Master Case Study (Raw Markdown)** | **[CASE_STUDY_TO_MYSELF.md (Raw)](https://raw.githubusercontent.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/main/CASE_STUDY_TO_MYSELF.md)** | **Best for Claude / ChatGPT**: complete 30-section case study with research, personas, features & architecture |
+| 📄 **Full Master Case Study (Raw Markdown)** | **[CASE_STUDY_TO_MYSELF.md (Raw)](https://raw.githubusercontent.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/main/CASE_STUDY_TO_MYSELF.md)** | **Best for Claude / ChatGPT**: complete 36-section case study with research, personas, features & architecture |
 | 📊 **Presentation Case Study (Raw Markdown)** | **[CASE_STUDY_PRESENTATION.md (Raw)](https://raw.githubusercontent.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/main/CASE_STUDY_TO_MYSELF_PRESENTATION.md)** | Structured pitch deck & presentation version for quick slide-by-slide AI analysis |
+| 🔤 **Editorial Font Chapbook (Raw Markdown)** | **[FONT_CHAPBOOK.md (Raw)](https://raw.githubusercontent.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/main/FONT_CHAPBOOK.md)** | **Font Chapbook**: Master typographic specimen, glyph repertoires, Malayalam Chilanka, English Caveat, baseline grid & Manglish specimens |
 | 📂 **Full GitHub Repository** | **[github.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834](https://github.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834)** | Complete open-source codebase, assets, and design system documentation |
 | 📖 **Master Case Study (GitHub View)** | **[View Case Study on GitHub](https://github.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/blob/main/CASE_STUDY_TO_MYSELF.md)** | Formatted markdown document viewable in any web browser |
 
@@ -45,6 +46,7 @@ Click below to explore each phase of our research, information architecture, and
 | **IA Method** | [CARD_SORTING.md](./CARD_SORTING.md) | 30-card hybrid sorting study, clustering matrix, and mental model analysis |
 | **Phase 4** | [PHASE_4_WIREFRAMES_FLOWS.md](./PHASE_4_WIREFRAMES_FLOWS.md) | Dynamic multi-page flows (1–5 pages) and low-fidelity screen wireframes |
 | **Phase 5** | [PHASE_5_DESIGN_SYSTEM.md](./PHASE_5_DESIGN_SYSTEM.md) | Locked themes, regional handwriting fonts, and discreet notification copy |
+| **Typography** | [FONT_CHAPBOOK.md](./FONT_CHAPBOOK.md) | Master Typographic Specimen Chapbook, Malayalam Chilanka, English Caveat, baseline grid & Manglish specimens |
 | **Phase 6** | [PHASE_6_PROTOTYPE_DEPLOYMENT.md](./PHASE_6_PROTOTYPE_DEPLOYMENT.md) | Live interactive web prototype, Editorial Flat-Lay Desk, and deployment guide |
 | **Contract** | [instructions.md](./instructions.md) | Technical collaboration contract and Stage Gate Protocols |
 

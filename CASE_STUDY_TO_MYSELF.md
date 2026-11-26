@@ -1038,6 +1038,9 @@ The visual identity of **TO MYSELF** is grounded in the organic tactility of phy
 └──────────────────┴──────────────────────────┴──────────────────────────────────────────┘
 ```
 
+> [!TIP]
+> **Dedicated Typography Deliverable:** For complete glyph repertoires, Malayalam Chilanka specimens, 28px vertical baseline grid calculations, and bilingual Manglish diary passages, consult the companion publication: **[TO MYSELF — The Editorial Font Chapbook](./FONT_CHAPBOOK.md)**.
+
 ---
 
 ## 34. VISUAL DESIGN & SKEUOMORPHIC MATERIALITY

@@ -638,6 +638,7 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 * **Contemporary Zine Display:** **Space Grotesk** (brutalist graphic zine titles).
 * **Ruled Body Text:** **DM Sans** & **Inter** (16px size on 28px notebook rules).
 * **Archival Metadata:** **JetBrains Mono** (timestamps, 60s audio durations, PIN codes).
+* **Companion Type Deliverable:** See **[TO MYSELF — The Editorial Font Chapbook](./FONT_CHAPBOOK.md)** for full glyph sets, optical scale ladders, and Manglish bilingual specimens.
 
 ---
 
