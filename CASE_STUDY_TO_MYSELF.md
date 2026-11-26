@@ -288,13 +288,35 @@ We conducted a targeted quantitative study with **25 participants** across all f
 
 ## 12. UNIQUE PRODUCT FEATURES
 
-1. **Two-Tone Split Book Cover:** Evokes the sensory feeling of holding a physical diary. Features a natural beige upper half with a fine-line technical fountain pen vector illustration, and a rich saddle brown leather-grained lower half with perimeter stitching.
-2. **Hand-Drawn Wooden Pencil CTAs:** Primary progression buttons are shaped like an HB graphite pencil with a metallic brass ferrule, pink rubber eraser, and sharpened wood pencil point (`[ NEXT ➔ ]`).
-3. **Swipe-to-Save Audio Capsule:** Users physically drag the voice player thumb across the page ruling to seal the day's reflection, triggering the emotional confirmation: *"Remembered / Another day kept ✨"*.
-4. **Smart Memory Calendar & 1-Year Milestone Anniversaries:** Spoken or tagged special days (e.g., *"Today was our housewarming!"*) are indexed as dedicated milestones on the Calendar. Exactly 365 days later, the app nudges the user with a nostalgic milestone banner: *"Remember 1 year ago today? It's your one-year housewarming ✨"*, bringing back the emotional warmth of past celebrations.
-5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Nudges:** A sacred space to write life manifestations and aspirations. Grounded in the philosophy that *manifestation requires real action, not just passive daydreaming*, the app sends periodic, non-annoying motivational nudges. Inspired by Zomato's conversational notifications, these check-ins are witty, caring, and **disguised for 100% privacy** (e.g., *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*). Bystanders glancing at your lock screen only see a sweet inspirational quote; only you know its secret connection to your manifestation!
-6. **"Tear a Page" Keepsake Postbox:** Enables users to tear a perforated kraft note from their journal to export to WhatsApp or Instagram without unlocking the rest of their private encrypted diary.
-7. **Real Hardware Skeuomorphism:** Authentic matte black binder clips in the Simple Theme, and shiny silver wire paper clips in the Vibrant Theme holding polaroids and kraft paper scraps.
+1. **Zero AI Guarantee (100% Honest Human Sanctuary):**
+   Unlike competitor apps that force generative AI bots into your personal life to rewrite, summarize, or score your emotions, TO MYSELF guarantees zero AI interference. On-device Speech-to-Text transcribes your exact words without altering a single syllable. Your vulnerability, raw tears, and private thoughts remain purely human and unjudged.
+
+2. **100% Free Forever (Zero Subscription Paywalls):**
+   Memories belong to the human who lived them—never held hostage behind recurring monthly subscriptions ($4.99–$9.99/mo) or locked feature paywalls. Built on local-first client-side encryption, TO MYSELF guarantees lifetime free access with zero credit cards, zero premium locks, and zero advertising tracking.
+
+3. **Keyword-Based Episodic Memory Search ("Search for a Day"):**
+   In physical diaries, finding what happened on a specific day requires hours of flipping pages. In TO MYSELF, typing a single keyword (e.g., *"Housewarming"*, *"Jury Day"*, *"Goa Trip"*, *"Manglish"*) or a date instantly pulls up that exact day's journal entry—including its pinned photos, kraft scraps, and audio recordings.
+
+4. **"Tear a Page from My Diary" (Quarantined Keepsake Sharing for Friends):**
+   Simulates physically tearing a perforated note with spiral teeth out of your journal to share with a close friend or family member on WhatsApp or Instagram. Thanks to cryptographic privacy quarantine, only the torn note is exported, while the rest of your private encrypted diary remains 100% locked.
+
+5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Privacy Nudges:**
+   A dedicated sacred board to write your life aspirations and manifestations. Grounded in the philosophy that *manifestation requires real action, not just passive daydreaming*, the app sends periodic, non-annoying motivational check-ins. Inspired by Zomato's conversational notifications, these nudges are caring, subtle, and **disguised for 100% privacy** (e.g., *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*). Bystanders glancing at your lock screen only see an inspiring quote; only you know its secret link to your manifestation!
+
+6. **Smart Memory Calendar & 1-Year Milestone Anniversaries (The "Housewarming" Loop):**
+   Special days spoken or tagged in your entries (such as *"Today was our housewarming!"*) are automatically cataloged as calendar milestones. Exactly 365 days later, the app nudges you: *"Remember 1 year ago today? It's your one-year housewarming ✨"*, celebrating personal growth and happy memories over time.
+
+7. **Starred Audio Memory Time-Capsule (Relistening to Past Days):**
+   Preserves raw voice recordings alongside transcribed text. Users who love relistening to voice notes (re-experiencing their tone, laughter, and emotional atmosphere) can star (🌟) their voice notes and replay them anytime directly on the page or through the audio filter.
+
+8. **Dual Generational Themes (Simple vs Vibrant Collage):**
+   The only journal app designed intentionally for two generations: **Simple Theme** (calm cream parchment, neat rules, zero distraction for mature adults in their 40s/50s) and **Vibrant Theme** (color blocks, photo slots, washi tapes, and silver wire clips for youth and visual scrapbookers).
+
+9. **Two-Tone Split Book Cover Frontispiece:**
+   Recreates the sensory nostalgia of a physical diary with a natural beige upper half featuring a fine-line technical fountain pen vector illustration, and a rich saddle brown leather-grained lower half with perimeter stitching and `[ Log in / Sign in ➔ ]`.
+
+10. **Tactile Wooden Pencil CTA Buttons & Swipe-to-Save Rail:**
+    Action buttons modeled after an HB graphite pencil with brass ferrule, pink eraser, and sharpened wood lead point (`[ NEXT ➔ ]`), paired with an analog swipe slider that seals the day with *"Remembered / Another day kept ✨"*.
 
 ---
 

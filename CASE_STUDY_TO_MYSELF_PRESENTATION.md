@@ -227,13 +227,35 @@ We surveyed **25 participants** across all four demographic and behavioral arche
 
 ## 11. UNIQUE PRODUCT FEATURES
 
-1. **Two-Tone Split Book Cover:** Evokes the tactile nostalgia of opening a real physical journal (beige paper top with technical ink pen illustration + rich brown leather grain bottom).
-2. **Hand-Drawn Wooden Pencil CTAs:** Primary progression buttons are shaped like an HB graphite pencil with brass ferrule, pink eraser, and sharpened wood lead point (`[ NEXT ➔ ]`).
-3. **Swipe-to-Save Audio Capsule:** Users physically slide the voice recording pill across the page to seal the day with the confirmation: *"Remembered / Another day kept ✨"*.
-4. **Smart Memory Calendar & 1-Year Milestone Anniversaries:** Spoken or tagged events (e.g. *"Today is our housewarming!"*) are indexed as calendar milestones. Exactly one year later, a caring anniversary banner appears: *"Remember 1 year ago today? It's your one-year housewarming ✨"*.
-5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Nudges:** Manifestation is not passive sitting—it requires working for your dreams. The app periodically sends caring, indirect motivational notifications inspired by Zomato's conversational tone. **100% Private:** It never names the secret goal (e.g. *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*), so onlookers see only a sweet quote, but the user is motivated to take action!
-6. **"Tear a Page" Keepsake Note:** Lets users tear a perforated note out of their journal to share with family or friends without unlocking the rest of their private diary book.
-7. **Real Hardware Skeuomorphism:** Authentic matte black binder clips in Simple, and shiny silver wire paper clips in Vibrant holding polaroids and kraft paper scraps.
+1. **Zero AI Guarantee (100% Honest Human Sanctuary):**
+   Unlike competitor apps that force generative AI bots into your personal life to rewrite, summarize, or score your emotions, TO MYSELF guarantees zero AI interference. On-device Speech-to-Text transcribes your exact words without altering a single syllable. Your private thoughts and raw feelings remain purely human.
+
+2. **100% Free Forever (Zero Subscription Paywalls):**
+   Memories belong to the human who lived them—never held hostage behind recurring monthly subscriptions ($4.99–$9.99/mo) or locked feature paywalls. Built on local-first client-side encryption, guaranteeing lifetime free access with zero credit cards, zero premium locks, and zero ad tracking.
+
+3. **Keyword-Based Episodic Memory Search ("Search for a Day"):**
+   In physical diaries, finding what happened on a specific day requires hours of flipping pages. In TO MYSELF, typing a single keyword (e.g., *"Housewarming"*, *"Jury Day"*, *"Goa Trip"*, *"Manglish"*) or date instantly pulls up that exact day's journal entry—including its pinned photos, kraft scraps, and audio recordings.
+
+4. **"Tear a Page from My Diary" (Quarantined Keepsake Sharing for Friends):**
+   Simulates physically tearing a perforated note with spiral teeth out of your journal to share with a close friend or family member on WhatsApp or Instagram. Thanks to cryptographic privacy quarantine, only the torn note is exported, while the rest of your private encrypted diary remains 100% locked.
+
+5. **Action-Driven Manifestation Board with "Zomato-Style" Coded Privacy Nudges:**
+   A dedicated sacred board to write your life aspirations. Manifestation requires real action, not just passive daydreaming. The app periodically sends caring, subtle, and **disguised motivational check-ins** inspired by Zomato's conversational tone (e.g., *"Hey, someone's waiting for you to build that dream today... Take a 15-minute step? ✦"*). Bystanders looking at your phone see only an inspiring quote; only you know its secret link to your manifestation!
+
+6. **Smart Memory Calendar & 1-Year Milestone Anniversaries (The "Housewarming" Loop):**
+   Special days spoken or tagged in your entries (such as *"Today was our housewarming!"*) are automatically cataloged as calendar milestones. Exactly 365 days later, the app nudges you: *"Remember 1 year ago today? It's your one-year housewarming ✨"*, celebrating personal growth and happy memories over time.
+
+7. **Starred Audio Memory Time-Capsule (Relistening to Past Days):**
+   Preserves raw voice recordings alongside transcribed text. Users who love relistening to voice notes (re-experiencing their tone, laughter, and emotional atmosphere) can star (🌟) their voice notes and replay them anytime directly on the page or through the audio filter.
+
+8. **Dual Generational Themes (Simple vs Vibrant Collage):**
+   The only journal app designed intentionally for two generations: **Simple Theme** (calm cream parchment, neat rules, zero distraction for mature adults in their 40s/50s) and **Vibrant Theme** (color blocks, photo slots, washi tapes, and silver wire clips for youth and visual scrapbookers).
+
+9. **Two-Tone Split Book Cover:**
+   Evokes the sensory feeling of holding a physical diary with a natural beige upper half featuring a fine-line technical fountain pen vector illustration, and a rich saddle brown leather-grained lower half with perimeter stitching and `[ Log in / Sign in ➔ ]`.
+
+10. **Tactile Wooden Pencil CTAs & Swipe-to-Save Rail:**
+    Action buttons modeled after an HB graphite pencil with brass ferrule, pink eraser, and sharpened wood lead point (`[ NEXT ➔ ]`), paired with an analog swipe slider that seals the day with *"Remembered / Another day kept ✨"*.
 
 ---
 
