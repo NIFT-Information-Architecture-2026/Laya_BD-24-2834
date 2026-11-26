@@ -1,13 +1,27 @@
-# Dear Diary – The Multimodal Memory Archive
+# TO MYSELF — The Editorial Journal Book & Tactile Physical Collage Archive
 **Course:** Information Architecture & Digital Studies (2026)  
 **Department:** Fashion Communication, NIFT Hyderabad  
 **Creative Director & Product Lead:** Laya (BD-24-2834)  
-**Technical Architecture:** 100% Free, Local-First, Zero-AI, AES-256 Encrypted  
+**Technical Architecture:** 100% Free Forever, Local-First, Zero-AI, Zero-Subscription, AES-256 Encrypted  
+
+---
+
+## 🌐 Quick Access Links for Reviewers & AI Prompting (Claude / ChatGPT)
+
+You can share or upload these links directly to Claude, ChatGPT, or portfolio review panels:
+
+| Resource | Direct Usable Link | Description |
+| :--- | :--- | :--- |
+| 🚀 **Live Interactive App** | **[Launch Live App](https://nift-information-architecture-2026.github.io/Laya_BD-24-2834/)** | Live interactive web prototype running on GitHub Pages (Passcode: `2428` or click **👆 Bio**) |
+| 📄 **Full Master Case Study (Raw Markdown)** | **[CASE_STUDY_TO_MYSELF.md (Raw)](https://raw.githubusercontent.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/main/CASE_STUDY_TO_MYSELF.md)** | **Best for Claude / ChatGPT**: complete 30-section case study with research, personas, features & architecture |
+| 📊 **Presentation Case Study (Raw Markdown)** | **[CASE_STUDY_PRESENTATION.md (Raw)](https://raw.githubusercontent.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/main/CASE_STUDY_TO_MYSELF_PRESENTATION.md)** | Structured pitch deck & presentation version for quick slide-by-slide AI analysis |
+| 📂 **Full GitHub Repository** | **[github.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834](https://github.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834)** | Complete open-source codebase, assets, and design system documentation |
+| 📖 **Master Case Study (GitHub View)** | **[View Case Study on GitHub](https://github.com/NIFT-Information-Architecture-2026/Laya_BD-24-2834/blob/main/CASE_STUDY_TO_MYSELF.md)** | Formatted markdown document viewable in any web browser |
 
 ---
 
 ## Project Overview
-**Dear Diary** is a voice-first personal journaling platform that translates spontaneous, emotional spoken memories into tactile, curated scrapbook pages. It bridges the intimate nostalgia of physical stationery with modern privacy-first digital architecture.
+**TO MYSELF (Dear Diary)** is a voice-first, tactile editorial journal book that translates spontaneous, emotional spoken memories into tactile, curated collage scrapbook pages. It bridges the intimate nostalgia and craftsmanship of physical editorial publications with modern privacy-first digital architecture.
 
 ### Core Value Pillars
 - **Voice-to-Text Intimacy:** Speaks in native script (English, Malayalam, Hindi) using native device speech recognition without external AI servers.
