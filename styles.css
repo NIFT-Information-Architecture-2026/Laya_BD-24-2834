@@ -1476,7 +1476,30 @@ body.layout-plain .paper-sheet {
 .margin-audio-pill.playing .sw-bar:nth-child(4) { animation-delay: 0.1s; }
 .margin-audio-pill.playing .sw-bar:nth-child(5) { animation-delay: 0.4s; }
 .margin-audio-pill.playing .sw-bar:nth-child(6) { animation-delay: 0.2s; }
-.margin-audio-pill.playing .sw-bar:nth-child(7) { animation-delay: 0.35s; }
+.margin-audio-pill.recording {
+  border-color: #E53E3E;
+  background: rgba(229, 62, 62, 0.08);
+  box-shadow: 0 0 10px rgba(229, 62, 62, 0.25);
+}
+.margin-audio-pill.recording .audio-play-toggle {
+  background: #E53E3E;
+  animation: recPulse 1s infinite alternate ease-in-out;
+}
+.margin-audio-pill.recording .sw-bar {
+  background: #E53E3E;
+  animation: waveAnim 0.4s infinite alternate ease-in-out;
+}
+.margin-audio-pill.recording .sw-bar:nth-child(2) { animation-delay: 0.1s; }
+.margin-audio-pill.recording .sw-bar:nth-child(3) { animation-delay: 0.2s; }
+.margin-audio-pill.recording .sw-bar:nth-child(4) { animation-delay: 0.15s; }
+.margin-audio-pill.recording .sw-bar:nth-child(5) { animation-delay: 0.25s; }
+.margin-audio-pill.recording .sw-bar:nth-child(6) { animation-delay: 0.05s; }
+.margin-audio-pill.recording .sw-bar:nth-child(7) { animation-delay: 0.3s; }
+
+@keyframes recPulse {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  100% { transform: scale(1.1); opacity: 1; }
+}
 
 @keyframes waveAnim {
   0% { transform: scaleY(0.25); }

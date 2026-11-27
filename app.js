@@ -148,6 +148,12 @@
     isRecording: false,
     isPlayingAudio: false,
     audioTimer: null,
+    mediaRecorder: null,
+    audioStream: null,
+    audioChunks: [],
+    audioPlayer: null,
+    recordingTimer: null,
+    recordingStartTime: 0,
     calYear: 2026,
     calMonth: 10, // October
     selectedCalDate: '2026-10-14',
@@ -809,113 +815,249 @@
   }
 
   /* ==========================================================================
-     WEB SPEECH API (VOICE-TO-TEXT WITH BILINGUAL FALLBACK)
+     AUDIO RECORDING (MediaRecorder) + WEB SPEECH API (Voice-to-Text)
      ========================================================================== */
-  function toggleSpeechRecognition() {
-    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  function getValidSpeechLang(val) {
+    if (!val || val === 'en-ml' || val === 'en-IN') return 'en-IN';
+    if (val === 'ml-IN') return 'ml-IN';
+    if (val === 'hi-IN') return 'hi-IN';
+    if (val === 'ta-IN') return 'ta-IN';
+    if (val === 'te-IN') return 'te-IN';
+    return 'en-IN';
+  }
 
+  async function toggleSpeechRecognition() {
     if (state.isRecording) {
       stopRecording();
       return;
     }
+    await startVoiceRecording();
+  }
 
+  async function startVoiceRecording() {
+    // 1. Attempt real audio recording via MediaRecorder
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        state.audioStream = stream;
+        state.audioChunks = [];
+
+        let mimeType = 'audio/webm';
+        if (typeof MediaRecorder !== 'undefined') {
+          if (MediaRecorder.isTypeSupported('audio/webm;codecs=opus')) {
+            mimeType = 'audio/webm;codecs=opus';
+          } else if (MediaRecorder.isTypeSupported('audio/webm')) {
+            mimeType = 'audio/webm';
+          } else if (MediaRecorder.isTypeSupported('audio/mp4')) {
+            mimeType = 'audio/mp4';
+          } else if (MediaRecorder.isTypeSupported('audio/ogg')) {
+            mimeType = 'audio/ogg';
+          } else {
+            mimeType = '';
+          }
+
+          state.mediaRecorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
+
+          state.mediaRecorder.ondataavailable = (e) => {
+            if (e.data && e.data.size > 0) {
+              state.audioChunks.push(e.data);
+            }
+          };
+
+          state.mediaRecorder.onstop = () => {
+            const finalMime = mimeType || 'audio/webm';
+            const audioBlob = new Blob(state.audioChunks, { type: finalMime });
+            const reader = new FileReader();
+            reader.onloadend = () => {
+              const base64Audio = reader.result;
+              const entry = state.entries.find(e => e.id === state.activeEntryId);
+              if (entry) {
+                entry.audioDataUrl = base64Audio;
+                entry.hasRealAudio = true;
+                saveEntries();
+              }
+            };
+            reader.readAsDataURL(audioBlob);
+
+            if (state.audioStream) {
+              state.audioStream.getTracks().forEach(t => t.stop());
+              state.audioStream = null;
+            }
+          };
+
+          state.mediaRecorder.start(200);
+        }
+      } catch (err) {
+        console.warn('Microphone getUserMedia error:', err);
+        if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
+          showToast('🎙️ Microphone access blocked. Please allow microphone permissions in your browser address bar.');
+        } else {
+          showToast('Microphone notice: ' + (err.message || 'Check device mic settings'));
+        }
+      }
+    } else {
+      showToast('Note: Browser audio capture requires HTTPS or modern browser support.');
+    }
+
+    startRecordingUI();
+
+    // 2. Concurrently initiate Speech Recognition for real-time dictation
+    startSpeechRecognitionEngine();
+  }
+
+  function startSpeechRecognitionEngine() {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!SpeechRecognition) {
-      // Simulate real-time native speech dictation
-      simulateSpeechDictation();
+      console.log('SpeechRecognition not supported in this browser. Real microphone recording is running.');
       return;
     }
 
     try {
+      if (state.speechRecognition) {
+        try { state.speechRecognition.stop(); } catch (e) {}
+      }
+
       state.speechRecognition = new SpeechRecognition();
       state.speechRecognition.continuous = true;
       state.speechRecognition.interimResults = true;
-      state.speechRecognition.lang = DOM.selectSpeechLang.value || 'ml-IN';
-
-      state.speechRecognition.onstart = () => {
-        startRecordingUI();
-      };
+      state.speechRecognition.lang = getValidSpeechLang(DOM.selectSpeechLang ? DOM.selectSpeechLang.value : 'en-IN');
 
       state.speechRecognition.onresult = (event) => {
-        let interim = '';
+        let finalTranscripts = '';
         for (let i = event.resultIndex; i < event.results.length; ++i) {
           if (event.results[i].isFinal) {
-            DOM.transcriptEditor.innerText += ' ' + event.results[i][0].transcript;
-          } else {
-            interim += event.results[i][0].transcript;
+            finalTranscripts += event.results[i][0].transcript + ' ';
           }
+        }
+        if (finalTranscripts.trim()) {
+          const currentText = DOM.transcriptEditor.innerText.trim();
+          if (currentText.length > 0) {
+            DOM.transcriptEditor.innerText += ' ' + finalTranscripts.trim();
+          } else {
+            DOM.transcriptEditor.innerText = finalTranscripts.trim();
+          }
+          saveActivePageToState();
         }
       };
 
-      state.speechRecognition.onerror = (err) => {
-        console.warn('Speech recognition error:', err);
-        stopRecording();
-        simulateSpeechDictation();
+      state.speechRecognition.onerror = (e) => {
+        console.warn('SpeechRecognition error:', e);
+        if (e.error === 'not-allowed') {
+          showToast('🎙️ Speech recognition mic permission was denied.');
+        }
       };
 
       state.speechRecognition.onend = () => {
-        stopRecording();
+        if (state.isRecording && state.speechRecognition) {
+          try { state.speechRecognition.start(); } catch (e) {}
+        }
       };
 
       state.speechRecognition.start();
     } catch (e) {
-      simulateSpeechDictation();
+      console.warn('Could not initialize SpeechRecognition:', e);
     }
   }
 
   function startRecordingUI() {
     state.isRecording = true;
+    state.recordingStartTime = Date.now();
     DOM.btnTriggerSpeech.classList.add('recording');
     DOM.micStatusLabel.textContent = 'Listening...';
-    showToast(`Listening in ${DOM.selectSpeechLang.options[DOM.selectSpeechLang.selectedIndex].text}...`);
+    DOM.marginAudioPill.classList.add('recording');
+
+    // Live duration counter
+    if (state.recordingTimer) clearInterval(state.recordingTimer);
+    state.recordingTimer = setInterval(() => {
+      const elapsed = Math.floor((Date.now() - state.recordingStartTime) / 1000);
+      const mins = String(Math.floor(elapsed / 60)).padStart(2, '0');
+      const secs = String(elapsed % 60).padStart(2, '0');
+      DOM.audioTimeLabel.textContent = `${mins}:${secs}`;
+    }, 500);
+
+    const langSelect = DOM.selectSpeechLang;
+    const langName = langSelect ? langSelect.options[langSelect.selectedIndex].text : 'English';
+    showToast(`🎙️ Recording voice in ${langName}... Speak your thoughts!`);
   }
 
   function stopRecording() {
     state.isRecording = false;
     DOM.btnTriggerSpeech.classList.remove('recording');
     DOM.micStatusLabel.textContent = 'Speak';
+    DOM.marginAudioPill.classList.remove('recording');
+
+    if (state.recordingTimer) {
+      clearInterval(state.recordingTimer);
+      state.recordingTimer = null;
+    }
+
+    // Stop MediaRecorder
+    if (state.mediaRecorder && state.mediaRecorder.state !== 'inactive') {
+      try { state.mediaRecorder.stop(); } catch (e) {}
+    }
+
+    // Stop SpeechRecognition
     if (state.speechRecognition) {
       try { state.speechRecognition.stop(); } catch (e) {}
+      state.speechRecognition = null;
     }
+
+    // Update active entry audioDuration
+    const entry = state.entries.find(e => e.id === state.activeEntryId);
+    if (entry) {
+      entry.audioDuration = DOM.audioTimeLabel.textContent || '00:30';
+      saveEntries();
+    }
+
     saveActivePageToState();
+    showToast('Voice memo saved & transcribed ✨ Tap ▶ on the audio pill to listen back!');
   }
 
-  function simulateSpeechDictation() {
-    startRecordingUI();
-    const lang = DOM.selectSpeechLang.value;
-    let samplePhrase = '';
-
-    if (lang === 'ml-IN') {
-      samplePhrase = ' ഇന്നത്തെ ഡിസൈൻ ക്ലാസ് വളരെ മനോഹരമായിരുന്നു. തുണികളുടെ നിറങ്ങളും ടെക്സ്ചറുകളും മനസ്സിന് പുതിയ ചിന്തകൾ നൽകി...';
-    } else if (lang === 'hi-IN') {
-      samplePhrase = ' आज का दिन बहुत खास था। नए डिज़ाइन्स और स्केचेस पर काम करके बहुत खुशी मिली...';
-    } else {
-      samplePhrase = ' The late-night studio session sparked a new design breakthrough for the upcoming collection...';
-    }
-
-    setTimeout(() => {
-      DOM.transcriptEditor.innerText += '\n\n' + samplePhrase.trim();
-      stopRecording();
-      showToast('Voice transcribed directly to paper lines ✨');
-    }, 1800);
-  }
-
-  /* Audio Pill Simulation */
+  /* Audio Pill Playback (Plays Real Recorded Audio or Demo) */
   function toggleAudioPlayback() {
+    const entry = state.entries.find(e => e.id === state.activeEntryId);
+
     if (state.isPlayingAudio) {
+      if (state.audioPlayer) {
+        state.audioPlayer.pause();
+        state.audioPlayer.currentTime = 0;
+      }
       state.isPlayingAudio = false;
       DOM.marginAudioPill.classList.remove('playing');
       DOM.btnToggleAudio.querySelector('.audio-play-icon').textContent = '▶';
+      return;
+    }
+
+    if (entry && entry.audioDataUrl) {
+      if (!state.audioPlayer) {
+        state.audioPlayer = new Audio();
+      }
+      state.audioPlayer.src = entry.audioDataUrl;
+      state.isPlayingAudio = true;
+      DOM.marginAudioPill.classList.add('playing');
+      DOM.btnToggleAudio.querySelector('.audio-play-icon').textContent = '⏸';
+      showToast('Playing your recorded voice memo 🎧');
+
+      state.audioPlayer.play().catch(e => {
+        console.warn('Audio playback error:', e);
+      });
+
+      state.audioPlayer.onended = () => {
+        state.isPlayingAudio = false;
+        DOM.marginAudioPill.classList.remove('playing');
+        DOM.btnToggleAudio.querySelector('.audio-play-icon').textContent = '▶';
+      };
     } else {
       state.isPlayingAudio = true;
       DOM.marginAudioPill.classList.add('playing');
       DOM.btnToggleAudio.querySelector('.audio-play-icon').textContent = '⏸';
-      showToast('Playing confidential voice memo 🎧');
+      showToast('Voice capsule active 🎧 Tap 🎙️ Speak below anytime to record your real voice!');
 
       setTimeout(() => {
         state.isPlayingAudio = false;
         DOM.marginAudioPill.classList.remove('playing');
         DOM.btnToggleAudio.querySelector('.audio-play-icon').textContent = '▶';
-      }, 5000);
+      }, 4000);
     }
   }
 
@@ -1495,14 +1637,16 @@
 
     // Sanctuary Hub (Huge Voice Recorder Gate)
     if (DOM.btnHugeMic) {
-      DOM.btnHugeMic.addEventListener('click', () => {
+      DOM.btnHugeMic.addEventListener('click', async () => {
         loadEntryIntoCanvas(state.activeEntryId);
         navigateTo('screenCanvas');
-        setTimeout(() => {
+        try {
           if (!state.isRecording) {
-            toggleSpeechRecognition();
+            await toggleSpeechRecognition();
           }
-        }, 300);
+        } catch (e) {
+          console.warn('Auto-start mic:', e);
+        }
       });
     }
 
@@ -1688,13 +1832,17 @@
       navigateTo('screenHome');
     });
 
-    DOM.dockBtnRecord.addEventListener('click', () => {
+    DOM.dockBtnRecord.addEventListener('click', async () => {
       // Create or open today's entry
       loadEntryIntoCanvas(state.activeEntryId);
       navigateTo('screenCanvas');
-      setTimeout(() => {
-        toggleSpeechRecognition();
-      }, 400);
+      try {
+        if (!state.isRecording) {
+          await toggleSpeechRecognition();
+        }
+      } catch (e) {
+        console.warn('Auto-start mic:', e);
+      }
     });
 
     DOM.dockBtnVision.addEventListener('click', () => {
