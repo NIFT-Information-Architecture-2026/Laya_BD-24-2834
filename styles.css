@@ -44,16 +44,25 @@
   --rule: var(--rule-paper);
   --rule-accent: var(--rule-accent-paper);
 
-  /* Accent & Material Tokens */
+  /* Accent & Material Tokens (Photorealistic Burgundy Leather Book Palette) */
+  --leather-maroon: #4A151B;        /* Primary Burgundy / Oxblood Leather */
+  --leather-wine-light: #5B1B24;    /* Warm Wine Leather Highlight */
+  --leather-shadow: #250A0E;        /* Deep Black-Cherry Crevices & Shadows */
+  --ivory-cream: #F5EFEB;           /* Alabaster Ivory Enamel & Blossom Petals */
+  --parchment-sand: #E8DDD1;        /* Warm Natural Linen & Saddle Stitching */
+  --antique-gold: #C5A059;          /* Brushed Antique Gold Foil & Clasp Snap */
+  --gold-metallic: #D4AF37;         /* Radiant Emblem Gold */
+  --crimson-ink: #3A1015;           /* Typography on Enamel Buttons */
+
   --brass: #C5A059;
   --brass-dark: #8F6F2B;
   --brass-fill: #E5C378;
-  --leather-spine: #5E3E2B;
-  --leather-stitching: #8A644A;
+  --leather-spine: #4A151B;
+  --leather-stitching: #E8DDD1;
   --sage-tape: rgba(168, 187, 163, 0.72);
   --craft-paper: #F4EDE2;
   --oak-wood-bg: #8B5A2B;
-  --shadow-tactile: 0 10px 30px -5px rgba(28, 18, 10, 0.12), 0 4px 12px rgba(28, 18, 10, 0.08);
+  --shadow-tactile: 0 10px 30px -5px rgba(37, 10, 14, 0.15), 0 4px 12px rgba(37, 10, 14, 0.08);
   --shadow-polaroid: 0 12px 28px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.08);
 
   /* Typography Stacks (No Cursive Ink - Clean Editorial Typography) */
@@ -70,18 +79,18 @@
    THE 2 PRIMARY EDITORIAL THEMES: SIMPLE vs VIBRANT (User Moodboards)
    ========================================================================== */
 
-/* Theme 1: Simple (The Minimalist Archival Book) */
+/* Theme 1: Simple (The Minimalist Archival Book - Burgundy & Ivory Leather) */
 body.theme-simple {
-  --bg-cover: #332B25;
+  --bg-cover: #4A151B;
   --bg: #FDFBF7;
   --ink: #1F1B18;
-  --ink-secondary: #6B6159;
-  --rule: rgba(31, 27, 24, 0.08);
-  --rule-accent: rgba(184, 75, 41, 0.22);
-  --accent-kraft: #B8977E;
-  --accent-tape: #C4B5A5;
-  --clip-color: #1A1A1A; /* Matte black binder clip */
-  --card-border: rgba(31, 27, 24, 0.12);
+  --ink-secondary: #5B1B24;
+  --rule: rgba(74, 21, 27, 0.09);
+  --rule-accent: rgba(197, 160, 89, 0.35);
+  --accent-kraft: #C5A059;
+  --accent-tape: #E8DDD1;
+  --clip-color: #4A151B; /* Luxury burgundy leather & gold accents */
+  --card-border: rgba(74, 21, 27, 0.14);
 }
 
 /* Theme 2: Vibrant (The Contemporary Pop Zine) */
@@ -2472,169 +2481,182 @@ body.layout-scrap .torn-craft-scrap {
 }
 
 /* ==========================================================================
-   SCREEN: THE DIARY FRONT COVER (EDITORIAL FRONTISPIECE)
+   SCREEN 1: THE DIARY FRONT COVER (BURGUNDY LEATHER BOOK & EDITORIAL DOCK)
+   Lead Architect: Laya (BD-24-2834, Fashion Communication, NIFT Hyderabad)
    ========================================================================== */
 .screen-cover {
-  background: #251810;
-  padding: 18px;
+  background: #DFD5C8;
+  background-image: 
+    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.45) 0%, transparent 65%),
+    linear-gradient(135deg, #EAE0D3 0%, #D4C4B0 100%);
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  perspective: 1200px;
+  perspective: 1400px;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
 }
+
 .diary-cover-card {
   position: relative;
   width: 100%;
   height: 100%;
+  max-width: 450px;
+  background: #4A151B url('assets/cover_book_maroon.jpg') center center / cover no-repeat;
   border-radius: 18px;
-  background: linear-gradient(135deg, #442614 0%, #5c3a21 40%, #754a2b 70%, #3e2211 100%);
   box-shadow: 
-    0 20px 45px rgba(0, 0, 0, 0.6),
-    inset 0 0 0 2px rgba(255, 255, 255, 0.15),
-    inset 0 0 30px rgba(0, 0, 0, 0.5);
+    0 24px 60px rgba(37, 10, 14, 0.55),
+    0 8px 24px rgba(0, 0, 0, 0.25);
   display: flex;
   flex-direction: column;
+  justify-content: flex-end;
   align-items: center;
-  justify-content: space-between;
-  padding: 44px 24px 34px;
-  text-align: center;
   cursor: pointer;
   overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
 }
+
 .diary-cover-card:hover {
-  transform: scale(1.02);
-  box-shadow: 0 26px 55px rgba(0, 0, 0, 0.7);
+  transform: scale(1.015);
+  box-shadow: 0 28px 70px rgba(37, 10, 14, 0.65);
 }
+
 .diary-cover-card.cover-opening {
   transform-origin: left center;
-  transform: perspective(1200px) rotateY(-88deg) scale(0.95);
-  opacity: 0.15;
-  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s ease;
-}
-.cover-leather-grain {
-  position: absolute;
-  inset: 0;
-  background-image: 
-    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.02) 0px, rgba(255, 255, 255, 0.02) 2px, transparent 2px, transparent 6px),
-    radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.4) 100%);
-  pointer-events: none;
-}
-.cover-perimeter-stitching {
-  position: absolute;
-  inset: 12px;
-  border: 1.5px dashed rgba(229, 195, 120, 0.45);
-  border-radius: 12px;
-  pointer-events: none;
-}
-.cover-brass-corners .corner {
-  position: absolute;
-  width: 20px;
-  height: 20px;
-  border-color: #d4af37;
-  border-style: solid;
-  opacity: 0.65;
-}
-.corner.tl { top: 12px; left: 12px; border-width: 2px 0 0 2px; }
-.corner.tr { top: 12px; right: 12px; border-width: 2px 2px 0 0; }
-.corner.bl { bottom: 12px; left: 12px; border-width: 0 0 2px 2px; }
-.corner.br { bottom: 12px; right: 12px; border-width: 0 2px 2px 0; }
-
-.cover-center-seal {
-  z-index: 5;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.cover-padlock-emboss {
-  color: var(--brass);
-  filter: drop-shadow(0 4px 12px rgba(229, 195, 120, 0.4));
-  margin-bottom: 14px;
-}
-.cover-gold-title {
-  font-family: var(--font-serif-title);
-  font-size: 28px;
-  letter-spacing: 4px;
-  color: #f7edd9;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6), 0 0 10px rgba(229, 195, 120, 0.4);
-  font-weight: 700;
-  margin-bottom: 6px;
-}
-.cover-gold-subtitle {
-  font-family: var(--font-ui);
-  font-size: 9.5px;
-  letter-spacing: 2px;
-  color: #cca872;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-.cover-divider-flourish {
-  color: #c5a059;
-  font-size: 11px;
-  letter-spacing: 6px;
-  margin: 16px 0;
-  opacity: 0.7;
-}
-.cover-gold-dept {
-  font-size: 9.5px;
-  letter-spacing: 1.5px;
-  color: rgba(247, 237, 217, 0.6);
-  font-weight: 500;
+  transform: perspective(1400px) rotateY(-85deg) scale(0.92);
+  opacity: 0.05;
+  transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.65s ease;
 }
 
-/* Vertical Elastic Band with Brass Clasp */
-.cover-elastic-band {
+/* Subtle Raised Spine Rib Hints on Left Edge */
+.cover-spine-ridge {
   position: absolute;
   top: 0;
   bottom: 0;
-  right: 42px;
-  width: 14px;
-  background: #19120d;
-  box-shadow: -2px 0 6px rgba(0, 0, 0, 0.4), 2px 0 6px rgba(0, 0, 0, 0.4);
+  left: 0;
+  width: 18%;
+  pointer-events: none;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 40px 0;
+  opacity: 0.85;
 }
-.brass-clasp-medallion {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: radial-gradient(circle, #e5c378 30%, #8f6f2b 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 11px;
-  color: #2b1f18;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+.spine-rib {
+  width: 100%;
+  height: 14px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, transparent 40%, rgba(0, 0, 0, 0.35) 100%);
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
-.cover-ribbon-tip {
+/* Action Overlay Dock with GET STARTED & LOGIN / SIGN IN buttons */
+.cover-actions-dock {
   position: absolute;
-  bottom: -18px;
-  left: 60px;
-  width: 18px;
-  height: 34px;
-  background: linear-gradient(180deg, #c9ada7 0%, #9e7f79 100%);
-  clip-path: polygon(0% 0%, 100% 0%, 100% 85%, 50% 100%, 0% 85%);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
+  top: 63.8%;
+  left: 53.5%;
+  transform: translateX(-50%);
+  width: 66%;
+  max-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  z-index: 10;
 }
 
-.cover-tap-prompt {
-  z-index: 5;
+.btn-cover-pill {
+  width: 100%;
+  height: 46px;
+  border-radius: 999px;
+  font-family: var(--font-serif-title);
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 8px 16px;
-  border-radius: 20px;
-  background: rgba(0, 0, 0, 0.35);
-  border: 1px solid rgba(229, 195, 120, 0.3);
-  color: #f7edd9;
-  font-size: 12px;
-  animation: pulsePrompt 2s infinite ease-in-out;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
 }
-@keyframes pulsePrompt {
-  0%, 100% { transform: translateY(0); opacity: 0.85; }
-  50% { transform: translateY(-4px); opacity: 1; }
+
+/* Primary Button: Solid Alabaster Ivory Enamel Pill */
+.btn-cover-start {
+  background: #F5EFEB;
+  color: #3A1015;
+  border: 1.2px solid rgba(255, 255, 255, 0.95);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  box-shadow: 
+    0 6px 18px rgba(37, 10, 14, 0.45),
+    inset 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+.btn-cover-start:hover {
+  background: #FFFFFF;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 24px rgba(37, 10, 14, 0.6);
+}
+.btn-cover-start:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 4px 10px rgba(37, 10, 14, 0.4);
+}
+.btn-cover-start .btn-arrow {
+  font-size: 15px;
+  color: #3A1015;
+  transition: transform 0.2s ease;
+}
+.btn-cover-start:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+/* Secondary Button: Frosted Wine Translucent Pill */
+.btn-cover-login {
+  background: rgba(45, 14, 18, 0.38);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1.5px solid rgba(245, 239, 235, 0.6);
+  color: #F5EFEB;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+.btn-cover-login:hover {
+  background: rgba(245, 239, 235, 0.2);
+  border-color: #F5EFEB;
+  color: #FFFFFF;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+.btn-cover-login:active {
+  transform: translateY(1px) scale(0.98);
+}
+.btn-cover-login .btn-icon-user {
+  fill: currentColor;
+  opacity: 0.9;
+}
+
+/* Subtle Metadata Stamp at Bottom */
+.cover-bottom-stamp {
+  position: absolute;
+  bottom: 16px;
+  left: 53.5%;
+  transform: translateX(-50%);
+  color: rgba(245, 239, 235, 0.72);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 /* ==========================================================================
@@ -2962,137 +2984,6 @@ body.layout-scrap .torn-craft-scrap {
    TO MYSELF: EDITORIAL TWO-TONE COVER, PENCIL BUTTONS & THEMES
    Creative Director: Laya (BD-24-2834, Fashion Communication, NIFT Hyderabad)
    ========================================================================== */
-
-/* Two-Tone Front Cover (Sketch 1) */
-.diary-cover-card {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  border-radius: 18px;
-  box-shadow: 
-    0 20px 45px rgba(0, 0, 0, 0.6),
-    inset 0 0 0 2px rgba(255, 255, 255, 0.15),
-    inset 0 0 30px rgba(0, 0, 0, 0.5);
-  display: flex;
-  flex-direction: column;
-  padding: 0;
-  text-align: center;
-  cursor: pointer;
-  overflow: hidden;
-  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
-}
-.diary-cover-card:hover {
-  transform: scale(1.02);
-  box-shadow: 0 26px 55px rgba(0, 0, 0, 0.7);
-}
-.diary-cover-card.cover-opening {
-  transform-origin: left center;
-  transform: perspective(1200px) rotateY(-88deg) scale(0.95);
-  opacity: 0.15;
-  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s ease;
-}
-
-.cover-half-beige {
-  flex: 1.15;
-  background: #F4EFE6;
-  border-bottom: 3px solid rgba(68, 38, 20, 0.3);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  padding: 24px 20px 14px;
-  position: relative;
-}
-.cover-header-meta {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.cover-year-stamp {
-  font-family: var(--font-editorial-mono);
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  color: #3A281C;
-}
-.cover-collection-badge {
-  font-family: var(--font-editorial-mono);
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  color: #8F6F2B;
-}
-.cover-technical-pen {
-  margin: 2px 0;
-  filter: drop-shadow(0 6px 12px rgba(40, 25, 15, 0.22));
-}
-.cover-brand-title {
-  font-family: var(--font-editorial-zine);
-  font-size: 24px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  color: #2C2523;
-  margin-top: 2px;
-}
-.cover-brand-sub {
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  color: #7A5C43;
-  text-transform: uppercase;
-}
-
-.cover-half-brown {
-  flex: 1;
-  background: linear-gradient(135deg, #442614 0%, #5C3D2E 50%, #3B2011 100%);
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 20px 24px;
-}
-.cover-bottom-action-dock {
-  z-index: 5;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-}
-.btn-cover-login {
-  width: 85%;
-  padding: 12px 20px;
-  border-radius: 999px;
-  background: #1C120C;
-  border: 1.5px solid rgba(229, 195, 120, 0.6);
-  color: #F7EDD9;
-  font-size: 13.5px;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-  transition: all 0.25s ease;
-}
-.btn-cover-login:hover {
-  transform: translateY(-2px);
-  border-color: #E5C378;
-  box-shadow: 0 12px 24px rgba(0,0,0,0.55);
-}
-.cover-first-time-hint {
-  font-size: 10.5px;
-  color: rgba(247, 237, 217, 0.7);
-  margin-top: 8px;
-  letter-spacing: 0.5px;
-}
-.cover-author-tag {
-  font-size: 8.5px;
-  color: rgba(229, 195, 120, 0.55);
-  margin-top: 4px;
-  letter-spacing: 1px;
-}
 
 /* Pencil-Shaped Next Buttons (User Sketches 2, 3, 4) */
 .pencil-button-wrapper {

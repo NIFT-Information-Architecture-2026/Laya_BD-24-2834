@@ -68,13 +68,19 @@
 ## 01. BRAND / APP CONCEPT (MEET THE APP)
 
 **TO MYSELF** is crafted as an authentic **editorial publication-grade journal book** designed to revive the lost intimacy of daily reflection. Developed within the Fashion Communication department at NIFT Hyderabad, it merges the tactile warmth of a physical diary with the editorial sophistication, gold foil detailing, and balanced typographic elegance of high-end print publications:
+
+![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+
+* **The Photorealistic Burgundy Leather Cover (Screen 1):** The user's journey begins with an authentic physical book aesthetic—deep burgundy/maroon leather (`#4A151B`), five raised spine ribs on the left, perimeter saddle topstitching, corner ivory floral vine debossing, brushed antique brass snap clasp button (`#C5A059`), radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
+  * **Primary Action:** `GET STARTED ➔` (Solid Alabaster Ivory enamel pill `#F5EFEB` with dark crimson serif text `#3A1015`, opening the diary onboarding or sanctuary).
+  * **Secondary Action:** `👤 LOGIN / SIGN IN` (Frosted wine translucent pill with gold/ivory border and user icon, unlocking the secure passcode vault).
 * **The Editorial Publication & Physical Book Aesthetic:** Every screen is meticulously styled to look and feel like a page from an authentic physical book—featuring fine-line technical fountain pen art, gold nib detailing (`#D4AF37`), real cream paper grain, pinned polaroids, washi tape, kraft scraps, and debossed gold titles.
 * **Effortless Voice Dictation (Bedtime Capture):** Captures reflections in 60 seconds before sleeping, eliminating hand fatigue and screen strain.
 * **Zero AI Interference:** 100% on-device speech-to-text dictation without synthetic rewriting, sentiment analysis, or machine judgment.
 * **100% Free Forever (No Subscriptions):** Sovereign memory keeping with zero paywalls, zero monthly fees, and local-first encryption.
 * **Two Generational Themes:**
-  1. **Simple Theme:** The Minimalist Editorial Book (calm cream paper, clean rules, subtle gold accents, quiet peace for mature adults in their 40s/50s).
-  2. **Vibrant Theme:** The Contemporary Editorial Zine & Collage (color blocks, polaroid photo frames, silver wire clips, and artistic daily collage for youth).
+  1. **Simple Theme:** The Minimalist Archival Book (deep burgundy leather, calm cream paper, clean rules, antique gold accents, quiet peace for mature adults in their 40s/50s).
+  2. **Vibrant Theme:** The Contemporary Editorial Zine & Collage (pastel shades of VIBGYOR, polaroid photo frames, silver wire clips, and artistic daily collage for youth).
 
 ---
 
@@ -648,27 +654,33 @@ The foundational Information Architecture, interaction flows, privacy models, an
 
 ## 20. SCREENS & INTERFACE ARCHITECTURE
 
+![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+
 ```
-SCREEN 1: FRONT COVER          SCREEN 2: PROFILE ("BELONGS TO")    SCREEN 3: THEME SELECTION
-┌────────────────────────┐     ┌────────────────────────┐          ┌────────────────────────┐
-│  2026         VOL. 01  │     │  ○○○○○○○○○○○○○○○○○○    │          │      THEME • 2026      │
-│                        │     │      THIS JOURNAL      │          │                        │
-│       [═══|►]          │     │       BELONGS TO       │          │ ┌────────────────────┐ │
-│   Fine-line Technical  │     │                        │          │ │ 1. SIMPLE (40s/50s)│ │
-│   Fountain Pen Vector  │     │         ( + )          │          │ │ Classic & Minimal  │ │
-│                        │     │     [Avatar Photo]     │          │ └────────────────────┘ │
-│      TO MYSELF         │     │ Name: [ Sunita / Laya] │          │ ┌────────────────────┐ │
-│  THE REAL JOURNAL BOOK │     │ Age:  [ 52 / 20      ] │          │ │ 2. VIBRANT (Youth) │ │
-├────────────────────────┤     │ Lang: [ Eng + Reg    ] │          │ │ Creative Collage   │ │
-│  ════════════════════  │     │ Bio:  [ About Myself ] │          │ └────────────────────┘ │
-│ [ Log in / Sign in ➔ ] │     │                        │          │                        │
-│ 100% Free • Zero AI    │     │    [✏️ NEXT ➔]         │          │     [✏️ NEXT ➔]        │
-└────────────────────────┘     └────────────────────────┘          └────────────────────────┘
+SCREEN 1: FRONT COVER (BURGUNDY LEATHER) SCREEN 2: PROFILE ("BELONGS TO")    SCREEN 3: THEME SELECTION
+┌──────────────────────────────────────┐ ┌────────────────────────┐          ┌────────────────────────┐
+│  ((( ✦ ✦ ✦ )))  TO MYSELF 2026       │ │  ○○○○○○○○○○○○○○○○○○    │          │      THEME • 2026      │
+│  [Raised Spine Ribs on Left Edge]    │ │      THIS JOURNAL      │          │                        │
+│                                      │ │       BELONGS TO       │          │ ┌────────────────────┐ │
+│            [📖 Gold Emblem]          │ │                        │          │ │ 1. SIMPLE (40s/50s)│ │
+│              TO MYSELF               │ │         ( + )          │          │ │ Burgundy & Cream   │ │
+│             —  2026  —               │ │     [Avatar Photo]     │          │ └────────────────────┘ │
+│                                      │ │ Name: [ Sandra / Ujjwal]│         │ ┌────────────────────┐ │
+│     ┌────────────────────────┐       │ │ Age:  [ 26 / 22        ]│         │ │ 2. VIBRANT (Youth) │ │
+│     │    GET STARTED   ➔     │ (Ivory)││ Lang: [ Eng + Mal (Mang)│         │ │ Pastel VIBGYOR     │ │
+│     └────────────────────────┘       │ │ Bio:  [ About Myself   ]│         │ └────────────────────┘ │
+│     ┌────────────────────────┐       │ │                        │          │                        │
+│     │  👤 LOGIN / SIGN IN    │ (Glass)││    [✏️ NEXT ➔]         │          │     [✏️ NEXT ➔]        │
+│     └────────────────────────┘       │ └────────────────────────┘          └────────────────────────┘
+│                                      │
+│  100% Free • No Subscription • ZeroAI│
+│  [Perimeter Stitch & Brass Clasp]    │
+└──────────────────────────────────────┘
 
 SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CANVAS STUDIO
 ┌────────────────────────┐     ┌────────────────────────┐          ┌────────────────────────┐
 │      🔒 TO MYSELF      │     │ ⚙️    TO MYSELF     🔍 │          │ ‹ TO MYSELF  14 OCT  💾│
-│    LOCK YOUR STORY     │     │ Hello Laya ✨   [2026] │          │ Keywords: #college #jury│
+│    LOCK YOUR STORY     │     │ Hello Sandra ✨ [2026] │          │ Keywords: #wfh #chores │
 │    "Seal your page"    │     │ [11] [12] [13] [14*][15]│         ├────────────────────────┤
 │      ●  ●  ●  ●        │     │                        │          │ 14 OCT 2026       [🌟] │
 │                        │     │         ((🎙️))         │          │ [▶] ılılı| 01:42 [👉S] │
@@ -962,21 +974,25 @@ The visual identity of **TO MYSELF** is grounded in the organic tactility of phy
 
 ---
 
-### I. The Master Brand Palette: Brown, Beige & White
-*The foundational stationery identity present across all physical materials, book covers, and canvas papers.*
+### I. The Master Brand Palette: Burgundy Maroon, Alabaster Ivory & Antique Gold
+*The tactile luxury stationery identity derived from the photorealistic deep burgundy leather physical diary.*
+
+![TO MYSELF: Master Brand Palette & Physical Burgundy Book Cover](./assets/cover_book_maroon.jpg)
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│ MASTER BRAND PALETTE: BROWN • BEIGE • WHITE                                            │
+│ MASTER LUXURY BRAND PALETTE: BURGUNDY MAROON • ALABASTER IVORY • ANTIQUE GOLD          │
 ├──────────────────┬──────────────────┬──────────────────┬───────────────────────────────┤
 │ COLOR NAME       │ HEX CODE         │ RGB VALUE        │ BRAND ROLE & APPLICATION      │
 ├──────────────────┼──────────────────┼──────────────────┼───────────────────────────────┤
-│ Saddle Brown     │ #5A3825          │ rgb(90, 56, 37)  │ Book cover leather, spine     │
-│ Deep Chestnut    │ #3A2312          │ rgb(58, 35, 18)  │ Debossed logos, binding stitch│
-│ Oatmeal Beige    │ #EADCC9          │ rgb(234, 220, 201│ Upper book cover, paper grain │
-│ Warm Kraft       │ #D4C3A3          │ rgb(212, 195, 163│ Torn memo scraps, index tabs  │
-│ Alabaster White  │ #FDFBF7          │ rgb(253, 251, 247│ Core notebook page canvas     │
-│ Archival White   │ #FFFFFF          │ rgb(255, 255, 255│ Polaroid photo borders, cards │
+│ Burgundy Maroon  │ #4A151B          │ rgb(74, 21, 27)  │ Book cover leather, spine ribs│
+│ Warm Wine Leather│ #5B1B24          │ rgb(91, 27, 36)  │ Cover highlights & glass pill │
+│ Black Cherry     │ #250A0E          │ rgb(37, 10, 14)  │ Deep book creases, shadow ring│
+│ Alabaster Ivory  │ #F5EFEB          │ rgb(245, 239, 235│ GET STARTED enamel pill button│
+│ Linen Sand       │ #E8DDD1          │ rgb(232, 221, 209│ Saddle topstitching, flat-lay │
+│ Antique Gold     │ #C5A059          │ rgb(197, 160, 89)│ Debossed foil, snap button    │
+│ Radiant Gold     │ #D4AF37          │ rgb(212, 175, 55)│ Book emblem, radiant rays     │
+│ Deep Crimson Ink │ #3A1015          │ rgb(58, 16, 21)  │ Primary CTA typography ink    │
 └──────────────────┴──────────────────┴──────────────────┴───────────────────────────────┘
 ```
 

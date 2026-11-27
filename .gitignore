@@ -1,0 +1,6 @@
+# Large unrelated project files
+Peel_and_Petal_*
+*.pptx
+*.tmp
+.DS_Store
+Thumbs.db

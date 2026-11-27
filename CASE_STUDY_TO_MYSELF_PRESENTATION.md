@@ -31,12 +31,18 @@ When people turn to their phones, they get trapped between two extremes:
 2. **Childish diary apps** filled with cartoon animal stickers, loud pastel rainbows, and annoying monthly subscription paywalls ($9.99/month just to write in your own diary!).
 
 **TO MYSELF** is crafted as an **editorial publication-grade journal book on your phone** that merges the physical presence of a tangible book with high-fashion editorial craftsmanship (NIFT Fashion Communication standard):
+
+![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+
+* **The Photorealistic Burgundy Leather Cover (Screen 1):** The user's journey begins with an authentic physical book aesthetic—deep burgundy/maroon leather (`#4A151B`), five raised spine ribs on the left, perimeter saddle topstitching, corner ivory floral vine debossing, brushed antique brass snap clasp button (`#C5A059`), radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
+  * **Primary Action:** `GET STARTED ➔` (Solid Alabaster Ivory enamel pill `#F5EFEB` with dark crimson serif text `#3A1015`, opening the diary onboarding or sanctuary).
+  * **Secondary Action:** `👤 LOGIN / SIGN IN` (Frosted wine translucent pill with gold/ivory border and user icon, unlocking the secure passcode vault).
 * **Editorial Publication & Physical Book Aesthetic:** Every screen looks and behaves like an authentic physical book page—featuring fine-line technical fountain pens with gold nib detailing (`#D4AF37`), debossed gold foil typography, real paper grain, pinned polaroids, washi tape, and wire paper clips.
 * **Zero AI Interference:** No artificial intelligence rewriting your thoughts, no automated summaries, no machine judgment. Your voice and words remain 100% human and honest.
 * **100% Free Forever (No Subscriptions):** Memories belong to the human who lived them. You will never encounter a paywall or subscription lock to read or write your personal memories.
 * **Two Tailored Themes for Two Distinct Generations:**
-  1. **"Simple" (The Minimalist Editorial Diary):** Calm cream paper, clean notebook rules, subtle gold accents, and distraction-free writing for users in their 40s, 50s, or traditional diary lovers.
-  2. **"Vibrant" (The Contemporary Editorial Collage Zine):** Bold color blocks, silver wire clips, photo slots, washi tapes, and ticket stubs for youngsters and creative storytellers.
+  1. **"Simple" (The Minimalist Archival Diary):** Deep burgundy leather, calm cream paper, clean notebook rules, subtle antique gold accents, and distraction-free writing for users in their 40s, 50s, or traditional diary lovers.
+  2. **"Vibrant" (The Contemporary Editorial Collage Zine):** Pastel shades of VIBGYOR, silver wire clips, photo slots, washi tapes, and ticket stubs for youngsters and creative storytellers.
 
 ---
 
@@ -577,11 +583,16 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 
 ## 19. ANNOTATED SCREEN SYSTEM
 
-1. **Front Cover (Screen 1):** Two-tone split cover (Beige natural top with fine-line technical fountain pen vector and 2026 stamp; Saddle brown leather grain bottom with pill button `[ Log in / Sign in ➔ ]`). Displays the core badge: **"100% Free • No Subscription • Zero AI"**.
+![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+
+1. **Front Cover (Screen 1):** Photorealistic deep burgundy/maroon leather cover (`#4A151B`) with five raised spine ribs on the left, perimeter saddle topstitching, corner ivory floral vine debossing, brushed antique brass snap clasp button (`#C5A059`), radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill buttons:
+   * **`GET STARTED ➔`:** Solid Alabaster Ivory enamel pill (`#F5EFEB`) with dark crimson serif text (`#3A1015`), taking the user into onboarding or sanctuary.
+   * **`👤 LOGIN / SIGN IN`:** Frosted wine translucent pill with gold/ivory border and user icon, taking returning users directly into the Passcode Vault (`screenLock`).
+   * **Footer Badge:** *"100% Free • No Subscription • Zero AI"*.
 2. **"This Journal Belongs To" (Screen 2):** Spiral wire notebook binding, circular avatar stamp with `+` photo upload, profile inputs (Name, Age, Language, About Me), and wooden pencil-shaped `[ NEXT ➔ ]` CTA.
 3. **"Choose Your Aesthetic" (Screen 3):** Washi tape header with two interactive selection cards:
-   * **1. Simple:** For 40s, 50s, and classic diary lovers (clean cream paper, neat lines, quiet minimal focus).
-   * **2. Vibrant:** For youngsters and creative visual storytellers (photo slots, color blocks, silver wire clips, washi tape).
+   * **1. Simple:** For 40s, 50s, and classic diary lovers (deep burgundy leather, clean cream paper, neat lines, quiet minimal focus).
+   * **2. Vibrant:** For youngsters and creative visual storytellers (pastel shades of VIBGYOR, photo slots, color blocks, silver wire clips, washi tape).
 4. **"Lock Your Story" (Screen 4):** 4 PIN indicator dots, 12-key tactile numeric pad (default PIN `2428`), memory clue hint, and Touch ID biometric scanner.
 5. **Home Sanctuary Hub (Screen 5):** Dynamic greeting ("Hello Sandra ✨"), 2026 Archive badge, horizontal scrollable Date Ribbon (`Sun 11` to `Sat 17`), Huge central Voice Recorder emblem with pulsating ripple rings ("Tap to Speak Your Day"), quiet write fallback, and 5-button bottom dock (Home, Search, Profile, Tear a Page, Manifestation).
 6. **Daily Canvas Studio (Screen 6):** Top Keywords Bar (`#keywordsInput`), clean non-cursive typography, physical hardware clip (matte black clip in Simple; silver wire clip in Vibrant), margin audio waveform pill with **Swipe-to-Save track** ("👉 Swipe to save" ➔ "Remembered / Another day kept ✨"), and 3D page curl.
@@ -590,15 +601,16 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 
 ## 20. COLOR PALETTE ARCHITECTURE & TYPOGRAPHY SYSTEM
 
-### I. The Master Brand Palette: Brown, Beige & White
-*The foundational stationery colors establishing the tactile book aesthetic across all touchpoints.*
+### I. The Master Brand Palette: Burgundy Maroon, Alabaster Ivory & Antique Gold
+*The tactile luxury stationery identity derived from the photorealistic deep burgundy leather physical diary.*
 
-* **Saddle Brown (`#5A3825`):** Lower leather split cover, spine dock, primary action button.
-* **Deep Chestnut (`#3A2312`):** Perimeter perimeter stitch, debossed typography, ridge shadows.
-* **Oatmeal Beige (`#EADCC9`):** Upper book cover paper grain, torn note backings, tactile tags.
-* **Warm Kraft (`#D4C3A3`):** "This Journal Belongs To" profile card, quote scraps.
-* **Alabaster White (`#FDFBF7`):** Non-glare notebook paper canvas, bedtime reading surface.
-* **Archival White (`#FFFFFF`):** Polaroid photo borders, form card containers.
+* **Burgundy Maroon Leather (`#4A151B`):** Book cover leather, raised spine ribs, primary brand identity.
+* **Warm Wine Leather (`#5B1B24`):** Cover leather highlights, translucent frosted login pill background.
+* **Black Cherry Shadow (`#250A0E`):** Deep book crevices, shadow rings, high-contrast dark accents.
+* **Alabaster Ivory Cream (`#F5EFEB`):** `GET STARTED` enamel pill button, corner debossed floral blossoms.
+* **Linen Sand (`#E8DDD1`):** Saddle topstitching, warm linen flat-lay surface, torn note scraps.
+* **Antique Brushed Gold (`#C5A059` / `#D4AF37`):** Clasp snap button, debossed "TO MYSELF — 2026 —" foil typography, radiant emblem rays.
+* **Deep Crimson Ink (`#3A1015`):** Primary action typography on ivory pill button.
 
 ---
 

@@ -208,6 +208,7 @@
     screens: document.querySelectorAll('.app-screen'),
     screenCover: document.getElementById('screenCover'),
     diaryCoverCard: document.getElementById('diaryCoverCard'),
+    btnCoverStart: document.getElementById('btnCoverStart'),
     btnCoverLogin: document.getElementById('btnCoverLogin'),
     screenOnboarding: document.getElementById('screenOnboarding'),
     screenThemeSelect: document.getElementById('screenThemeSelect'),
@@ -1501,28 +1502,42 @@
      EVENT BINDINGS
      ========================================================================== */
   function bindEvents() {
-    // Front Diary Cover Page Turn Interaction (Sketch 1)
-    function handleCoverOpen() {
+    // Front Diary Cover Page Turn Interaction (Tactile Burgundy Leather Book)
+    function handleCoverOpen(action = 'start') {
       if (DOM.diaryCoverCard) {
         DOM.diaryCoverCard.classList.add('cover-opening');
         setTimeout(() => {
           DOM.diaryCoverCard.classList.remove('cover-opening');
-          if (!state.config.onboarded) {
-            navigateTo('screenOnboarding');
-          } else {
+          if (action === 'login') {
             navigateTo('screenLock');
+          } else {
+            if (!state.config.onboarded) {
+              navigateTo('screenOnboarding');
+            } else {
+              navigateTo('screenSanctuary');
+            }
           }
         }, 550);
       }
     }
 
-    if (DOM.diaryCoverCard) {
-      DOM.diaryCoverCard.addEventListener('click', handleCoverOpen);
+    if (DOM.btnCoverStart) {
+      DOM.btnCoverStart.addEventListener('click', (e) => {
+        e.stopPropagation();
+        handleCoverOpen('start');
+      });
     }
+
     if (DOM.btnCoverLogin) {
       DOM.btnCoverLogin.addEventListener('click', (e) => {
         e.stopPropagation();
-        handleCoverOpen();
+        handleCoverOpen('login');
+      });
+    }
+
+    if (DOM.diaryCoverCard) {
+      DOM.diaryCoverCard.addEventListener('click', () => {
+        handleCoverOpen('start');
       });
     }
 
