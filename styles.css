@@ -648,26 +648,29 @@ body.mode-full .prop-eucalyptus {
    APP SCREENS & TRANSITIONS
    ========================================================================== */
 .app-screen {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  display: flex;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: none !important;
   flex-direction: column;
   background-color: var(--bg);
   color: var(--ink);
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  transform: translateY(12px) scale(0.99);
   z-index: 10;
 }
 .app-screen.active {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transform: translateY(0) scale(1);
+  display: flex !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  transform: none !important;
   z-index: 20;
 }
 
@@ -1120,7 +1123,6 @@ body.mode-full .prop-eucalyptus {
    SCREEN 3: THE DAILY CANVAS (STUDIO & NOTEBOOK SHEET)
    ========================================================================== */
 .screen-canvas {
-  position: relative;
   background: var(--bg);
   overflow: hidden;
 }
@@ -2538,7 +2540,6 @@ body.layout-scrap .torn-craft-scrap {
   align-items: center;
   justify-content: center;
   perspective: 1400px;
-  position: relative;
   overflow: hidden;
   width: 100%;
   height: 100%;
@@ -2699,7 +2700,6 @@ body.layout-scrap .torn-craft-scrap {
   flex-direction: column;
   height: 100%;
   overflow: hidden;
-  position: relative;
 }
 
 .belongs-screen-container {
@@ -3428,7 +3428,7 @@ body.layout-scrap .torn-craft-scrap {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 16px;
+  padding: 8px 100px 8px 16px;
   background: rgba(0,0,0,0.03);
   border-bottom: 1px solid var(--rule);
   font-size: 11.5px;
