@@ -126,11 +126,12 @@
                 <span class="btn-arrow" aria-hidden="true">➔</span>
               </button>
 
-              <!-- Secondary Pill Button: LOGIN / SIGN IN (Translucent Frosted Pill) -->
+              <!-- Secondary Pill Button: LOGIN / SIGN IN (Outlined Pill) -->
               <button class="btn-cover-pill btn-cover-login" id="btnCoverLogin" title="Log in or Sign in to Passcode Vault" aria-label="Log in or Sign in">
-                <svg class="btn-icon-user" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <svg class="btn-icon-user" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
                   <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
                 </svg>
+                <span class="btn-sep" aria-hidden="true">|</span>
                 <span class="btn-text">LOGIN / SIGN IN</span>
               </button>
             </div>
@@ -144,82 +145,66 @@
         </section>
 
         <!-- ========================================================
-             SCREEN 0A: THIS JOURNAL BELONGS TO (PROFILE SETUP - SKETCH 2)
+             SCREEN 2: THIS JOURNAL BELONGS TO (PROFILE SETUP)
+             Based on user uploaded mobile mockup (app_screen_02_belongs_to.png)
              ======================================================== -->
         <section class="app-screen screen-onboarding" id="screenOnboarding">
-          <div class="onboarding-card journal-belongs-card">
+          <div class="belongs-screen-container">
             
-            <!-- Spiral Binding Header Coil -->
-            <div class="card-spiral-binding">
-              <span class="spiral-ring"></span><span class="spiral-ring"></span>
-              <span class="spiral-ring"></span><span class="spiral-ring"></span>
-              <span class="spiral-ring"></span><span class="spiral-ring"></span>
-              <span class="spiral-ring"></span><span class="spiral-ring"></span>
-              <span class="spiral-ring"></span><span class="spiral-ring"></span>
-            </div>
+            <!-- Top Leather Header Section -->
+            <div class="belongs-top-header">
+              <h2 class="belongs-hero-title">
+                THIS<br>
+                JOURNAL<br>
+                BELONGS TO
+              </h2>
 
-            <div class="belongs-header">
-              <span class="belongs-year">2026</span>
-              <h2 class="belongs-title">THIS JOURNAL<br>BELONGS TO</h2>
-              <div class="belongs-separator">✦ ✦ ✦</div>
-            </div>
-
-            <!-- Circular Photo Stamp (Personal Details - Add Image) -->
-            <div class="profile-photo-stage">
-              <label class="profile-photo-circle" id="profilePhotoLabel" title="Click to upload profile photo">
-                <img src="assets/editorial_showcase.jpg" alt="Profile" id="profilePreviewImg" class="profile-preview-img">
-                <div class="photo-upload-overlay">
-                  <span class="photo-plus-symbol">+</span>
-                  <span class="photo-upload-hint">Add Image</span>
-                </div>
+              <label class="belongs-avatar-circle" id="profilePhotoLabel" title="Upload Profile Photo" aria-label="Upload Profile Photo">
+                <img src="assets/editorial_showcase.jpg" alt="Profile" id="profilePreviewImg" class="belongs-avatar-preview" style="display: none;">
+                <span class="avatar-plus-char" id="avatarPlusChar">+</span>
                 <input type="file" id="inputProfileAvatar" accept="image/*" style="display: none;">
               </label>
-              <span class="photo-caption-note">Personal Details • Tap circle to update picture</span>
             </div>
 
-            <!-- Form Fields -->
-            <div class="belongs-form-group">
-              <div class="belongs-input-row">
-                <label for="inputProfileName">Name:</label>
-                <input type="text" id="inputProfileName" class="belongs-input-field" value="Laya" placeholder="Enter your name">
-              </div>
-
-              <div class="belongs-input-row">
-                <label for="inputProfileAge">Age:</label>
-                <input type="number" id="inputProfileAge" class="belongs-input-field" value="20" placeholder="Your age">
-              </div>
-
-              <div class="belongs-input-row">
-                <label for="selectProfileLang">Language:</label>
-                <select id="selectProfileLang" class="belongs-input-field belongs-select">
-                  <option value="en-ml" selected>English + Malayalam (Manglish)</option>
-                  <option value="en-IN">English (India)</option>
-                  <option value="ml-IN">മലയാളം (Malayalam)</option>
-                  <option value="hi-IN">हिंदी (Hindi)</option>
-                  <option value="ta-IN">தமிழ் (Tamil)</option>
-                  <option value="te-IN">తెలుగు (Telugu)</option>
-                </select>
-              </div>
-
-              <div class="belongs-input-row vertical">
-                <label for="inputProfileAbout">About Me:</label>
-                <textarea id="inputProfileAbout" class="belongs-textarea-field" rows="2" placeholder="Tell your journal about you...">Fashion Communication student at NIFT Hyderabad. Archiving my daily thoughts, design juries, and memories.</textarea>
-              </div>
-            </div>
-
-            <!-- Hand-drawn Wooden Pencil Shaped Next Button (Sketch 2) -->
-            <div class="pencil-button-wrapper">
-              <button class="btn-pencil-next" id="btnNextFromProfile" title="Proceed to Aesthetic Theme selection">
-                <div class="pencil-body">
-                  <span class="pencil-ferrule"></span>
-                  <span class="pencil-eraser"></span>
-                  <span class="pencil-label">NEXT</span>
+            <!-- Lower Arched Crumpled Parchment Sheet -->
+            <div class="belongs-crumpled-card">
+              
+              <!-- Form Input Pills matching the mockup -->
+              <div class="belongs-inputs-stack">
+                <div class="belongs-input-pill">
+                  <input type="text" id="inputProfileName" class="belongs-pill-field" placeholder="name" value="Sandra" aria-label="Name">
                 </div>
-                <div class="pencil-cone">
-                  <div class="pencil-wood"></div>
-                  <div class="pencil-graphite">➔</div>
+
+                <div class="belongs-input-pill">
+                  <input type="number" id="inputProfileAge" class="belongs-pill-field" placeholder="age" value="26" aria-label="Age">
                 </div>
+
+                <div class="belongs-input-pill">
+                  <input type="text" id="inputProfileAbout" class="belongs-pill-field" placeholder="about me" value="Software engineer WFH in Kottayam" aria-label="About me">
+                </div>
+
+                <div class="belongs-input-pill belongs-select-pill">
+                  <select id="selectProfileLang" class="belongs-pill-field belongs-select-field" aria-label="Select Language">
+                    <option value="en-ml" selected>language: English + Malayalam (Manglish)</option>
+                    <option value="en-IN">language: English (India)</option>
+                    <option value="ml-IN">language: മലയാളം (Malayalam)</option>
+                    <option value="hi-IN">language: हिंदी (Hindi)</option>
+                    <option value="de-DE">language: Deutsch (German)</option>
+                  </select>
+                  <span class="pill-dropdown-arrow" aria-hidden="true">↓</span>
+                </div>
+              </div>
+
+              <!-- Login redirect text -->
+              <div class="belongs-login-note">
+                <button type="button" class="btn-text-link" id="linkBelongsToLogin">have an account? log in here</button>
+              </div>
+
+              <!-- NEXT Action CTA Button -->
+              <button type="button" class="btn-belongs-next" id="btnNextFromProfile" title="Proceed to Theme Selection">
+                <span>NEXT</span>
               </button>
+
             </div>
 
           </div>

@@ -30,18 +30,26 @@ When people turn to their phones, they get trapped between two extremes:
 1. **Cold, sterile Notes apps** that feel like office checklists or grocery lists.
 2. **Childish diary apps** filled with cartoon animal stickers, loud pastel rainbows, and annoying monthly subscription paywalls ($9.99/month just to write in your own diary!).
 
-**TO MYSELF** is crafted as an **editorial publication-grade journal book on your phone** that merges the physical presence of a tangible book with high-fashion editorial craftsmanship (NIFT Fashion Communication standard):
+**TO MYSELF** is crafted as an authentic **editorial publication-grade journal book on your phone** that merges the physical presence of a tangible book with high-fashion editorial craftsmanship (NIFT Fashion Communication standard):
 
-![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+### High-Fidelity Mobile App Showcase (Live Interface Deliverables)
 
-* **The Photorealistic Burgundy Leather Cover (Screen 1):** The user's journey begins with an authentic physical book aesthetic—deep burgundy/maroon leather (`#4A151B`), five raised spine ribs on the left, perimeter saddle topstitching, corner ivory floral vine debossing, brushed antique brass snap clasp button (`#C5A059`), radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
-  * **Primary Action:** `GET STARTED ➔` (Solid Alabaster Ivory enamel pill `#F5EFEB` with dark crimson serif text `#3A1015`, opening the diary onboarding or sanctuary).
-  * **Secondary Action:** `👤 LOGIN / SIGN IN` (Frosted wine translucent pill with gold/ivory border and user icon, unlocking the secure passcode vault).
+| Screen 01: The Front Cover | Screen 02: "This Journal Belongs To" |
+| :---: | :---: |
+| ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
+| **Tactile Cognac Leather Frontispiece**<br>Raised spine ribs, gold clasp snap, debossed gold typography, camel stitched pill `GET STARTED ➔`, and outlined `👤 \| LOGIN / SIGN IN`. | **Crumpled Parchment Profile Sheet**<br>Deep espresso leather header, large serif typography, circular `+` photo stamp, and 4 soft pill inputs on crumpled paper. |
+
+* **Screen 1: Photorealistic Cognac Leather Cover:** The user's journey begins with an authentic physical book aesthetic—warm cognac/saddle brown leather (`#4A2514` to `#6B3718`), five raised spine ribs on the left, perimeter saddle topstitching, circular brushed gold snap button on the right strap, radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
+  * **Primary Action:** `GET STARTED ➔` (Camel stitched leather pill `#D9B88F` with perimeter stitch dashes and dark brown serif text `#381E12`, opening the diary onboarding or sanctuary).
+  * **Secondary Action:** `👤 | LOGIN / SIGN IN` (Thin gold outline pill `#C4A172` with user silhouette icon and vertical separator bar, unlocking the secure passcode vault).
+* **Screen 2: "THIS JOURNAL BELONGS TO" Setup:** The second screen greets the user with an editorial title page:
+  * **Top Header:** Deep espresso leather background with large serif white typography (`THIS JOURNAL BELONGS TO`) and a circular `#D5D3CE` photo stamp with a bold `+` symbol for instant avatar customization.
+  * **Crumpled Parchment Sheet:** An arched white crumpled paper sheet (`#F4F1EA`) housing 4 minimalist pill inputs (`name`, `age`, `about me`, and `language ↓`), a direct login link (`"have an account? log in here"`), and the primary `NEXT` CTA button.
 * **Editorial Publication & Physical Book Aesthetic:** Every screen looks and behaves like an authentic physical book page—featuring fine-line technical fountain pens with gold nib detailing (`#D4AF37`), debossed gold foil typography, real paper grain, pinned polaroids, washi tape, and wire paper clips.
 * **Zero AI Interference:** No artificial intelligence rewriting your thoughts, no automated summaries, no machine judgment. Your voice and words remain 100% human and honest.
 * **100% Free Forever (No Subscriptions):** Memories belong to the human who lived them. You will never encounter a paywall or subscription lock to read or write your personal memories.
 * **Two Tailored Themes for Two Distinct Generations:**
-  1. **"Simple" (The Minimalist Archival Diary):** Deep burgundy leather, calm cream paper, clean notebook rules, subtle antique gold accents, and distraction-free writing for users in their 40s, 50s, or traditional diary lovers.
+  1. **"Simple" (The Minimalist Archival Diary):** Cognac leather, calm cream paper, clean notebook rules, subtle antique gold accents, and distraction-free writing for users in their 40s, 50s, or traditional diary lovers.
   2. **"Vibrant" (The Contemporary Editorial Collage Zine):** Pastel shades of VIBGYOR, silver wire clips, photo slots, washi tapes, and ticket stubs for youngsters and creative storytellers.
 
 ---
@@ -583,15 +591,19 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 
 ## 19. ANNOTATED SCREEN SYSTEM
 
-![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+| Screen 01: Front Cover | Screen 02: "This Journal Belongs To" |
+| :---: | :---: |
+| ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
 
-1. **Front Cover (Screen 1):** Photorealistic deep burgundy/maroon leather cover (`#4A151B`) with five raised spine ribs on the left, perimeter saddle topstitching, corner ivory floral vine debossing, brushed antique brass snap clasp button (`#C5A059`), radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill buttons:
-   * **`GET STARTED ➔`:** Solid Alabaster Ivory enamel pill (`#F5EFEB`) with dark crimson serif text (`#3A1015`), taking the user into onboarding or sanctuary.
-   * **`👤 LOGIN / SIGN IN`:** Frosted wine translucent pill with gold/ivory border and user icon, taking returning users directly into the Passcode Vault (`screenLock`).
+1. **Front Cover (Screen 1):** Photorealistic warm cognac/saddle brown leather cover (`#4A2514` to `#6B3718`) with five raised spine ribs on the left, perimeter saddle topstitching, circular brushed gold snap button on the right strap, radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill buttons:
+   * **`GET STARTED ➔`:** Camel stitched leather pill (`#D9B88F`) with perimeter stitch dashes and dark brown serif text (`#381E12`), taking the user into onboarding or sanctuary.
+   * **`👤 | LOGIN / SIGN IN`:** Thin gold outline pill (`#C4A172`) with user silhouette icon and vertical separator bar, taking returning users directly into the Passcode Vault (`screenLock`).
    * **Footer Badge:** *"100% Free • No Subscription • Zero AI"*.
-2. **"This Journal Belongs To" (Screen 2):** Spiral wire notebook binding, circular avatar stamp with `+` photo upload, profile inputs (Name, Age, Language, About Me), and wooden pencil-shaped `[ NEXT ➔ ]` CTA.
+2. **"This Journal Belongs To" (Screen 2):** Two-tone card structure:
+   * **Top Header:** Deep espresso leather background (`#351A0E`) with large serif white typography (`THIS JOURNAL BELONGS TO`) and a circular `#D5D3CE` photo stamp with a bold `+` symbol for instant avatar customization.
+   * **Crumpled Parchment Sheet:** An arched white crumpled paper sheet (`#F4F1EA`) housing 4 minimalist pill inputs (`name`, `age`, `about me`, and `language ↓`), a direct login link (`"have an account? log in here"`), and the primary `NEXT` CTA button.
 3. **"Choose Your Aesthetic" (Screen 3):** Washi tape header with two interactive selection cards:
-   * **1. Simple:** For 40s, 50s, and classic diary lovers (deep burgundy leather, clean cream paper, neat lines, quiet minimal focus).
+   * **1. Simple:** For 40s, 50s, and classic diary lovers (cognac leather, clean cream paper, neat lines, quiet minimal focus).
    * **2. Vibrant:** For youngsters and creative visual storytellers (pastel shades of VIBGYOR, photo slots, color blocks, silver wire clips, washi tape).
 4. **"Lock Your Story" (Screen 4):** 4 PIN indicator dots, 12-key tactile numeric pad (default PIN `2428`), memory clue hint, and Touch ID biometric scanner.
 5. **Home Sanctuary Hub (Screen 5):** Dynamic greeting ("Hello Sandra ✨"), 2026 Archive badge, horizontal scrollable Date Ribbon (`Sun 11` to `Sat 17`), Huge central Voice Recorder emblem with pulsating ripple rings ("Tap to Speak Your Day"), quiet write fallback, and 5-button bottom dock (Home, Search, Profile, Tear a Page, Manifestation).
@@ -601,16 +613,17 @@ SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CAN
 
 ## 20. COLOR PALETTE ARCHITECTURE & TYPOGRAPHY SYSTEM
 
-### I. The Master Brand Palette: Burgundy Maroon, Alabaster Ivory & Antique Gold
-*The tactile luxury stationery identity derived from the photorealistic deep burgundy leather physical diary.*
+### I. The Master Brand Palette: Cognac Leather, Rich Espresso, Camel Stitched & Crumpled Parchment
+*The tactile luxury stationery identity derived from the photorealistic physical diary and mobile mockups.*
 
-* **Burgundy Maroon Leather (`#4A151B`):** Book cover leather, raised spine ribs, primary brand identity.
-* **Warm Wine Leather (`#5B1B24`):** Cover leather highlights, translucent frosted login pill background.
-* **Black Cherry Shadow (`#250A0E`):** Deep book crevices, shadow rings, high-contrast dark accents.
-* **Alabaster Ivory Cream (`#F5EFEB`):** `GET STARTED` enamel pill button, corner debossed floral blossoms.
-* **Linen Sand (`#E8DDD1`):** Saddle topstitching, warm linen flat-lay surface, torn note scraps.
-* **Antique Brushed Gold (`#C5A059` / `#D4AF37`):** Clasp snap button, debossed "TO MYSELF — 2026 —" foil typography, radiant emblem rays.
-* **Deep Crimson Ink (`#3A1015`):** Primary action typography on ivory pill button.
+* **Cognac Leather Base (`#4A2514` to `#6B3718`):** Book cover leather, raised spine ribs, primary brand identity.
+* **Rich Espresso Leather (`#351A0E`):** Upper card header of "This Journal Belongs To", high-contrast dark leather tone.
+* **Camel Stitched Pill (`#D9B88F`):** `GET STARTED` primary CTA button, perimeter topstitching accents.
+* **Crumpled Parchment Sheet (`#F4F1EA`):** Lower arched onboarding paper sheet, natural tactile paper texture.
+* **Soft Slate Pill Input (`#D5D3CE`):** Minimalist input pill backgrounds for name, age, about me, language, and avatar stamp circle.
+* **Antique Gold Accent (`#C4A172`):** Thin gold outline for `LOGIN / SIGN IN` pill, divider line, fine borders.
+* **Radiant Brass / Gold (`#D4AF37` / `#C5A059`):** Clasp snap button, debossed "TO MYSELF — 2026 —" foil typography, radiant emblem rays.
+* **Sepia Diary Ink (`#381E12`):** Primary action typography on camel stitched pill, editorial titles.
 
 ---
 

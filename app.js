@@ -213,6 +213,8 @@
     screenOnboarding: document.getElementById('screenOnboarding'),
     screenThemeSelect: document.getElementById('screenThemeSelect'),
     btnNextFromProfile: document.getElementById('btnNextFromProfile'),
+    linkBelongsToLogin: document.getElementById('linkBelongsToLogin'),
+    avatarPlusChar: document.getElementById('avatarPlusChar'),
     inputProfileName: document.getElementById('inputProfileName'),
     inputProfileAge: document.getElementById('inputProfileAge'),
     selectProfileLang: document.getElementById('selectProfileLang'),
@@ -1563,6 +1565,13 @@
       });
     }
 
+    if (DOM.linkBelongsToLogin) {
+      DOM.linkBelongsToLogin.addEventListener('click', (e) => {
+        e.preventDefault();
+        navigateTo('screenLock');
+      });
+    }
+
     if (DOM.inputProfileAvatar) {
       DOM.inputProfileAvatar.addEventListener('change', (e) => {
         const file = e.target.files[0];
@@ -1571,6 +1580,10 @@
           reader.onload = (event) => {
             if (DOM.profilePreviewImg) {
               DOM.profilePreviewImg.src = event.target.result;
+              DOM.profilePreviewImg.style.display = 'block';
+            }
+            if (DOM.avatarPlusChar) {
+              DOM.avatarPlusChar.style.display = 'none';
             }
             showToast('Profile image updated');
           };

@@ -67,19 +67,26 @@
 
 ## 01. BRAND / APP CONCEPT (MEET THE APP)
 
-**TO MYSELF** is crafted as an authentic **editorial publication-grade journal book** designed to revive the lost intimacy of daily reflection. Developed within the Fashion Communication department at NIFT Hyderabad, it merges the tactile warmth of a physical diary with the editorial sophistication, gold foil detailing, and balanced typographic elegance of high-end print publications:
+**TO MYSELF** is crafted as an authentic **editorial publication-grade journal book on mobile** designed to revive the lost intimacy of daily reflection. Developed within the Fashion Communication department at NIFT Hyderabad, it merges the tactile warmth of a physical diary with the editorial sophistication, gold foil detailing, and balanced typographic elegance of high-end print publications:
 
-![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+### High-Fidelity Mobile App Showcase (Live Interface Deliverables)
 
-* **The Photorealistic Burgundy Leather Cover (Screen 1):** The user's journey begins with an authentic physical book aesthetic—deep burgundy/maroon leather (`#4A151B`), five raised spine ribs on the left, perimeter saddle topstitching, corner ivory floral vine debossing, brushed antique brass snap clasp button (`#C5A059`), radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
-  * **Primary Action:** `GET STARTED ➔` (Solid Alabaster Ivory enamel pill `#F5EFEB` with dark crimson serif text `#3A1015`, opening the diary onboarding or sanctuary).
-  * **Secondary Action:** `👤 LOGIN / SIGN IN` (Frosted wine translucent pill with gold/ivory border and user icon, unlocking the secure passcode vault).
-* **The Editorial Publication & Physical Book Aesthetic:** Every screen is meticulously styled to look and feel like a page from an authentic physical book—featuring fine-line technical fountain pen art, gold nib detailing (`#D4AF37`), real cream paper grain, pinned polaroids, washi tape, kraft scraps, and debossed gold titles.
+| Screen 01: The Front Cover | Screen 02: "This Journal Belongs To" |
+| :---: | :---: |
+| ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
+| **Tactile Cognac Leather Frontispiece**<br>Raised spine ribs, gold clasp snap, debossed gold typography, camel stitched pill `GET STARTED ➔`, and outlined `👤 \| LOGIN / SIGN IN`. | **Crumpled Parchment Profile Sheet**<br>Deep espresso leather header, large serif typography, circular `+` photo stamp, and 4 soft pill inputs on crumpled paper. |
+
+* **Screen 1: Photorealistic Cognac Leather Cover:** The user's journey begins with an authentic physical book aesthetic—warm cognac/saddle brown leather (`#4A2514` to `#6B3718`), five raised spine ribs on the left, perimeter saddle topstitching, circular brushed gold snap button on the right strap, radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
+  * **Primary Action:** `GET STARTED ➔` (Camel stitched leather pill `#D9B88F` with perimeter stitch dashes and dark brown serif text `#381E12`, opening the diary onboarding or sanctuary).
+  * **Secondary Action:** `👤 | LOGIN / SIGN IN` (Thin gold outline pill `#C4A172` with user silhouette icon and vertical separator bar, unlocking the secure passcode vault).
+* **Screen 2: "THIS JOURNAL BELONGS TO" Setup:** The second screen greets the user with an editorial title page:
+  * **Top Header:** Deep espresso leather background with large serif white typography (`THIS JOURNAL BELONGS TO`) and a circular `#D5D3CE` photo stamp with a bold `+` symbol for instant avatar customization.
+  * **Crumpled Parchment Sheet:** An arched white crumpled paper sheet (`#F4F1EA`) housing 4 minimalist pill inputs (`name`, `age`, `about me`, and `language ↓`), a direct login link (`"have an account? log in here"`), and the primary `NEXT` CTA button.
 * **Effortless Voice Dictation (Bedtime Capture):** Captures reflections in 60 seconds before sleeping, eliminating hand fatigue and screen strain.
 * **Zero AI Interference:** 100% on-device speech-to-text dictation without synthetic rewriting, sentiment analysis, or machine judgment.
 * **100% Free Forever (No Subscriptions):** Sovereign memory keeping with zero paywalls, zero monthly fees, and local-first encryption.
 * **Two Generational Themes:**
-  1. **Simple Theme:** The Minimalist Archival Book (deep burgundy leather, calm cream paper, clean rules, antique gold accents, quiet peace for mature adults in their 40s/50s).
+  1. **Simple Theme:** The Minimalist Archival Book (saddle leather, calm cream paper, clean rules, antique gold accents, quiet peace for mature adults in their 40s/50s).
   2. **Vibrant Theme:** The Contemporary Editorial Zine & Collage (pastel shades of VIBGYOR, polaroid photo frames, silver wire clips, and artistic daily collage for youth).
 
 ---
@@ -654,28 +661,35 @@ The foundational Information Architecture, interaction flows, privacy models, an
 
 ## 20. SCREENS & INTERFACE ARCHITECTURE
 
-![TO MYSELF: Photorealistic Deep Burgundy Leather Diary Book Mockup & 1st Screen Cover](./assets/cover_book_maroon.jpg)
+| Screen 1: Cognac Leather Front Cover | Screen 2: "This Journal Belongs To" Profile Setup |
+| :---: | :---: |
+| ![Screen 1: Cognac Leather Cover](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To](./assets/app_screen_02_belongs_to.png) |
 
 ```
-SCREEN 1: FRONT COVER (BURGUNDY LEATHER) SCREEN 2: PROFILE ("BELONGS TO")    SCREEN 3: THEME SELECTION
+SCREEN 1: FRONT COVER (COGNAC LEATHER) SCREEN 2: THIS JOURNAL BELONGS TO    SCREEN 3: THEME SELECTION
 ┌──────────────────────────────────────┐ ┌────────────────────────┐          ┌────────────────────────┐
-│  ((( ✦ ✦ ✦ )))  TO MYSELF 2026       │ │  ○○○○○○○○○○○○○○○○○○    │          │      THEME • 2026      │
-│  [Raised Spine Ribs on Left Edge]    │ │      THIS JOURNAL      │          │                        │
-│                                      │ │       BELONGS TO       │          │ ┌────────────────────┐ │
-│            [📖 Gold Emblem]          │ │                        │          │ │ 1. SIMPLE (40s/50s)│ │
-│              TO MYSELF               │ │         ( + )          │          │ │ Burgundy & Cream   │ │
-│             —  2026  —               │ │     [Avatar Photo]     │          │ └────────────────────┘ │
-│                                      │ │ Name: [ Sandra / Ujjwal]│         │ ┌────────────────────┐ │
-│     ┌────────────────────────┐       │ │ Age:  [ 26 / 22        ]│         │ │ 2. VIBRANT (Youth) │ │
-│     │    GET STARTED   ➔     │ (Ivory)││ Lang: [ Eng + Mal (Mang)│         │ │ Pastel VIBGYOR     │ │
-│     └────────────────────────┘       │ │ Bio:  [ About Myself   ]│         │ └────────────────────┘ │
-│     ┌────────────────────────┐       │ │                        │          │                        │
-│     │  👤 LOGIN / SIGN IN    │ (Glass)││    [✏️ NEXT ➔]         │          │     [✏️ NEXT ➔]        │
-│     └────────────────────────┘       │ └────────────────────────┘          └────────────────────────┘
-│                                      │
-│  100% Free • No Subscription • ZeroAI│
-│  [Perimeter Stitch & Brass Clasp]    │
-└──────────────────────────────────────┘
+│  ((( ✦ ✦ ✦ )))  TO MYSELF 2026       │ │ THIS          ( + )    │          │      THEME • 2026      │
+│  [5 Raised Spine Ribs on Left Edge]  │ │ JOURNAL      [Avatar]  │          │                        │
+│                                      │ │ BELONGS TO             │          │ ┌────────────────────┐ │
+│            [📖 Gold Emblem]          │ ├────────────────────────┤          │ │ 1. SIMPLE (40s/50s)│ │
+│              TO MYSELF               │ │ ╭────────────────────╮ │          │ │ Saddle & Cream     │ │
+│             —  2026  —               │ │ │      [ name ]      │ │          │ └────────────────────┘ │
+│                                      │ │ ╰────────────────────╯ │          │ ┌────────────────────┐ │
+│     ┌────────────────────────┐       │ │ ╭────────────────────╮ │          │ │ 2. VIBRANT (Youth) │ │
+│     │   GET STARTED    ➔     │ (Tan) │ │ │      [ age ]       │ │          │ │ Pastel VIBGYOR     │ │
+│     └────────────────────────┘       │ │ ╰────────────────────╯ │          │ └────────────────────┘ │
+│     ┌────────────────────────┐       │ │ ╭────────────────────╮ │          │                        │
+│     │  👤 | LOGIN / SIGN IN  │ (Glass) │ │      [about me]    │ │          │     [✏️ NEXT ➔]        │
+│     └────────────────────────┘       │ │ ╰────────────────────╯ │          └────────────────────────┘
+│                                      │ │ ╭────────────────────╮ │
+│  100% Free • No Subscription • ZeroAI│ │ │    [language ↓]    │ │
+│  [Perimeter Stitch & Brass Clasp]    │ │ ╰────────────────────╯ │
+│                                      │ │ "have account? log in" │
+│                                      │ │ ┌────────────────────┐ │
+│                                      │ │ │       NEXT         │ │
+│                                      │ │ └────────────────────┘ │
+│                                      │ ╰────────────────────────╯
+└──────────────────────────────────────┘ └────────────────────────┘
 
 SCREEN 4: LOCK SCREEN          SCREEN 5: SANCTUARY HUB             SCREEN 6: CANVAS STUDIO
 ┌────────────────────────┐     ┌────────────────────────┐          ┌────────────────────────┐
@@ -974,25 +988,27 @@ The visual identity of **TO MYSELF** is grounded in the organic tactility of phy
 
 ---
 
-### I. The Master Brand Palette: Burgundy Maroon, Alabaster Ivory & Antique Gold
-*The tactile luxury stationery identity derived from the photorealistic deep burgundy leather physical diary.*
+### I. The Master Brand Palette: Cognac Leather, Crumpled Parchment & Antique Gold
+*The tactile luxury stationery identity derived from the mobile app mockups (Screens 01 & 02).*
 
-![TO MYSELF: Master Brand Palette & Physical Burgundy Book Cover](./assets/cover_book_maroon.jpg)
+| Screen 01: Cognac Leather Cover | Screen 02: Crumpled Parchment Setup |
+| :---: | :---: |
+| ![Screen 01 Cover](./assets/app_screen_01_cover.png) | ![Screen 02 Setup](./assets/app_screen_02_belongs_to.png) |
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│ MASTER LUXURY BRAND PALETTE: BURGUNDY MAROON • ALABASTER IVORY • ANTIQUE GOLD          │
+│ MASTER LUXURY BRAND PALETTE: COGNAC LEATHER • CRUMPLED PARCHMENT • ANTIQUE GOLD        │
 ├──────────────────┬──────────────────┬──────────────────┬───────────────────────────────┤
 │ COLOR NAME       │ HEX CODE         │ RGB VALUE        │ BRAND ROLE & APPLICATION      │
 ├──────────────────┼──────────────────┼──────────────────┼───────────────────────────────┤
-│ Burgundy Maroon  │ #4A151B          │ rgb(74, 21, 27)  │ Book cover leather, spine ribs│
-│ Warm Wine Leather│ #5B1B24          │ rgb(91, 27, 36)  │ Cover highlights & glass pill │
-│ Black Cherry     │ #250A0E          │ rgb(37, 10, 14)  │ Deep book creases, shadow ring│
-│ Alabaster Ivory  │ #F5EFEB          │ rgb(245, 239, 235│ GET STARTED enamel pill button│
-│ Linen Sand       │ #E8DDD1          │ rgb(232, 221, 209│ Saddle topstitching, flat-lay │
-│ Antique Gold     │ #C5A059          │ rgb(197, 160, 89)│ Debossed foil, snap button    │
-│ Radiant Gold     │ #D4AF37          │ rgb(212, 175, 55)│ Book emblem, radiant rays     │
-│ Deep Crimson Ink │ #3A1015          │ rgb(58, 16, 21)  │ Primary CTA typography ink    │
+│ Cognac Leather   │ #4A2514          │ rgb(74, 37, 20)  │ Book cover leather, spine ribs│
+│ Rich Espresso    │ #351A0E          │ rgb(53, 26, 14)  │ Screen 2 header, creases      │
+│ Camel Stitched   │ #D9B88F          │ rgb(217, 184, 143│ GET STARTED stitched pill CTA │
+│ Crumpled Sheet   │ #F4F1EA          │ rgb(244, 241, 234│ Arched personal details card  │
+│ Soft Slate Pill  │ #D5D3CE          │ rgb(213, 211, 206│ Input pills, avatar circle,NEXT│
+│ Gold Accent      │ #C4A172          │ rgb(196, 161, 114│ Outlined login pill, emblem   │
+│ Radiant Brass    │ #D4AF37          │ rgb(212, 175, 55)│ Clasp snap, debossed title    │
+│ Sepia Diary Ink  │ #381E12          │ rgb(56, 30, 18)  │ Primary typography & labels   │
 └──────────────────┴──────────────────┴──────────────────┴───────────────────────────────┘
 ```
 
