@@ -1038,8 +1038,72 @@ The visual identity of **TO MYSELF** is grounded in the organic tactility of phy
 └──────────────────┴──────────────────────────┴──────────────────────────────────────────┘
 ```
 
-> [!TIP]
-> **Dedicated Typography Deliverable:** For complete glyph repertoires, Malayalam Chilanka specimens, 28px vertical baseline grid calculations, and bilingual Manglish diary passages, consult the companion publication: **[TO MYSELF — The Editorial Font Chapbook](./FONT_CHAPBOOK.md)**.
+---
+
+### V. The Complete Type Specimen Chapbook (Direct Anatomical Deep-Dive)
+
+#### 1. Type Family 01: Chilanka (Malayalam Script & Human Handwriting)
+* **Designer / Foundry:** Santhosh Thottingal (Swathanthra Malayalam Computing - SMC).
+* **Classification:** Indic Informal Handwriting Script.
+* **Cultural Context:** Replicates natural Malayalam handwriting as written with an ink pen in personal notebooks across Kerala, avoiding stiff metal-type constraints.
+* **Glyph Repertoire:**
+  * *Vowels (സ്വരങ്ങൾ):* `അ ആ ഇ ഈ ഉ ഊ ഋ എ ഏ ഐ ഒ ഓ ഔ അം അഃ`
+  * *Consonants (വ്യഞ്ജനങ്ങൾ):* `ക ഖ ഗ ഘ ങ • ച ഛ ജ ഝ ഞ • ട ഠ ഡ ഢ ണ • ത ഥ ദ ധ ന • പ ഫ ബ ഭ മ • യ ര ല വ ശ ഷ സ ഹ ള ഴ റ`
+  * *Chillus (ചില്ലക്ഷരങ്ങൾ):* `ൽ ൾ ൺ ൻ ർ ൿ`
+* **Diary Specimen (Sandra, Kottayam):**
+  > *"ഇന്ന് വൈകുന്നേരം അടുക്കളയിൽ ചായ ഉണ്ടാക്കിക്കൊണ്ടിരുന്നപ്പോൾ പെട്ടെന്ന് മഴ പെയ്യാൻ തുടങ്ങി. ആ തണുത്ത കാറ്റും നനഞ്ഞ മണ്ണിന്റെ മണവും എന്നെ പത്തു കൊല്ലം പുറകിലേക്ക് കൊണ്ടുപോയി. സ്കൂൾ കഴിഞ്ഞു വരുമ്പോൾ കുട ചൂടി അമ്മയുടെ കൂടെ നടന്ന ആ വൈകുന്നേരങ്ങൾ... എത്ര പെട്ടെന്നാണ് കാലം കടന്നുപോയത്. ജോലിത്തിരക്കുകൾക്കിടയിൽ ഞാൻ മറന്നുപോയ എന്റെ ആ പഴയ സ്വപ്നങ്ങൾ വീണ്ടും ഓർത്തെടുക്കാൻ ഈ നിമിഷം എനിക്ക് തോന്നി."*
+
+#### 2. Type Family 02: Caveat & Patrick Hand (English Casual Handwriting)
+* **Designers:** Pablo Impallari & Patrick Neve.
+* **Classification:** Organic Cursive & Felt-Tip Handwriting.
+* **Typographic Intention:** Caveat evokes the flowing script of a fountain pen gliding across cream paper with natural baseline bounce. Patrick Hand provides structured print handwriting for pinned kraft notes and cafe receipts.
+* **Diary Specimen (Laya, NIFT Hyderabad):**
+  > *"Dear Diary, 14 October 2026. The jury went so much better than I expected! Sir looked at the fabric draping and smiled—that one smile erased three consecutive sleepless nights in the textile lab. Afterwards, we all sat by the canteen stairs drinking sweet cutting chai and talking about where we'll all be in five years. I never want to forget the sound of our laughter tonight. ✨"*
+
+#### 3. Type Family 03: Playfair Display (High-Contrast Editorial Serif)
+* **Designer:** Claus Eggers Sørensen.
+* **Classification:** Transitional Editorial Serif (Modern Baskerville / Didone influence).
+* **Role:** The primary voice of **Editorial Publication Craftsmanship**. Used for debossed cover titles (`TO MYSELF`), volume slugs, and calm entry dates for mature adults.
+* **Typographic Hierarchy & Scale Ladder:**
+  * *Masthead Title:* 44px / line-height 56px (Bold 700) — Cover Brand Title & Deboss
+  * *Volume Display:* 28px / line-height 28px (Medium 500) — Section Openers, Volume Slugs
+  * *Calendar Date:* 22px / line-height 28px (Bold 700) — Entry Date Ribbon & Headers
+  * *Editorial Quote:* 18px / line-height 28px (Italic 400) — Manifestation Intention Cards
+
+#### 4. Type Family 04: Space Grotesk (Brutalist Zine Display)
+* **Designer:** Florian Karsten.
+* **Classification:** Contemporary Geometric Sans / Modernist Brutalist Display.
+* **Role:** Anchors the **Vibrant Theme (Youth Cohort)** with deep idiosyncratic ink traps and high-impact geometry.
+* **Specimen Headers:**
+  * `COLLAGE • MEMORY CAPSULE • 2026 • RAW AUDIO`
+  * `NOTE THIS DAY AS: ONE-YEAR HOUSEWARMING`
+  * `TEAR A PAGE FROM MY JOURNAL [PVT-CODE: #7709]`
+
+#### 5. Type Family 05: DM Sans & Inter (Clean Notebook Body Sans)
+* **Designers:** Colophon Foundry & Rasmus Andersson.
+* **Role:** Theme 1 (Simple Theme) body text. Designed with tall x-height, open counters, and humanist proportions to guarantee comfortable, strain-free reading for users in their 40s and 50s under low-light bedtime conditions.
+
+#### 6. Type Family 06: JetBrains Mono (Archival Metadata & Chronometric Digits)
+* **Foundry:** JetBrains.
+* **Classification:** Monospaced Archival Typography.
+* **Role:** Chronometric precision for the 60-second audio recording scrubber (`00:48 / 01:00`), 4-digit security PIN inputs (`● ● ● ●`), audio bitrates (`180 KB/min Opus`), and timestamps (`2026-10-14 22:45:12 IST`).
+
+#### 7. Vertical Baseline Grid & The 28px Notebook Rule Alignment
+To recreate the physical satisfaction of writing on lined paper, every line of text in TO MYSELF rests its typographic baseline directly on the subtle `#D1CCC0` notebook rule:
+$$\text{Line Height} = 28\text{px}, \quad \text{Font Size (Body)} = 16\text{px} \quad (\text{Ratio} = 1.75), \quad \text{Baseline Offset} = 4\text{px}$$
+
+#### 8. Bilingual Typographic Harmony (The Manglish Specimen)
+Because real users speak in mixed languages, **Chilanka** and **Caveat** share optically balanced x-heights so transitions between Malayalam and English feel seamless:
+> *"Today I was walking back from the clinic, and suddenly **എനിക്ക് പഴയ ഒരു ഓർമ്മ വന്നു**. It started raining heavily near the church, so I stopped for tea at that **ചെറിയ കട**. ചേട്ടൻ reminded me of how we used to rush home after tuition classes. Life moves so fast abroad, but those small nostalgic memories keep me grounded. ✨"*
+
+#### 9. Typographic Do's and Don'ts
+| DO'S (EDITORIAL CRAFTSMANSHIP) | DON'TS (COMMERCIAL SHORTCUTS) |
+| :--- | :--- |
+| ✓ Always align body text to the 28px line grid. | ✗ NEVER use generic illegible cursive scripts. |
+| ✓ Match optical x-heights when mixing Malayalam. | ✗ NEVER use neon or unreadable pastels for text. |
+| ✓ Use Playfair Display for dignified 40s titles. | ✗ Don't exceed 65 characters per line (CPL). |
+| ✓ Use genuine handwriting fonts for reflections. | ✗ NEVER let text descenders float off ruled lines. |
+| ✓ Reserve JetBrains Mono strictly for metadata. | ✗ Don't use corporate system fonts (Segoe/Roboto). |
 
 ---
 
