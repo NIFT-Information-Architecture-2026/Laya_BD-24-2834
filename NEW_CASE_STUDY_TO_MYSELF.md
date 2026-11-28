@@ -837,21 +837,31 @@ TO MYSELF is architected around two fundamentally distinct sensory and visual en
 * **Analog Stationery Ephemera:** A Polaroid photo snapshot titled *"NIFT Jury Day ✨"* pinned with real washi masking tape, crumpled kraft reminder slips, a vintage brass fountain pen, dark ink droplets, and fresh eucalyptus leaves alongside a warm cup of spiced chai.
 * **Perforated Detachment Line:** A visible diagonal tear line in the top right corner indicating the tactile *"Tear a Page from Journal"* keepsake feature.
 
-### 23.2 Centerpiece Phone Mockup & Callout System
-* **3-Column Visual Design Architecture:** Matching professional design case studies, the primary interface is anchored by an upright smartphone mockup in the center, flanked by precision callout annotations:
-  - **Left Callouts:** 5 Raised Leather Spine Ribs, Brushed Brass Snap Clasp, Camel Stitched `GET STARTED ➔` Pill, Passcode Vault Trigger, and 1-Month Default Voice Cache.
-  - **Right Callouts:** Large Centerpiece Microphone, Date/Month/Year Top Switcher, 4-Option Bottom Dock, Swipe-to-Save Rail (*"Another Day Kept ✨"*), Deep Temporal Search (2–3 Years Archive), and Gentle Manifestation Notifications.
+### 23.2 Visual Design & Craft Callouts
+* **Side-by-Side 2-Column Architecture:** Matching professional design standards, the primary tactile interface is framed alongside precision callout annotations:
+  - **Leather Spine Ribs:** 5 raised spine ribs and perimeter saddle stitching simulating an authentic heirloom physical book.
+  - **Gold Clasp Snap:** Physical tactile snap closure with radiant brass metallic sheen protecting intimate vulnerability.
+  - **Stitched Pill CTA:** Camel stitched leather pill button (`GET STARTED ➔`) with dashed perimeter threading guiding first-time interaction.
+  - **Passcode Vault Trigger:** Gold-outlined lock button (`👤 | LOGIN / SIGN IN`) with subtle user silhouette providing immediate security entry.
+  - **Large Centerpiece Microphone:** The primary centerpiece: an oversized pulsating audio trigger on the Home Screen that starts recording and opens the Journal Book Page.
+  - **Date / Month / Year Switcher:** Top header selector defaulting to today's date, switchable to previous days for seamless diary backfilling.
+  - **4-Option Bottom Navigation Dock:** Under the mic: Home (Sanctuary Hub), Search (Keywords & Vault), Profile (Bio & Photo), and Tear a Page from Journal.
+  - **1-Month Default Voice Cache & Vault:** Audio is saved locally for 1 month by default; users can star recordings in Search to keep them permanently.
+  - **Deep Chronological Search (Date, Month, Year, Hour):** Search any diary entry across 2–3 years. Pairing keywords with dates instantly pinpoints records without delay.
+  - **Manifestation Push Notifications:** Discreet, gentle notifications remind users of manifestations previously recorded, encouraging quiet mindful focus with zero streak guilt.
+  - **Top-Right Settings Theme Toggle:** Easily switch between the Simple Warm Cognac/Cream theme and the Vibrant Pastel Shades Journal theme at any time.
 
-### 23.3 End-to-End Smartphone Screen Mockup Showcase
-Every key touchpoint is enclosed within a realistic titanium smartphone frame with Dynamic Island and glass reflections:
-1. **Front Leather Cover Screen:** Cognac leather, gold embossed lettering, brass snap button, and dual CTAs.
-2. **"This Journal Belongs To" Screen:** Onboarding Set 01 capturing identity, age, dialect preference, and photo upload on wrinkled parchment.
-3. **Editorial Live Spread:** Voice dictation typeset onto 28px ruled cream paper with pinned memories.
-4. **Physical Heirloom Mode:** Realistic leather publication phone mockup draped over natural textured linen.
-5. **Onboarding & Architectural Wireframe Blueprints:** Hand-drawn concept sketches validating the user flows.
-6. **Home Sanctuary Hub:** Large central mic trigger, date switcher, and 4-option bottom dock.
-7. **Retrospective Deep Search:** Chronological Date/Month/Year/Hour scanning across 2–3 years with keyword acceleration.
-8. **Manifestation Board & Caring Nudges:** Private goal-setting and non-intrusive mindful recall.
+### 23.3 Complete App Screens & Sketches Showcase Gallery
+Displayed in a clean 4-column responsive gallery card grid with full visual clarity:
+1. **iPhone Mockup:** High-resolution tactile physical heirloom mode draped over natural textured linen with dried florals.
+2. **Front Cover Screen:** Embossed cognac leather, gold hot-stamped lettering, brass snap button, and stitched CTAs.
+3. **"This Journal Belongs To" Screen:** Onboarding Step 01 capturing identity, age, dialect preference, and photo portrait upload.
+4. **Passcode Vault Wireframe:** 4-digit numeric keypad and biometric touchpoint for private emotional safety.
+5. **Home Sanctuary Hub:** Large central mic trigger, top chronological date switcher, and 4-option bottom dock.
+6. **Canvas Studio & Voice Recording:** Real-time speech-to-text live streaming onto ruled cream paper with analog swipe-to-commit rail.
+7. **Retro Deep Search:** Date, month, year, and hour filter controls with keyword acceleration across 2–3 years of entries.
+8. **Manifestation Board:** Private dream-setting cards and quiet notification nooks.
+9. **Audio Vault & Voice Capsules:** Starred voice recordings and 30-day audio preservation cache.
 
 ---
 
