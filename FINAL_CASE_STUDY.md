@@ -72,10 +72,10 @@
 
 ### High-Fidelity Mobile App Showcase (Live Interface Deliverables)
 
-| Screen 01: The Front Cover | Screen 02: "This Journal Belongs To" |
-| :---: | :---: |
-| ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
-| **Tactile Cognac Leather Frontispiece**<br>Raised spine ribs, gold clasp snap, debossed gold typography, camel stitched pill `GET STARTED ➔`, and outlined `👤 \| LOGIN / SIGN IN`. | **Crumpled Parchment Profile Sheet**<br>Deep espresso leather header, large serif typography, circular `+` photo stamp, and 4 soft pill inputs on crumpled paper. |
+| Hero Mockup: iPhone on Linen Bed | Screen 01: The Front Cover | Screen 02: "This Journal Belongs To" |
+| :---: | :---: | :---: |
+| ![Hero Mockup: iPhone Leather Cover on Linen](./assets/hero_iphone_leather_mockup.jpg) | ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
+| **Photorealistic Editorial iPhone Mockup**<br>Warm cognac leather cover with gold book emblem, brass clasp, stitched `GET STARTED ➔` pill, and gold outlined login button. | **Tactile Cognac Leather Frontispiece**<br>Raised spine ribs, gold clasp snap, debossed gold typography, camel stitched pill `GET STARTED ➔`, and outlined `👤 \| LOGIN / SIGN IN`. | **Crumpled Parchment Profile Sheet**<br>Deep espresso leather header, large serif typography, circular `+` photo stamp, and 4 soft pill inputs on crumpled paper. |
 
 * **Screen 1: Photorealistic Cognac Leather Cover:** The user's journey begins with an authentic physical book aesthetic—warm cognac/saddle brown leather (`#4A2514` to `#6B3718`), five raised spine ribs on the left, perimeter saddle topstitching, circular brushed gold snap button on the right strap, radiant debossed gold book emblem with `TO MYSELF — 2026 —`, and two tactile pill action buttons:
   * **Primary Action:** `GET STARTED ➔` (Camel stitched leather pill `#D9B88F` with perimeter stitch dashes and dark brown serif text `#381E12`, opening the diary onboarding or sanctuary).

@@ -22,10 +22,10 @@
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-| Screen 01: Front Cover | Screen 02: "This Journal Belongs To" |
-| :---: | :---: |
-| ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
-| **Tactile Cognac Leather Frontispiece**<br>Raised spine ribs, gold clasp snap, debossed gold typography, camel stitched pill `GET STARTED ➔`, and outlined `👤 \| LOGIN / SIGN IN`. | **Crumpled Parchment Profile Sheet**<br>Deep espresso leather header, large serif typography, circular `+` photo stamp, and 4 soft pill inputs on crumpled paper. |
+| Hero Mockup: iPhone on Linen Flatlay | Screen 01: Front Cover | Screen 02: "This Journal Belongs To" |
+| :---: | :---: | :---: |
+| ![Hero Mockup: iPhone Leather Cover on Linen](./assets/hero_iphone_leather_mockup.jpg) | ![Screen 1: Front Cover Cognac Leather Book](./assets/app_screen_01_cover.png) | ![Screen 2: This Journal Belongs To Crumpled Parchment Sheet](./assets/app_screen_02_belongs_to.png) |
+| **Photorealistic Editorial iPhone Mockup**<br>Warm cognac leather cover with gold book emblem, brass clasp, stitched `GET STARTED ➔` pill, and gold outlined login button. | **Tactile Cognac Leather Frontispiece**<br>Raised spine ribs, gold clasp snap, debossed gold typography, camel stitched pill `GET STARTED ➔`, and outlined `👤 \| LOGIN / SIGN IN`. | **Crumpled Parchment Profile Sheet**<br>Deep espresso leather header, large serif typography, circular `+` photo stamp, and 4 soft pill inputs on crumpled paper. |
 
 ---
 

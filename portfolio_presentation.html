@@ -147,25 +147,22 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 14px;
       position: relative;
     }
-    .mockup-frame {
-      width: 48%;
-      border-radius: 14px;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
-      border: 4px solid #111111;
-      background: #000000;
+    .hero-mockup-single-wrap {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 18px;
       overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.14);
+      border: 1px solid rgba(0,0,0,0.08);
+      background: #F4ECE1;
       transition: transform 0.3s ease;
     }
-    .mockup-frame:first-child {
-      transform: translateY(-8px) rotate(-2deg);
+    .hero-mockup-single-wrap:hover {
+      transform: translateY(-4px);
     }
-    .mockup-frame:last-child {
-      transform: translateY(12px) rotate(2deg);
-    }
-    .mockup-frame img {
+    .hero-mockup-hero-img {
       width: 100%;
       height: auto;
       display: block;
@@ -891,11 +888,8 @@
         </div>
       </div>
       <div class="hero-right-mockups">
-        <div class="mockup-frame">
-          <img src="assets/app_screen_01_cover.png" alt="Screen 1: Cognac Leather Cover">
-        </div>
-        <div class="mockup-frame">
-          <img src="assets/app_screen_02_belongs_to.png" alt="Screen 2: This Journal Belongs To">
+        <div class="hero-mockup-single-wrap">
+          <img src="assets/hero_iphone_leather_mockup.jpg" alt="TO MYSELF: Editorial Leather Journal iPhone Mockup" class="hero-mockup-hero-img">
         </div>
       </div>
     </header>
@@ -1527,7 +1521,7 @@
       
       <div class="visual-design-grid">
         <div class="visual-mockup-frame">
-          <img src="assets/app_screen_01_cover.png" alt="Visual Design: Leather Cover & Controls">
+          <img src="assets/hero_iphone_leather_mockup.jpg" alt="Visual Design: Leather Cover & Controls">
         </div>
         <ul class="callout-list">
           <li class="callout-item">
@@ -1540,11 +1534,11 @@
           </li>
           <li class="callout-item">
             <h5>Stitched Pill CTA</h5>
-            <p>Camel stitched leather pill button with dashed perimeter threading guiding first-time interaction.</p>
+            <p>Camel stitched leather pill button (GET STARTED ➔) with dashed perimeter threading guiding first-time interaction.</p>
           </li>
           <li class="callout-item">
             <h5>Passcode Vault Trigger</h5>
-            <p>Gold-outlined lock button with subtle user silhouette providing immediate security entry.</p>
+            <p>Gold-outlined lock button (👤 | LOGIN / SIGN IN) with subtle user silhouette providing immediate security entry.</p>
           </li>
           <li class="callout-item">
             <h5>Bedtime Voice Mic</h5>
@@ -1561,12 +1555,16 @@
       <h2 class="section-title">App Screens Showcase</h2>
       <div class="screens-gallery-grid">
         <div class="gallery-item">
+          <img src="assets/hero_iphone_leather_mockup.jpg" alt="Hero Mockup">
+          <div class="gallery-caption">1. iPhone Mockup</div>
+        </div>
+        <div class="gallery-item">
           <img src="assets/app_screen_01_cover.png" alt="Screen 1">
-          <div class="gallery-caption">1. Front Cover</div>
+          <div class="gallery-caption">2. Front Cover</div>
         </div>
         <div class="gallery-item">
           <img src="assets/app_screen_02_belongs_to.png" alt="Screen 2">
-          <div class="gallery-caption">2. Belongs To</div>
+          <div class="gallery-caption">3. Belongs To</div>
         </div>
         <div class="gallery-item">
           <img src="assets/sketches/sketch_01_cover_and_onboarding.jpg" alt="Screen 3">
