@@ -40,11 +40,13 @@
 2. **Bedtime 60-Second Voice Capture:** Speak reflections while lying in bed or finishing chores; spoken words typeset in real time onto lined paper without typing fatigue.
 3. **Zero AI Guarantee:** 100% raw human authenticity. No AI bots summarizing private feelings, no machine judgment, and no predictive algorithms.
 4. **100% Free Forever:** Client-side local storage (IndexedDB/Web Crypto); zero cloud servers, zero advertisements, and zero subscription paywalls.
-5. **Dual Generational Themes:**
-   * **Simple Theme (40s–50s Mature Adults):** Warm saddle leather, calm cream paper, clean rules, quiet peace.
-   * **Vibrant Theme (Youth Cohort):** Pastel VIBGYOR color palette, polaroid frames, washi tape, and creative daily collages.
-6. **Action-Driven Manifestation Board:** Private dream-setting rooted in the belief that *"you have to work for what you manifest"*, supported by discreet, caring, non-daily notifications.
-7. **Retrospective 6-Month Time-Travel:** Instant keyword and calendar search to revisit who you were 6+ months ago and replay raw voice notes.
+5. **Dual Generational Themes (Switchable Anytime in Settings):**
+   * **Simple Theme (40s–50s Mature Adults):** Warm saddle cognac leather, calm cream paper, clean notebook rules, quiet peace.
+   * **Vibrant Pastel Shades Journal Theme (Youth Cohort):** Pastel VIBGYOR color palette, polaroid frames, washi tape, and creative daily collages.
+   * *Freedom of Customization:* The user can change their journal theme at any moment directly inside the Settings option on the top right.
+6. **Action-Driven Manifestation Board & Caring Notifications:** Private dream-setting rooted in the belief that *"you have to work for what you manifest"*. Gentle push notifications periodically remind you of the manifestations and intentions you have set, keeping your long-term dreams alive without toxic guilt or pressure.
+7. **Retrospective Deep Search (Date, Month, Year, Hour + Keyword Acceleration):** Search for any past day's diary by exact date, month, year, and recording hour. For archives spanning 2 to 3 years back (hundreds of encrypted entries), deep temporal scanning takes a brief moment to unseal historical records; searching by keyword along with the dates accelerates the search immediately to pinpoint the exact memory!
+8. **1-Month Voice Storage & Permanent Star Vault:** Voice notes are cached locally for 1 month by default to prevent storage clutter; users can favorite/star any recording in Search to save it permanently for the long run.
 
 ---
 
@@ -444,11 +446,13 @@ Mainstream diary apps (Day One, Journey, Rosebud) charge **$34.99/year to $12.99
 ├──────────────────┼─────────────────────────────────────────────────────────────────────┤
 │ General Tasks    │ • Bedtime 60-second voice dictation with real-time paper typesetting│
 │                  │ • Physical collage scrapbooking (photos, washi tape, wire clips).   │
-│                  │ • 6-Month retrospective keyword & calendar time-travel search.      │
-│                  │ • Action-driven manifestation board with private caring nudges.     │
+│                  │ • Retrospective Deep Search (Date, Month, Year, Hour + Keywords).   │
+│                  │ • Action Manifestation Board with private caring reminder nudges.   │
+│                  │ • Settings theme toggle: Simple Cognac vs. Vibrant Pastel Journal.  │
 ├──────────────────┼─────────────────────────────────────────────────────────────────────┤
 │ Success Factors  │ • Bedtime friction: Recording to sealed page in under 90 seconds.   │
 │                  │ • Zero data leaks: 100% of user data remains on device storage.     │
+│                  │ • Deep search unseals 2–3 year old memories with keyword pinpoint.  │
 │                  │ • Emotional depth: Authentic voice note replay restores nostalgia.  │
 │                  │ • Zero cognitive load: Clean ruled paper without popups or menus.   │
 └──────────────────┴─────────────────────────────────────────────────────────────────────┘
@@ -492,9 +496,9 @@ Mainstream diary apps (Day One, Journey, Rosebud) charge **$34.99/year to $12.99
 ┌─────────────────────────────────────────┬─────────────────────────────────────────┐
 │ QUADRANT 1: URGENT & IMPORTANT (DO)     │ QUADRANT 2: NOT URGENT BUT IMPORTANT    │
 ├─────────────────────────────────────────┼─────────────────────────────────────────┤
-│ • 1-Tap Bedtime Voice Capture           │ • Dual Generational Themes              │
-│ • Real-Time Paper Typesetting           │ • 6-Month Retrospective Keyword Search  │
-│ • Local Device Storage (Zero Cloud)     │ • Action Manifestation Board            │
+│ • 1-Tap Bedtime Voice Capture           │ • Dual Themes (Settings Toggle)         │
+│ • Real-Time Paper Typesetting           │ • Deep Search (Date, Hr + Keywords)     │
+│ • Local Device Storage (Zero Cloud)     │ • Manifestation Board & Gentle Nudges   │
 │ • 4-Digit Passcode Vault Lock           │ • Polaroid Stacks & Hardware Wire Clips │
 ├─────────────────────────────────────────┼─────────────────────────────────────────┤
 │ QUADRANT 3: URGENT / NOT IMPORTANT      │ QUADRANT 4: ELIMINATE / AVOID           │
@@ -689,12 +693,17 @@ While on the journal recording page, users have access to three core ephemera to
 
 ---
 
-### 18.7 Retrospective Search & Permanent Audio Preservation Flow
-* Accessed via the `🔍 Search` button on the bottom navigation dock.
-* **Keyword Indexing:** Type any tag (e.g., `#juryday`) to instantly display all matching daily entries across months.
-* **Date / Month / Year Filters:** Filter entries from 6 months ago, 1 year ago, or custom month views.
+### 18.7 Retrospective Deep Search (Date, Month, Year, Hour + Keyword Acceleration)
+* **Accessed via the `🔍 Search` button** on the bottom navigation dock.
+* **Granular Chronological Lookup (Date, Month, Year & Hour):**
+  * Users can search for any specific day's diary by entering the **Date, Month, Year, and Hour** of the reflection.
+  * *Realistic Archival Performance (2–3 Years Back):* For loyal journalers with an extensive history (hundreds of daily entries from two to three years back), deep chronological decryption from the local device storage takes a thoughtful brief moment to scan through historical records.
+* **Accelerated Hybrid Search (Keyword + Dates):**
+  * If the user remembers a specific keyword or hashtag (e.g., `#juryday`, `#firstcar`, `#nift`, `#germany`), entering the **keyword along with the dates** dramatically accelerates the search engine, instantly zeroing in on the exact journal entry without scanning delay!
 * **Audio Time-Capsule Replay:** Tap any entry to re-read the handwritten transcript and listen back to the original 60-second voice note.
-* **Permanent Vault Toggle:** If an audio note is cherished, tap **"Save for Long Run"** to lock the audio from 30-day auto-pruning.
+* **"Save for Long Run" Permanent Audio Vault (🌟):**
+  * Spoken voice notes are saved for **1 month (30 days)** by default.
+  * If the user likes the audio and wants to preserve their real voice and emotional inflections forever, they can tap **"Save for Long Run"** inside the Search screen to move the recording into the permanent vault.
 
 ---
 
@@ -703,6 +712,15 @@ While on the journal recording page, users have access to three core ephemera to
 * Simulates the nostalgic tactile action of carefully tearing a physical page out of a personal diary along perforated micro-dashes.
 * Generates an isolated, beautifully formatted vintage souvenir letter / postcard containing the reflection and photo.
 * Can be shared privately via WhatsApp or downloaded as a standalone keepsake, completely quarantined from the rest of the private diary vault.
+
+---
+
+### 18.9 Manifestation Notifications & Intentional Mindful Recall
+* **The Philosophy:** TO MYSELF believes that *"you have to work for what you manifest"*. Setting goals on the private Manifestation Board is the first step, but daily life often causes dreams to fade into the background.
+* **Gentle Manifestation Notifications:**
+  * The app sends discreet, non-intrusive push notifications that **gently remind you of the manifestations and intentions you have previously set**.
+  * Unlike gamified habit apps that trigger stress with red notification badges and broken streak warnings, TO MYSELF's notifications read like compassionate whispers from an intimate friend (e.g., *"Remember the intention you planted: 'Finish handloom swatch portfolio'. Take a quiet breath today ✨"*).
+  * Encourages quiet progress and re-centers the user's mind on their core life aspirations.
 
 ---
 
@@ -721,10 +739,10 @@ All interaction models were conceived and tested through original hand-drawn ske
 ## 20. CARD SORTING & INFORMATION ARCHITECTURE
 
 ### Card Sorting Clusters:
-1. **Home Screen Hub:** Large Central Microphone, Date/Month/Year Switcher (Today & Past Backfill), Top-Right Settings (Theme Toggle), 4-Option Bottom Navigation Dock (Home, Search, Profile, Tear Page).
-2. **Journal Book Page:** Theme-Adaptive Styling (Simple Cognac vs. Vibrant Pastel), Live Voice Typesetting, Keywords Indexing Bar (#), Add Picture / Pinned Polaroid Slot, Swipe-to-Save Slider ("Another Day Kept ✨").
-3. **Search & Audio Vault:** Keyword Tag Discovery (#tags), Date / Month / Year Filters, 1-Month Default Audio Cache, "Save for Long Run" Permanent Star Vault (🌟), Full Audio Replay.
-4. **Keepsakes & Security:** "Tear a Page from Journal" Souvenir Letter, Already-Logged-In Smart Bypass, 3-Stage Setup (Identity & Picture, Theme, PIN), 4-Digit Passcode & Client-Side Web Crypto.
+1. **Home Screen Hub:** Large Central Microphone, Date/Month/Year Switcher (Today & Past Backfill), Top-Right Settings (Theme Customization: Simple vs. Vibrant Pastel), 4-Option Bottom Navigation Dock (Home, Search, Profile, Tear Page).
+2. **Journal Book Page:** Theme-Adaptive Styling (Simple Cognac vs. Vibrant Pastel Shades), Live Voice Typesetting, Keywords Indexing Bar (#), Add Picture / Pinned Polaroid Slot, 1-Month Default Voice Cache Indicator, Swipe-to-Save Slider ("Another Day Kept ✨").
+3. **Deep Retrospective Search & Audio Vault:** Date, Month, Year & Hour Chronological Search, 2–3 Years Local Decryption Scan, Keyword + Date Fast Acceleration, 1-Month Default Audio Cache, "Save for Long Run" Permanent Star Vault (🌟), Full Audio Replay.
+4. **Keepsakes, Manifestation & Security:** Manifestation Board & Gentle Push Reminders, "Tear a Page from Journal" Souvenir Letter, Already-Logged-In Smart Bypass, 3-Stage Setup (Identity & Picture, Theme, PIN), 4-Digit Passcode & Client-Side Web Crypto.
 
 ### Information Architecture (Light Mode vs. Dark Mode):
 * **Light Mode (Warm Cognac Leather & Cream Parchment):** Designed for daytime reflection, cafe scrapbooking, and bright environments (`#4A2514` leather, `#FDFBF7` cream paper, sepia ink `#381E12`, pastel VIBGYOR accents).
