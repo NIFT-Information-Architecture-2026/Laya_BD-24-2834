@@ -512,62 +512,93 @@ Mainstream diary apps (Day One, Journey, Rosebud) charge **$34.99/year to $12.99
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│ MASTER ACCESS & ONBOARDING USER FLOW ARCHITECTURE                                      │
+│ MASTER ACCESS & APP NAVIGATION USER FLOW MATRIX                                        │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ ENTRY GATEWAY: HEIRLOOM DIARY FRONT COVER                                              │
-│ • Photorealistic cognac saddle leather cover with 5 raised spine ribs & brass clasp.   │
-│ • Two primary entry pathways:                                                          │
-│   [Pathway A: First-Time User] ➔ Clicks "GET STARTED ➔" (Initiates 3-Stage Setup)      │
-│   [Pathway B: Returning User]  ➔ Clicks "LOGIN / SIGN IN" (Bypasses setup to Passcode) │
+│ ENTRY POINT: EMBOSSED LEATHER FRONT COVER (DUAL ACTION CTAs)                           │
+│   [Pathway A: First-Time User]      ➔ Clicks "GET STARTED ➔" (Initiates 3-Stage Setup) │
+│   [Pathway B: Already Logged In]    ➔ Clicks "GET STARTED ➔" (Instant Home Screen Bypass)│
+│   [Pathway C: Returning User / Lock]➔ Clicks "LOGIN / SIGN IN" (Passcode Pad Keypad)   │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ PATHWAY A: THE 3-STAGE ONBOARDING & SETUP PIPELINE                                     │
+│ PATHWAY A: THE 3-STAGE ONBOARDING & SETUP PIPELINE (FIRST-TIME ENTRY)                  │
 │                                                                                        │
-│ 1. STAGE 1: PERSONAL DETAILS & EDITORIAL IDENTITY ("THIS JOURNAL BELONGS TO")         │
-│    • User arrives at crumpled parchment sheet with 4 rounded pill inputs.              │
-│    • Inputs:                                                                           │
-│      - Name (e.g. "Sandra")                                                            │
-│      - Age (e.g. "26")                                                                 │
-│      - Preferred Language (Dropdown: English + Malayalam / Manglish, Hindi, German, etc.)│
-│      - About Me / Intention (Bio / reflection intention)                               │
-│      - Profile Picture (+ button: upload polaroid snapshot or camera snapshot)         │
-│    • User taps "NEXT ➔" button to proceed.                                             │
+│ 1. STAGE 1: PERSONAL DETAILS & PICTURE ("THIS JOURNAL BELONGS TO")                     │
+│    • User arrives at "This Journal Belongs To" sheet with clean input fields:          │
+│      - Name / Pen Name (e.g. "Sandra" / "Laya")                                        │
+│      - Age (e.g. "24")                                                                 │
+│      - Preferred Language (English, Malayalam / Manglish, Hindi, etc.)                 │
+│      - About Me / Daily Intention                                                      │
+│      - Profile Picture (+ button: upload polaroid picture or photo snapshot)           │
+│    • User taps "NEXT ➔" to proceed.                                                    │
 │                                                                                        │
-│ 2. STAGE 2: JOURNAL THEME SELECTION (GENERATIONAL AESTHETICS)                          │
-│    • User chooses their ambient visual language between two bespoke themes:            │
-│      - [Simple Theme]: Rich warm cognac leather, 28px ruled cream paper, sepia ink,    │
-│        classic serif type. Tailored for calm, deep focus, and mature adults.           │
-│      - [Vibrant Pastel Shades Journal Theme]: Playful VIBGYOR / pastel color palette,  │
-│        washi masking tapes, polaroid pinned with wire clips, scrapbook aesthetics.     │
-│        Tailored for creative visual storytellers and young journaling enthusiasts.     │
-│    • User taps "NEXT ➔" pencil-style button to proceed.                                │
+│ 2. STAGE 2: JOURNAL THEME SELECTION                                                    │
+│    • Choose the aesthetic ambiance for your personal diary:                            │
+│      - [Simple Theme]: Cognac leather, 28px ruled cream paper, sepia ink, minimalist.  │
+│      - [Vibrant Pastel Shades Journal Theme]: Pastel VIBGYOR colors, washi tape,        │
+│        wire paperclips, scrapbook collage styling.                                     │
+│    • Theme can also be changed anytime later in Settings (top right).                  │
+│    • User taps "NEXT ➔" to proceed.                                                    │
 │                                                                                        │
-│ 3. STAGE 3: SECURITY & PASSWORD VAULT SETTING                                          │
-│    • Tactile brass-lined passcode screen with 4 empty gold ring indicators.            │
-│    • User sets a confidential 4-digit numeric passcode on a haptic keypad.             │
-│    • Sets optional memory hint / clue (e.g., "First pet name").                        │
-│    • Optional: Enables biometric Touch ID / Face ID hardware authentication.           │
-│    • Data is encrypted locally on device via browser Web Crypto standards.             │
-│                                                                                        │
-│ 4. ACCESS GRANTED & SANCTUARY LAUNCH:                                                  │
-│    • Digital book clasp makes an audible mechanical snap sound with haptic feedback.   │
-│    • Diary opens smoothly into Home Sanctuary Hub (Daily Studio with 60s Bedtime Mic). │
+│ 3. STAGE 3: PASSWORD VAULT SETTING                                                     │
+│    • Set a 4-digit numeric passcode lock with memory clue.                             │
+│    • Optional: Enable biometric Touch ID / Face ID.                                    │
+│    • App is now unlocked and can be started! Clasp snaps open into Home Screen.        │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ PATHWAY B: RETURNING USER INSTANT AUTHENTICATION (LOGIN / SIGN IN)                     │
-│                                                                                        │
-│ • User taps "LOGIN / SIGN IN" directly on the Leather Front Cover.                     │
-│ • Directly displays the 4-digit Passcode Keypad (bypassing onboarding setup).          │
-│ • User inputs 4-digit PIN (or touches biometric sensor).                               │
-│ • Passcode hash verified client-side via IndexedDB in <100ms.                          │
-│ • Immediate access granted directly into Home Sanctuary Hub.                           │
+│ PATHWAY B: ALREADY LOGGED IN SMART BYPASS                                              │
+│ • When the user is already authenticated, tapping "GET STARTED ➔" on the cover         │
+│   immediately opens the Home Screen, eliminating repetitive logins.                    │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
-│ IN-APP TASK FLOWS:                                                                     │
-│ • Bedtime 60-Second Voice Typesetting:                                                 │
-│   [Home Hub] ➔ [Tap 1-Touch Mic] ➔ [Speak Freely (up to 60s)] ➔ [Words Stream Live]    │
-│   ➔ [Analog Swipe-to-Save Slider] ➔ [Mechanical Commit: "Another day kept ✨"]        │
+│ PATHWAY C: RETURNING USER LOGIN / SIGN IN                                              │
+│ • Tapping "LOGIN / SIGN IN" on the cover opens the 4-digit PIN pad directly.           │
+│ • Entering the PIN or biometric scan verifies in <100ms and enters the Home Screen.    │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ HOME SCREEN ARCHITECTURE (THE VOICE-FIRST SANCTUARY)                                   │
 │                                                                                        │
-│ • 6-Month Retrospective Time-Travel:                                                   │
-│   [Search Dock (🔍)] ➔ [Filter 6+ Months Ago] ➔ [Type Keyword (#Housewarming)]         │
-│   ➔ [Open Historic Ruled Entry] ➔ [Replay Preserved Voice Capsule Audio 🎙️]            │
+│ 1. TOP HEADER & DATE SWITCHER:                                                         │
+│    • Displays Dates, Month, and Year on the top.                                       │
+│    • Default: Today's date on which the user is recording.                             │
+│    • Date Switcher: If the user wants to record or backfill for the previous day's    │
+│      diary, they can switch dates, months, and years freely!                           │
+│                                                                                        │
+│ 2. TOP-RIGHT SETTINGS:                                                                 │
+│    • Settings icon located on the top-right corner.                                    │
+│    • Allows changing the journal theme (Simple Theme vs. Vibrant Pastel Shades)        │
+│      and toggling audio/speech preferences at any time.                                │
+│                                                                                        │
+│ 3. THE CENTERPIECE: LARGE MICROPHONE OPTION:                                           │
+│    • The main element of the app is a prominent, large central microphone button.      │
+│    • Tap the mic to immediately start recording and transition into the journal page.  │
+│                                                                                        │
+│ 4. OPTIONS UNDER THE MICROPHONE (BOTTOM NAVIGATION DOCK):                              │
+│    • [Home]      : Returns to the Home Screen Sanctuary Hub.                           │
+│    • [Search]    : Search diary entries by keywords and manage long-run saved audios.  │
+│    • [Profile]   : View/edit personal details, pen name, bio, and picture.             │
+│    • [Tear Page] : "Tear a page from the journal" to create a souvenir keepsake letter.│
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ THE RECORDING PROCESS (CLICKING THE MICROPHONE ➔ JOURNAL BOOK PAGE)                    │
+│                                                                                        │
+│ 1. PAGE TRANSITION & THEME APPLICATION:                                                │
+│    • Clicking the mic immediately starts recording and opens an authentic open         │
+│      Journal Book Page.                                                                │
+│    • The page renders with the pre-selected theme (Simple Cognac or Vibrant Pastel).   │
+│                                                                                        │
+│ 2. LIVE SPEECH-TO-TEXT TYPESETTING:                                                    │
+│    • User speaks freely; speech recognition streams live onto 28px ruled cream paper.  │
+│                                                                                        │
+│ 3. IN-RECORDING FEATURES:                                                              │
+│    • [Keywords Option]: Add hashtags/keywords (#college, #juryday, #fashion) so the    │
+│      entry can be searched and discovered later.                                       │
+│    • [Add Pictures Option]: Pinned polaroid picture or photo attachment clipped to     │
+│      the journal sheet.                                                                │
+│    • [Voice Record Option & 30-Day Cache]:                                             │
+│      - The voice recording is saved by default for 1 month (30 days) to prevent device │
+│        storage clutter and protect privacy.                                            │
+│      - If the user likes the audio and wants to keep it for the long run, they can     │
+│        go to the Search button and save/star it permanently in the vault.              │
+│                                                                                        │
+│ 4. FINISHING & SAVING:                                                                 │
+│    • User swipes the record button across the tactile rail.                            │
+│    • The affirming caption displays: "Another Day Kept ✨".                            │
+│    • The journal book is committed and saved permanently as per the selected date!     │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -586,10 +617,10 @@ All interaction models were conceived and tested through original hand-drawn ske
 ## 20. CARD SORTING & INFORMATION ARCHITECTURE
 
 ### Card Sorting Clusters:
-1. **Daily Studio:** 60s Voice Dictation, 28px Ruled Notebook, Pinned Photo Slots, Washi Masking Tapes, Swipe-to-Save Slider.
-2. **Retrospective:** Horizontal Date Ribbon, Monthly Calendar View, 6-Month Past Filter, Keyword Tagging (#), Replay Voice Capsule.
-3. **Manifestation:** Vision Board Canvas, Work-for-Dreams Intention, Caring Check-In Nudges, Milestone Annual Loops, Tear a Page Keepsake.
-4. **Security & Vault:** 4-Digit Passcode Pad, Biometric Touch ID, 30-Day Audio Pruning, Starred (🌟) Audio Vault, 100% Free Forever Local Storage.
+1. **Home Screen Hub:** Large Central Microphone, Date/Month/Year Switcher (Today & Past Backfill), Top-Right Settings (Theme Toggle), 4-Option Bottom Navigation Dock (Home, Search, Profile, Tear Page).
+2. **Journal Book Page:** Theme-Adaptive Styling (Simple Cognac vs. Vibrant Pastel), Live Voice Typesetting, Keywords Indexing Bar (#), Add Picture / Pinned Polaroid Slot, Swipe-to-Save Slider ("Another Day Kept ✨").
+3. **Search & Audio Vault:** Keyword Tag Discovery (#tags), Date / Month / Year Filters, 1-Month Default Audio Cache, "Save for Long Run" Permanent Star Vault (🌟), Full Audio Replay.
+4. **Keepsakes & Security:** "Tear a Page from Journal" Souvenir Letter, Already-Logged-In Smart Bypass, 3-Stage Setup (Identity & Picture, Theme, PIN), 4-Digit Passcode & Client-Side Web Crypto.
 
 ### Information Architecture (Light Mode vs. Dark Mode):
 * **Light Mode (Warm Cognac Leather & Cream Parchment):** Designed for daytime reflection, cafe scrapbooking, and bright environments (`#4A2514` leather, `#FDFBF7` cream paper, sepia ink `#381E12`, pastel VIBGYOR accents).

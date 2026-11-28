@@ -1020,6 +1020,206 @@
       border-radius: 6px;
     }
 
+    /* Screen Wireframe & Feature Blueprints */
+    .screen-wireframe-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 20px 0 28px;
+    }
+    @media (max-width: 700px) {
+      .screen-wireframe-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .mini-screen-card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 4px 16px rgba(42, 22, 14, 0.05);
+      position: relative;
+    }
+    .mini-screen-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--accent-espresso);
+      background: #EFE6DC;
+      padding: 3px 10px;
+      border-radius: 12px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .mini-screen-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 12px;
+    }
+    .mini-phone-wireframe {
+      border: 1.5px solid var(--accent);
+      border-radius: 16px;
+      padding: 14px;
+      background: #FCF9F5;
+      position: relative;
+    }
+    .wireframe-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      margin-bottom: 14px;
+    }
+    .wireframe-date-chip {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .wireframe-settings-btn {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent);
+      background: #F7F1E8;
+      border: 1px solid #E4D7C8;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .wireframe-mic-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 10px;
+      text-align: center;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+    .wireframe-mic-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
+      font-size: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 6px #F4ECE1, 0 0 0 10px #EFE6DC;
+      margin-bottom: 12px;
+    }
+    .wireframe-mic-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+    .wireframe-mic-caption {
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+    .wireframe-bottom-dock {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+    }
+    .dock-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .dock-slot.active {
+      color: var(--accent);
+    }
+    .dock-slot span {
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+    .wireframe-journal-page {
+      background: #FFFDF9;
+      border: 1px solid #EADCC9;
+      border-radius: 8px;
+      padding: 12px;
+      min-height: 220px;
+      position: relative;
+    }
+    .journal-ruled-line {
+      height: 22px;
+      border-bottom: 1px solid #EFE6DC;
+      display: flex;
+      align-items: center;
+      font-size: 10.5px;
+      color: var(--text-main);
+      font-family: 'DM Sans', sans-serif;
+    }
+    .journal-keyword-bar {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .keyword-pill {
+      font-size: 9px;
+      font-weight: 700;
+      background: #EFE6DC;
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .polaroid-mini-slot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FFFFFF;
+      border: 1px solid #DFD2C4;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 9.5px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .audio-cache-status-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #F7F1E8;
+      border: 1px solid var(--border);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+    .swipe-save-mini-track {
+      background: var(--accent-espresso);
+      color: #FFFDF9;
+      border: 1px solid var(--accent);
+      border-radius: 20px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
     /* 11. CARD SORTING (4 Clean Cards) */
     .card-sorting-row {
       display: grid;
@@ -2137,141 +2337,286 @@
     <section>
       <h2 class="section-title">User Flow & Task Architecture</h2>
       <p class="section-desc">
-        The user journey is anchored in an authentic physical diary metaphor. Access is intuitively partitioned on the leather cover: first-time journalers complete a structured 3-stage setup to craft their identity, choose their aesthetic theme, and lock their vault; returning journalers bypass setup with immediate 4-digit passcode authentication.
+        The user journey is anchored in an authentic physical diary metaphor. The front leather cover provides smart routing: new journalers complete a structured 3-stage setup, authenticated/already-logged-in users tap "Get Started" to enter immediately, and locked users authenticate via the 4-digit keypad. Inside, the large central microphone on the Home Screen powers a voice-first ritual directly onto open journal pages.
       </p>
 
-      <!-- FLOW 01: 3-STAGE EDITORIAL ONBOARDING PIPELINE -->
+      <!-- SMART COVER ACCESS ROUTING MATRIX -->
       <div style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">
-        Flow 01: 3-Stage Editorial Onboarding & Access Flow (First-Time Setup)
+        Flow 01: Smart Cover Entry & Authentication Routing
       </div>
       <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 14px;">
-        First-time users click <strong>GET STARTED ➔</strong> on the Front Cover and progress through three sequential, distraction-free setup stages before entering the diary sanctuary:
+        The tactile leather front cover dynamically routes users based on their authentication and onboarding state:
       </p>
 
       <div class="onboarding-steps-grid">
         <div class="onboarding-step-card">
-          <div class="onboarding-step-num">Step 01 / 03</div>
-          <div class="onboarding-step-title">Personal Identity Details</div>
+          <div class="onboarding-step-num">Pathway A</div>
+          <div class="onboarding-step-title">New User: 3-Stage Setup</div>
           <div class="onboarding-step-desc">
-            The classic "This Journal Belongs To" sheet where users establish their emotional ownership and conversational dialect.
+            First-time journalers tap <strong>GET STARTED ➔</strong> and complete 3 focused stages before entering:
           </div>
           <div class="onboarding-items-pills">
-            <span class="onboarding-pill">👤 Name</span>
-            <span class="onboarding-pill">🎂 Age</span>
-            <span class="onboarding-pill">🌐 Preferred Language</span>
-            <span class="onboarding-pill">✍️ About Me / Daily Intention</span>
-            <span class="onboarding-pill">📸 Profile Photo / Polaroid</span>
+            <span class="onboarding-pill">1. Details & Picture</span>
+            <span class="onboarding-pill">2. Theme Selection</span>
+            <span class="onboarding-pill">3. Passcode Setup</span>
+            <span class="onboarding-pill">➔ Launch App</span>
           </div>
         </div>
 
         <div class="onboarding-step-card">
-          <div class="onboarding-step-num">Step 02 / 03</div>
-          <div class="onboarding-step-title">Journal Theme Selection</div>
+          <div class="onboarding-step-num" style="background: var(--accent); color: #FFFDF9;">Pathway B</div>
+          <div class="onboarding-step-title">Already Logged In Bypass</div>
           <div class="onboarding-step-desc">
-            Users select their aesthetic ambiance according to their personality, mood, and visual storytelling preference.
+            When already logged in, tapping <strong>GET STARTED ➔</strong> seamlessly bypasses all setup screens and directly opens the Home Screen!
+          </div>
+          <div class="onboarding-items-pills">
+            <span class="onboarding-pill">⚡ 0 Friction</span>
+            <span class="onboarding-pill">Instant Home Screen</span>
+            <span class="onboarding-pill">Session Preserved</span>
+          </div>
+        </div>
+
+        <div class="onboarding-step-card">
+          <div class="onboarding-step-num">Pathway C</div>
+          <div class="onboarding-step-title">Returning User Quick Login</div>
+          <div class="onboarding-step-desc">
+            Returning journalers tap <strong>LOGIN / SIGN IN</strong> on the cover to open the 4-digit PIN pad or Touch ID for instant &lt;100ms unlock.
+          </div>
+          <div class="onboarding-items-pills">
+            <span class="onboarding-pill">🔢 4-Digit PIN Pad</span>
+            <span class="onboarding-pill">👆 Biometric Touch ID</span>
+            <span class="onboarding-pill">🛡️ Web Crypto</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-STAGE ONBOARDING DETAIL CARDS -->
+      <div style="font-size: 13.5px; font-weight: 800; color: var(--text-main); margin: 20px 0 10px;">
+        The 3 Sets of Onboarding (First-Time Entry):
+      </div>
+      <div class="onboarding-steps-grid" style="margin-top: 10px;">
+        <div class="onboarding-step-card">
+          <div class="onboarding-step-num">Set 01 / 03</div>
+          <div class="onboarding-step-title">Personal Details & Picture</div>
+          <div class="onboarding-step-desc">
+            "This Journal Belongs To" sheet capturing personal identity and dialect preferences.
+          </div>
+          <div class="onboarding-items-pills">
+            <span class="onboarding-pill">👤 Name / Pen Name</span>
+            <span class="onboarding-pill">🎂 Age</span>
+            <span class="onboarding-pill">🌐 Preferred Language</span>
+            <span class="onboarding-pill">✍️ About Me</span>
+            <span class="onboarding-pill">📸 Add Picture / Polaroid</span>
+          </div>
+        </div>
+
+        <div class="onboarding-step-card">
+          <div class="onboarding-step-num">Set 02 / 03</div>
+          <div class="onboarding-step-title">Theme Selection</div>
+          <div class="onboarding-step-desc">
+            Choose the aesthetic visual environment of your personal journal book.
           </div>
           <div class="onboarding-items-pills">
             <span class="onboarding-pill">📖 Simple Theme (Cognac & Cream)</span>
             <span class="onboarding-pill">🎨 Vibrant Pastel Shades Journal</span>
             <span class="onboarding-pill">🏷️ Washi Tape Accents</span>
-            <span class="onboarding-pill">📎 Wire Paperclips</span>
           </div>
         </div>
 
         <div class="onboarding-step-card">
-          <div class="onboarding-step-num">Step 03 / 03</div>
-          <div class="onboarding-step-title">Passcode & Vault Setting</div>
+          <div class="onboarding-step-num">Set 03 / 03</div>
+          <div class="onboarding-step-title">Password Vault Setting</div>
           <div class="onboarding-step-desc">
-            Creating a secure 4-digit PIN lock and optional biometric Touch ID to guard private thoughts before entering the diary.
+            Setting a secure 4-digit passcode lock and recovery clue. Then the app can be started!
           </div>
           <div class="onboarding-items-pills">
-            <span class="onboarding-pill">🔢 4-Digit Numeric PIN</span>
+            <span class="onboarding-pill">🔢 Set 4-Digit Passcode</span>
             <span class="onboarding-pill">🔑 Password Memory Clue</span>
-            <span class="onboarding-pill">🛡️ Client-Side Web Crypto</span>
-            <span class="onboarding-pill">🔓 Biometric Touch ID</span>
+            <span class="onboarding-pill">🚀 App Can Be Started</span>
           </div>
         </div>
       </div>
 
-      <!-- Flowchart Chain: First Time Setup -->
+      <!-- FLOW 02: HOME SCREEN & NAVIGATION ARCHITECTURE -->
+      <div style="font-size: 15px; font-weight: 800; color: var(--text-main); margin: 30px 0 6px;">
+        Flow 02: Home Screen Sanctuary Architecture & Navigation
+      </div>
+      <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 14px;">
+        Upon entering, the user lands on the Home Screen. The centerpiece is the large microphone button. On top is the flexible Date/Month/Year selector and Top-Right Settings; beneath the mic sits the 4-option navigation dock:
+      </p>
+
+      <!-- SIDE-BY-SIDE BLUEPRINT: HOME SCREEN & RECORDING JOURNAL PAGE -->
+      <div class="screen-wireframe-grid">
+        
+        <!-- Blueprint A: Home Screen -->
+        <div class="mini-screen-card">
+          <span class="mini-screen-badge">Screen 01: Home Screen Sanctuary</span>
+          <h4 class="mini-screen-title">Top Date Ribbon, Center Mic &amp; 4-Button Dock</h4>
+          
+          <div class="mini-phone-wireframe">
+            <!-- Topbar with Date Selector and Top-Right Settings -->
+            <div class="wireframe-topbar">
+              <div class="wireframe-date-chip">
+                <span>📅</span>
+                <strong>14 OCT 2026</strong>
+                <span style="font-size: 9px; color: var(--accent-caramel);">▾ (Switch Date)</span>
+              </div>
+              <div class="wireframe-settings-btn">
+                ⚙️ Settings
+              </div>
+            </div>
+
+            <!-- Date Switcher Feature Note -->
+            <div style="font-size: 9.5px; color: var(--text-muted); margin-bottom: 10px; line-height: 1.4; background: #FFFFFF; padding: 6px 8px; border-radius: 6px; border: 1px dashed var(--border);">
+              <strong>Date, Month, Year Switcher:</strong> Defaults to the recording date (today). If you want to record the previous day's diary, switch dates effortlessly!
+            </div>
+
+            <!-- Main Element: Huge Microphone Option -->
+            <div class="wireframe-mic-stage">
+              <div class="wireframe-mic-circle">
+                🎙️
+              </div>
+              <div class="wireframe-mic-title">Large Microphone (Core Element)</div>
+              <div class="wireframe-mic-caption">Tap to start recording &amp; transition to Journal Book Page</div>
+            </div>
+
+            <!-- Options Under the Microphone: 4-Button Bottom Dock -->
+            <div class="wireframe-bottom-dock">
+              <div class="dock-slot active">
+                <span>🏠</span>
+                Home
+              </div>
+              <div class="dock-slot">
+                <span>🔍</span>
+                Search
+              </div>
+              <div class="dock-slot">
+                <span>👤</span>
+                Profile
+              </div>
+              <div class="dock-slot">
+                <span>✂️</span>
+                Tear Page
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blueprint B: Journal Book Page During Recording -->
+        <div class="mini-screen-card">
+          <span class="mini-screen-badge" style="background: var(--accent); color: #FFFDF9;">Screen 02: Journal Book Page</span>
+          <h4 class="mini-screen-title">Theme-Adaptive Journal Page During Recording</h4>
+          
+          <div class="mini-phone-wireframe">
+            <!-- Page Topbar -->
+            <div class="wireframe-topbar">
+              <span style="font-size: 10px; font-weight: 700; color: var(--text-main);">📖 TO MYSELF — 14 Oct 2026</span>
+              <span style="font-size: 9.5px; color: var(--accent); font-weight: 700;">Simple / Vibrant Theme</span>
+            </div>
+
+            <div class="wireframe-journal-page">
+              <!-- Keywords Tagging Bar -->
+              <div class="journal-keyword-bar">
+                <span style="font-size: 9px; font-weight: 700; color: var(--text-muted);">Keywords:</span>
+                <span class="keyword-pill">#nift</span>
+                <span class="keyword-pill">#juryday</span>
+                <span class="keyword-pill">#fashion</span>
+                <span class="keyword-pill">+ add keyword</span>
+              </div>
+
+              <!-- Pinned Picture Slot -->
+              <div class="polaroid-mini-slot">
+                <span>📸</span>
+                <span>Photo / Polaroid Attached</span>
+                <span style="font-size: 8.5px; color: var(--accent-caramel);">[Pinned with Clip]</span>
+              </div>
+
+              <!-- Ruled Speech Lines -->
+              <div class="journal-ruled-line" style="font-weight: 700;">
+                ഇന്ന് കോളേജിൽ വച്ച് ജൂറി കഴിഞ്ഞു...
+              </div>
+              <div class="journal-ruled-line">
+                Presented fashion design portfolio. Jury gave great feedback...
+              </div>
+              <div class="journal-ruled-line" style="color: var(--accent-caramel); font-style: italic;">
+                [Live voice typesetting into clean editorial typography...]
+              </div>
+
+              <!-- 30-Day Default Audio Cache Pill -->
+              <div class="audio-cache-status-pill" style="margin-top: 10px;">
+                <span>🎙️ Voice Record (Saved 1 Month Default)</span>
+                <span style="color: var(--accent-gold); font-size: 8.5px;">🌟 Star to Keep</span>
+              </div>
+
+              <!-- Swipe to Save Button -->
+              <div class="swipe-save-mini-track">
+                <span>👉 Swipe record button</span>
+                <span style="color: var(--accent-gold);">"Another Day Kept ✨"</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FLOW 03: RECORDING, KEYWORDS & SWIPE-TO-SAVE RITUAL -->
       <div class="taskflow-wrap">
-        <div style="font-size: 12.5px; font-weight: 700; margin-bottom: 8px; color: var(--accent-caramel);">
-          Sequential Onboarding Flowchart (Cover ➔ Setup ➔ App Launch)
+        <div style="font-size: 13.5px; font-weight: 800; margin-bottom: 8px; color: var(--text-main);">
+          Flow 03: The Complete Recording Interaction Lifecycle
         </div>
         <div class="flow-chain-biotic">
-          <div class="flow-node-biotic">Diary Front Cover</div>
+          <div class="flow-node-biotic">Tap Large Mic on Home Screen</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Tap "GET STARTED ➔"</div>
+          <div class="flow-node-biotic">Auto-Transition to Open Journal Page</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Page 1: Identity & Photo</div>
+          <div class="flow-node-biotic">Display Active Theme (Simple / Vibrant)</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Page 2: Theme Selection</div>
+          <div class="flow-node-biotic">Dictate Freely (Live Speech-to-Text)</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Page 3: Set 4-Digit Password</div>
+          <div class="flow-node-biotic">Add Keywords (#tags) &amp; Picture</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent); color: #FFFDF9;">🔓 Clasp Unsnaps ➔ Enter Sanctuary Hub</div>
+          <div class="flow-node-biotic" style="background: var(--accent); color: #FFFDF9;">Swipe Record Button ➔ "Another Day Kept ✨"</div>
         </div>
       </div>
 
-      <!-- FLOW 02: Returning User Login Flow -->
+      <!-- FLOW 04: SEARCH & 1-MONTH AUDIO PRESERVATION -->
       <div class="taskflow-wrap" style="margin-top: 24px;">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">
-          Flow 02: Returning User Instant Authentication (Login / Sign In)
+        <div style="font-size: 13.5px; font-weight: 800; margin-bottom: 8px; color: var(--text-main);">
+          Flow 04: Retrospective Keyword Search &amp; Permanent Audio Vaulting
         </div>
         <div class="flow-chain-biotic">
-          <div class="flow-node-biotic">Diary Front Cover</div>
+          <div class="flow-node-biotic">Tap "Search" in Bottom Dock</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Tap "LOGIN / SIGN IN"</div>
+          <div class="flow-node-biotic">Type Keyword (#juryday / #travel)</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Passcode Pad (Enter 4-Digit PIN)</div>
+          <div class="flow-node-biotic">Filter by Specific Date / Month / Year</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">PIN Verified / Biometric Match</div>
+          <div class="flow-node-biotic">Open Historic Journal Book Page</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent); color: #FFFDF9;">Direct Entry to Home Sanctuary Hub</div>
+          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent-gold);">
+            Like the Audio? ➔ Tap "Save for Long Run" (Permanent Vault 🌟)
+          </div>
         </div>
       </div>
 
-      <!-- FLOW 03: 60s Bedtime Voice Typesetting -->
+      <!-- FLOW 05: TEAR A PAGE FROM JOURNAL KEEPSAKE -->
       <div class="taskflow-wrap" style="margin-top: 24px;">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">
-          Flow 03: Bedtime 60-Second Voice Typesetting Ritual
+        <div style="font-size: 13.5px; font-weight: 800; margin-bottom: 8px; color: var(--text-main);">
+          Flow 05: "Tear a Page from Journal" Keepsake Flow
         </div>
         <div class="flow-chain-biotic">
-          <div class="flow-node-biotic">Home Sanctuary Hub</div>
+          <div class="flow-node-biotic">Tap "Tear Page" in Bottom Dock</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Daily Studio</div>
+          <div class="flow-node-biotic">Select Daily Entry to Detach</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Tap Central Pulsating Mic</div>
+          <div class="flow-node-biotic">Perforated Tear Line Animation ✂️</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Dictate Freely (up to 60s)</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Live Speech on Cream Paper</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Swipe-to-Save Slider</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">"Another day kept ✨"</div>
+          <div class="flow-node-biotic" style="background: var(--accent); color: #FFFDF9;">
+            Export as Vintage Souvenir Letter / Memory Keepsake
+          </div>
         </div>
       </div>
 
-      <!-- FLOW 04: 6-Month Retrospective Keyword Search -->
-      <div class="taskflow-wrap" style="margin-top: 24px;">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">
-          Flow 04: 6-Month Retrospective Keyword & Voice Capsule Search
-        </div>
-        <div class="flow-chain-biotic">
-          <div class="flow-node-biotic">Home Sanctuary Hub</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Click Search Tab</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Enter Keyword (#Housewarming)</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Filter 6 Months Ago</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Select Memory Entry</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Replay Saved Audio Capsule 🎙️</div>
-        </div>
-      </div>
     </section>
 
     <div class="section-divider"></div>
@@ -2281,36 +2626,36 @@
       <h2 class="section-title">Card Sorting</h2>
       <div class="card-sorting-row">
         <div class="sorting-white-card">
-          <h5>Daily Studio</h5>
-          <li>60s Voice Dictation</li>
-          <li>28px Ruled Notebook</li>
-          <li>Pinned Photo Slots</li>
-          <li>Washi Masking Tapes</li>
-          <li>Swipe-to-Save Slider</li>
+          <h5>Home Screen Hub</h5>
+          <li>Large Central Microphone</li>
+          <li>Date, Month, Year Switcher</li>
+          <li>Today vs. Previous Day Backfill</li>
+          <li>Top-Right Settings (Theme Switch)</li>
+          <li>4-Option Bottom Navigation Dock</li>
         </div>
         <div class="sorting-white-card">
-          <h5>Retrospective</h5>
-          <li>Horizontal Date Ribbon</li>
-          <li>Monthly Calendar View</li>
-          <li>6-Month Past Filter</li>
-          <li>Keyword Tagging (#)</li>
-          <li>Replay Voice Capsule</li>
+          <h5>Journal Book Page</h5>
+          <li>Theme-Adaptive Styling</li>
+          <li>Live Voice Typesetting</li>
+          <li>Keywords Indexing Bar (#)</li>
+          <li>Add Picture / Pinned Polaroid</li>
+          <li>Swipe to Save: "Another Day Kept ✨"</li>
         </div>
         <div class="sorting-white-card">
-          <h5>Manifestation</h5>
-          <li>Vision Board Canvas</li>
-          <li>Work-for-Dreams Intention</li>
-          <li>Caring Check-In Nudges</li>
-          <li>Milestone Annual Loops</li>
-          <li>Tear a Page Keepsake</li>
+          <h5>Search &amp; Audio Vault</h5>
+          <li>Keyword Tag Lookup</li>
+          <li>Date / Month / Year Filters</li>
+          <li>1-Month Default Audio Cache</li>
+          <li>"Save for Long Run" Permanent Star (🌟)</li>
+          <li>Full Audio Replay Capsule</li>
         </div>
         <div class="sorting-white-card">
-          <h5>Security & Vault</h5>
-          <li>4-Digit Passcode Pad</li>
-          <li>Biometric Touch ID</li>
-          <li>30-Day Audio Pruning</li>
-          <li>Starred (🌟) Audio Vault</li>
-          <li>100% Free Forever Local</li>
+          <h5>Keepsakes &amp; Security</h5>
+          <li>Tear a Page from Journal</li>
+          <li>Vintage Souvenir Letter Export</li>
+          <li>Already-Logged-In Smart Bypass</li>
+          <li>3-Stage Setup (Bio, Theme, PIN)</li>
+          <li>4-Digit Client-Side Web Crypto</li>
         </div>
       </div>
     </section>
@@ -2321,45 +2666,50 @@
     <section>
       <h2 class="section-title">Information Architecture</h2>
       <div class="ia-tree-container">
-        <div class="ia-node-pill" style="font-size: 13px; padding: 8px 22px;">00. Diary Front Cover (Dual Action: "GET STARTED" | "LOGIN / SIGN IN")</div>
+        <div class="ia-node-pill" style="font-size: 13px; padding: 8px 22px;">00. Diary Front Cover (Tactile Leather Book)</div>
         
-        <div style="display: flex; justify-content: space-around; max-width: 550px; margin: 10px auto;">
-          <div style="color: var(--accent-caramel); font-size: 11.5px; font-weight: 700;">[New User: 3-Stage Setup] ↓</div>
-          <div style="color: var(--accent-caramel); font-size: 11.5px; font-weight: 700;">[Returning: Direct Passcode] ↓</div>
+        <div style="display: flex; justify-content: space-around; max-width: 650px; margin: 10px auto;">
+          <div style="color: var(--accent-caramel); font-size: 11px; font-weight: 700;">[New: 3-Stage Setup] ↓</div>
+          <div style="color: var(--accent-caramel); font-size: 11px; font-weight: 700;">[Already Logged In: Bypass] ↓</div>
+          <div style="color: var(--accent-caramel); font-size: 11px; font-weight: 700;">[Locked: 4-Digit PIN] ↓</div>
         </div>
 
-        <div style="display: grid; grid-template-columns: 1.8fr 1fr; gap: 12px; margin: 0 auto 14px; max-width: 650px;">
-          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 8px; padding: 10px 12px; font-size: 11px; text-align: left;">
-            <strong style="color: var(--text-main); display: block; margin-bottom: 3px;">3-Stage Onboarding Flow:</strong>
-            1. Identity: Name, Age, Language, About Me, Photo<br>
-            2. Theme: Simple Cognac vs. Vibrant Pastel Shades<br>
-            3. Security: Set 4-Digit Passcode & Vault
+        <div style="display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 10px; margin: 0 auto 14px; max-width: 720px;">
+          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 8px; padding: 8px 10px; font-size: 10.5px; text-align: left;">
+            <strong style="color: var(--text-main); display: block; margin-bottom: 2px;">1. 3-Stage Setup:</strong>
+            Identity &amp; Photo ➔ Theme Selection ➔ Set 4-Digit PIN
           </div>
-          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent-caramel); border-radius: 8px; padding: 10px 12px; font-size: 11px; text-align: left;">
-            <strong style="color: var(--text-main); display: block; margin-bottom: 3px;">Instant Login:</strong>
-            Enter 4-Digit PIN Pad ➔ Web Crypto verify ➔ Direct Unlock
+          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent-caramel); border-radius: 8px; padding: 8px 10px; font-size: 10.5px; text-align: left;">
+            <strong style="color: var(--text-main); display: block; margin-bottom: 2px;">2. Already Logged In:</strong>
+            Tap "Get Started" ➔ Instant Home Screen Bypass
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent-espresso); border-radius: 8px; padding: 8px 10px; font-size: 10.5px; text-align: left;">
+            <strong style="color: var(--text-main); display: block; margin-bottom: 2px;">3. Instant Login:</strong>
+            Tap "Login / Sign In" ➔ Keypad ➔ &lt;100ms Unlock
           </div>
         </div>
 
         <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: var(--accent-caramel);">↓</div>
-        <div class="ia-node-pill" style="background: var(--accent); font-size: 13px; padding: 8px 22px;">Home Sanctuary Hub (Main App Interface)</div>
+        <div class="ia-node-pill" style="background: var(--accent); font-size: 13px; padding: 8px 22px;">
+          Home Screen (Top Date Switcher, Top-Right Settings &amp; Large Center Mic)
+        </div>
 
-        <div class="ia-subnode-grid">
+        <div class="ia-subnode-grid" style="grid-template-columns: repeat(4, 1fr);">
           <div class="ia-box">
-            Daily Studio Canvas
-            <span>• 60s Voice Mic<br>• Lined Paper<br>• Photo Clips & Tape<br>• Swipe-to-Save</span>
+            🎙️ Large Mic ➔ Journal Page
+            <span>• Theme Applied<br>• Speech Transcribing<br>• Keywords Bar<br>• Add Picture Slot<br>• Swipe "Another Day Kept"</span>
           </div>
           <div class="ia-box">
-            Retrospective Search
-            <span>• Date Ribbon<br>• 6-Month Filter<br>• Keyword Index<br>• Audio Replay</span>
+            🔍 Search &amp; Audio Vault
+            <span>• Keyword Tag Lookup<br>• Date Switcher Filter<br>• 1-Month Default Cache<br>• "Save for Long Run" (🌟)</span>
           </div>
           <div class="ia-box">
-            Manifestation Board
-            <span>• Vision Post-Its<br>• Milestone Loops<br>• Caring Nudges<br>• Tear a Page</span>
+            👤 Profile &amp; Settings
+            <span>• Pen Name &amp; Photo<br>• Preferred Language<br>• Theme Toggle: Simple vs. Vibrant Pastel</span>
           </div>
           <div class="ia-box">
-            Profile & Vault
-            <span>• PIN Passcode<br>• Audio Prune Cache<br>• Starred Vault<br>• Theme Toggle</span>
+            ✂️ Tear a Page
+            <span>• Perforated Edge Snap<br>• Keepsake Letter<br>• Souvenir Export<br>• 100% Free Forever</span>
           </div>
         </div>
       </div>
@@ -2489,8 +2839,24 @@
             <p>Gold-outlined lock button (👤 | LOGIN / SIGN IN) with subtle user silhouette providing immediate security entry.</p>
           </li>
           <li class="callout-item">
-            <h5>Bedtime Voice Mic</h5>
-            <p>Central 1-tap pulsating audio trigger that records thoughts in 60s and streams them onto paper.</p>
+            <h5>Large Centerpiece Microphone</h5>
+            <p>The primary element of the app: an oversized pulsating audio trigger on the Home Screen that starts recording and opens the Journal Book Page.</p>
+          </li>
+          <li class="callout-item">
+            <h5>Date / Month / Year Switcher</h5>
+            <p>Top header selector defaulting to today's date, switchable to previous days for seamless diary backfilling.</p>
+          </li>
+          <li class="callout-item">
+            <h5>4-Option Navigation Dock</h5>
+            <p>Under the mic: Home (Sanctuary Hub), Search (Keywords &amp; Audio Vault), Profile (Bio &amp; Photo), and Tear a Page from Journal.</p>
+          </li>
+          <li class="callout-item">
+            <h5>Swipe Record Button ("Another Day Kept")</h5>
+            <p>Analog tactile slider finishing the recording with the calming caption: <em>"Another Day Kept ✨"</em>, saving under the selected date.</p>
+          </li>
+          <li class="callout-item">
+            <h5>1-Month Default Voice Cache &amp; Vault</h5>
+            <p>Audio is saved locally for 1 month by default; users can star recordings in Search to keep them permanently for the long run.</p>
           </li>
         </ul>
       </div>

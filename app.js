@@ -255,6 +255,11 @@
     dockBtnStudio: document.getElementById('dockBtnStudio'),
     dockBtnProfile: document.getElementById('dockBtnProfile'),
     dockBtnKeepsakes: document.getElementById('dockBtnKeepsakes'),
+    dockBtnTearPage: document.getElementById('dockBtnTearPage'),
+    inputActiveJournalDate: document.getElementById('inputActiveJournalDate'),
+    btnPrevDay: document.getElementById('btnPrevDay'),
+    btnNextDay: document.getElementById('btnNextDay'),
+    btnToday: document.getElementById('btnToday'),
     
     // Viewport Mode Buttons
     btnModeDesk: document.getElementById('btnModeDesk'),
@@ -1652,6 +1657,64 @@
     if (DOM.dockBtnKeepsakes) {
       DOM.dockBtnKeepsakes.addEventListener('click', () => {
         navigateTo('screenVision');
+      });
+    }
+    if (DOM.dockBtnTearPage) {
+      DOM.dockBtnTearPage.addEventListener('click', () => {
+        loadEntryIntoCanvas(state.activeEntryId);
+        openTearModal();
+      });
+    }
+
+    // Active Journal Date Switcher (Day, Month, Year Selection & Backfill)
+    if (DOM.inputActiveJournalDate) {
+      DOM.inputActiveJournalDate.addEventListener('change', (e) => {
+        const val = e.target.value;
+        if (val) {
+          state.selectedCalDate = val;
+          const d = new Date(val + 'T00:00:00');
+          const formatted = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+          if (DOM.canvasDateDisplay) DOM.canvasDateDisplay.textContent = formatted;
+          if (DOM.sheetDateDisplay) DOM.sheetDateDisplay.textContent = formatted;
+          showToast(`Selected date: ${formatted}. Ready to record or backfill!`);
+        }
+      });
+    }
+
+    if (DOM.btnPrevDay) {
+      DOM.btnPrevDay.addEventListener('click', () => {
+        const dateInput = DOM.inputActiveJournalDate;
+        let curr = new Date((dateInput && dateInput.value) ? dateInput.value + 'T00:00:00' : '2026-10-14T00:00:00');
+        curr.setDate(curr.getDate() - 1);
+        const iso = curr.toISOString().split('T')[0];
+        if (dateInput) {
+          dateInput.value = iso;
+          dateInput.dispatchEvent(new Event('change'));
+        }
+      });
+    }
+
+    if (DOM.btnNextDay) {
+      DOM.btnNextDay.addEventListener('click', () => {
+        const dateInput = DOM.inputActiveJournalDate;
+        let curr = new Date((dateInput && dateInput.value) ? dateInput.value + 'T00:00:00' : '2026-10-14T00:00:00');
+        curr.setDate(curr.getDate() + 1);
+        const iso = curr.toISOString().split('T')[0];
+        if (dateInput) {
+          dateInput.value = iso;
+          dateInput.dispatchEvent(new Event('change'));
+        }
+      });
+    }
+
+    if (DOM.btnToday) {
+      DOM.btnToday.addEventListener('click', () => {
+        const todayIso = new Date().toISOString().split('T')[0];
+        if (DOM.inputActiveJournalDate) {
+          DOM.inputActiveJournalDate.value = todayIso;
+          DOM.inputActiveJournalDate.dispatchEvent(new Event('change'));
+        }
+        showToast("Jumped to today's date");
       });
     }
 
