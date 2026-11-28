@@ -212,6 +212,64 @@
       max-width: 180px;
       height: auto;
     }
+    /* Detailed Feature Cards & Rationale */
+    .feature-card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    @media (max-width: 650px) {
+      .feature-card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .feature-card {
+      background: #F8F9FA;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .feature-card h4 {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #111111;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .feature-card p {
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    /* User Journey Table */
+    .journey-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 11.5px;
+    }
+    .journey-table th {
+      background: #111111;
+      color: #FFFFFF;
+      padding: 8px 10px;
+      text-align: left;
+      font-weight: 700;
+      font-size: 11px;
+    }
+    .journey-table td {
+      border: 1px solid #ECECEC;
+      padding: 8px 10px;
+      vertical-align: top;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .journey-table tr:nth-child(even) td {
+      background: #F9F9FB;
+    }
 
     /* 05. MY ROLE (Exact Biotic Milk Solid Black Rounded Pills) */
     .role-grid {
@@ -968,17 +1026,57 @@
     <!-- 02. PROBLEM STATEMENT -->
     <section>
       <h2 class="section-title">Problem Statement</h2>
-      <p class="section-desc">
-        In today’s fast-paced world, people have largely stopped writing in physical paper diaries because they lack the time and energy to sit with pens and glue sticks after exhausting workdays. Default smartphone Notes apps feel cold, sterile, and clinical—like office spreadsheets or grocery lists. Existing commercial diary apps force childish cartoon stickers, inject intrusive AI bots into private thoughts, or lock personal reflections behind aggressive <strong>$9.99/month subscription paywalls</strong>.
+      <p class="section-desc" style="margin-bottom: 16px;">
+        In today’s hyper-accelerated world, people have largely stopped writing in physical paper diaries because they lack the time and energy to sit with pens and glue sticks after exhausting workdays. We synthesized four core friction points:
       </p>
+
+      <div class="feature-card-grid">
+        <div class="feature-card">
+          <h4><span>🥱</span> 1. End-of-Day Physical Fatigue</h4>
+          <p>After 9-hour coding shifts, hospital rounds, or studio juries, hands ache and eyes burn. Sitting upright at a desk with a pen and book feels like an exhausting chore.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>📱</span> 2. Cold & Sterile Notes Apps</h4>
+          <p>Default smartphone Notes apps feel clinical and emotionless—like grocery checklists or office spreadsheets. They lack tactile soul, paper warmth, and turning-page magic.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>🤖</span> 3. Invasive AI Surveillance</h4>
+          <p>Modern diary apps push intrusive AI chatbots that summarize, analyze, and judge private emotional vulnerabilities, destroying the trust required for honest journaling.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>💳</span> 4. Predatory $9.99/Mo Paywalls</h4>
+          <p>Commercial diary platforms lock personal memories behind aggressive subscription paywalls. Users face the indignity of paying rent to access their own life stories.</p>
+        </div>
+      </div>
     </section>
+
+    <div class="section-divider"></div>
 
     <!-- 03. POSSIBLE SOLUTION -->
     <section>
       <h2 class="section-title">Possible Solution</h2>
-      <p class="section-desc">
-        <strong>TO MYSELF</strong> bridges tactile publication-grade craftsmanship with seamless voice dictation. Users speak their daily memories in 60 seconds before sleeping without typing. Features 100% free local storage (Zero AI interference, zero cloud server costs), tactile stationery (cognac leather, crumpled parchment, wire clips, washi tape), an action-driven Manifestation Board (<em>"work for what you manifest"</em>), and 6-month retrospective time-travel keyword search.
+      <p class="section-desc" style="margin-bottom: 16px;">
+        <strong>TO MYSELF</strong> reclaims the lost human ritual of daily reflection through a voice-first editorial publication model that requires zero typing and zero subscription fees:
       </p>
+
+      <div class="feature-card-grid">
+        <div class="feature-card">
+          <h4><span>🎙️</span> 1. Bedtime 60s Voice Typesetting</h4>
+          <p>Users tap a single central mic and speak freely while resting in bed or finishing chores. Words stream live onto ruled cream paper without typing fatigue.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>📖</span> 2. Publication-Grade Skeuomorphism</h4>
+          <p>Authentic cognac leather binding, 5 raised spine ribs, brass clasp snaps, torn parchment paper, polaroid photo frames pinned with wire clips, and washi tape.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>🛡️</span> 3. Guaranteed Zero AI Intrusion</h4>
+          <p>100% human authenticity. No machine learning models reading, scoring, or analyzing private thoughts—ensuring absolute psychological safety.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>♾️</span> 4. 100% Free Forever Local Storage</h4>
+          <p>All reflections and audio are encrypted directly on the client device using IndexedDB and Web Crypto standards. Zero cloud databases mean zero subscriptions forever.</p>
+        </div>
+      </div>
     </section>
 
     <div class="section-divider"></div>
@@ -1399,6 +1497,35 @@
           <p>Guilty about abandoning childhood writing habits; fatigued by screens, but deeply relieved and cathartic when speaking for 60 seconds.</p>
         </div>
       </div>
+      <!-- USER JOURNEY MAP -->
+      <div class="research-subheading" style="margin-top: 24px;">User Journey Map (Experience Lifecycle)</div>
+      <table class="journey-table">
+        <thead>
+          <tr>
+            <th style="width: 15%;">Stage</th>
+            <th style="width: 25%;">1. Workday Sprint</th>
+            <th style="width: 20%;">2. Evening Chores</th>
+            <th style="width: 20%;">3. Bedtime Fatigue</th>
+            <th style="width: 20%;">4. TO MYSELF 60s</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight: 700; color: #111;">Sandra (26)<br>Remote SWE</td>
+            <td>Stares at dual screens debugging code for 9 hours. Wrist aches.</td>
+            <td>Cooks dinner, makes evening tea. Hands are wet and busy.</td>
+            <td>Lies in bed. Remembers childhood diary habit. Typing feels like work.</td>
+            <td>Taps central mic, speaks in Malayalam/English. Words typeset live. Peaceful sleep.</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 700; color: #111;">Ujjwal (22)<br>Nurse Abroad</td>
+            <td>12-hour hospital shift in Munich, patient care, language exams.</td>
+            <td>Freezing commute on S-Bahn train. Heavy emotional exhaustion.</td>
+            <td>Eats solitary dinner. Wants to share day without burdening friends.</td>
+            <td>Records 60s voice capsule, stars (🌟) milestone. Replays past audio with pride.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <div class="section-divider"></div>
@@ -1518,6 +1645,40 @@
           </div>
         </div>
       </div>
+
+      <!-- DUAL MODE ARCHITECTURE -->
+      <div class="research-subheading" style="margin-top: 24px;">Light Mode vs. Dark Mode Systems</div>
+      <table class="journey-table">
+        <thead>
+          <tr>
+            <th style="width: 25%;">Feature Element</th>
+            <th style="width: 37%;">Light Mode (Warm Cognac)</th>
+            <th style="width: 38%;">Dark Mode (Nocturne Espresso)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight: 700; color: #111;">Primary Use Case</td>
+            <td>Daytime reflections, cafe scrapbooking, photo collage.</td>
+            <td>Bedtime voice journaling in dark bedrooms before sleep.</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 700; color: #111;">Book Base & Paper</td>
+            <td>Warm Saddle Cognac Leather (#4A2514) on Cream Paper (#FDFBF7).</td>
+            <td>Deep Midnight Espresso (#1A0D07) on Smoked Paper (#1E1B18).</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 700; color: #111;">Typography Ink</td>
+            <td>Sepia Diary Ink (#381E12) with 28px notebook rules.</td>
+            <td>Luminous Gold Parchment (#EADCC9) with amber low-light rules.</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 700; color: #111;">Circadian Impact</td>
+            <td>Non-glare natural daylight reading contrast.</td>
+            <td>Zero blue-light emission; protects bedtime melatonin.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <div class="section-divider"></div>
@@ -1664,7 +1825,32 @@
 
     <div class="section-divider"></div>
 
-    <!-- 16. FOOTER (Exact Biotic Milk Silhouette & Copy) -->
+    <!-- 16. KEY LEARNINGS & CONCLUSION -->
+    <section>
+      <h2 class="section-title">Key Learnings & Impact</h2>
+      <div class="feature-card-grid">
+        <div class="feature-card">
+          <h4><span>💡</span> 1. Voice Breaks the Fatigue Barrier</h4>
+          <p>Enabling users to dictate their day in 60 seconds without typing eliminates the single biggest obstacle to daily journaling: bedtime exhaustion.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>🛡️</span> 2. Zero AI Restores Vulnerability</h4>
+          <p>Honest personal journaling requires complete psychological safety. Banning AI summarizers ensures users reflect with 100% genuine emotional vulnerability.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>♾️</span> 3. Sovereign Memories Must Not Be Rented</h4>
+          <p>Personal memories should never be leased. A local-first, zero-cloud architecture protects users from predatory recurring subscription paywalls forever.</p>
+        </div>
+        <div class="feature-card">
+          <h4><span>🎨</span> 4. Skeuomorphic Publication Craft</h4>
+          <p>Tactile physical materials (cognac leather, raised spine ribs, gold clasps, and washi tape) provide an emotional dignity that sterile flat cards cannot match.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 17. FOOTER (Exact Biotic Milk Silhouette & Copy) -->
     <footer class="biotic-footer">
       <div class="footer-illus-box">
         <svg viewBox="0 0 120 100" fill="#111111">
