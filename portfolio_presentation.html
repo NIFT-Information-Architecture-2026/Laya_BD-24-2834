@@ -960,6 +960,66 @@
       color: var(--accent-caramel);
     }
 
+    /* Onboarding Flow 3-Step Cards */
+    .onboarding-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 18px 0 24px;
+    }
+    @media (max-width: 720px) {
+      .onboarding-steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .onboarding-step-card {
+      background: #F7F1E8;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 16px;
+      position: relative;
+      border-top: 3.5px solid var(--accent);
+      box-shadow: 0 4px 15px rgba(42, 22, 14, 0.04);
+    }
+    .onboarding-step-num {
+      display: inline-block;
+      background: var(--accent-espresso);
+      color: var(--accent-gold);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 3px 8px;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .onboarding-step-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+    .onboarding-step-desc {
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .onboarding-items-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .onboarding-pill {
+      font-size: 9.5px;
+      font-weight: 700;
+      background: #FFFFFF;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
     /* 11. CARD SORTING (4 Clean Cards) */
     .card-sorting-row {
       display: grid;
@@ -2073,35 +2133,133 @@
 
     <div class="section-divider"></div>
 
-    <!-- 10. TASK FLOW -->
+    <!-- 10. TASK FLOW & USER ONBOARDING ARCHITECTURE -->
     <section>
-      <h2 class="section-title">Task Flow</h2>
-      
+      <h2 class="section-title">User Flow & Task Architecture</h2>
+      <p class="section-desc">
+        The user journey is anchored in an authentic physical diary metaphor. Access is intuitively partitioned on the leather cover: first-time journalers complete a structured 3-stage setup to craft their identity, choose their aesthetic theme, and lock their vault; returning journalers bypass setup with immediate 4-digit passcode authentication.
+      </p>
+
+      <!-- FLOW 01: 3-STAGE EDITORIAL ONBOARDING PIPELINE -->
+      <div style="font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">
+        Flow 01: 3-Stage Editorial Onboarding & Access Flow (First-Time Setup)
+      </div>
+      <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 14px;">
+        First-time users click <strong>GET STARTED ➔</strong> on the Front Cover and progress through three sequential, distraction-free setup stages before entering the diary sanctuary:
+      </p>
+
+      <div class="onboarding-steps-grid">
+        <div class="onboarding-step-card">
+          <div class="onboarding-step-num">Step 01 / 03</div>
+          <div class="onboarding-step-title">Personal Identity Details</div>
+          <div class="onboarding-step-desc">
+            The classic "This Journal Belongs To" sheet where users establish their emotional ownership and conversational dialect.
+          </div>
+          <div class="onboarding-items-pills">
+            <span class="onboarding-pill">👤 Name</span>
+            <span class="onboarding-pill">🎂 Age</span>
+            <span class="onboarding-pill">🌐 Preferred Language</span>
+            <span class="onboarding-pill">✍️ About Me / Daily Intention</span>
+            <span class="onboarding-pill">📸 Profile Photo / Polaroid</span>
+          </div>
+        </div>
+
+        <div class="onboarding-step-card">
+          <div class="onboarding-step-num">Step 02 / 03</div>
+          <div class="onboarding-step-title">Journal Theme Selection</div>
+          <div class="onboarding-step-desc">
+            Users select their aesthetic ambiance according to their personality, mood, and visual storytelling preference.
+          </div>
+          <div class="onboarding-items-pills">
+            <span class="onboarding-pill">📖 Simple Theme (Cognac & Cream)</span>
+            <span class="onboarding-pill">🎨 Vibrant Pastel Shades Journal</span>
+            <span class="onboarding-pill">🏷️ Washi Tape Accents</span>
+            <span class="onboarding-pill">📎 Wire Paperclips</span>
+          </div>
+        </div>
+
+        <div class="onboarding-step-card">
+          <div class="onboarding-step-num">Step 03 / 03</div>
+          <div class="onboarding-step-title">Passcode & Vault Setting</div>
+          <div class="onboarding-step-desc">
+            Creating a secure 4-digit PIN lock and optional biometric Touch ID to guard private thoughts before entering the diary.
+          </div>
+          <div class="onboarding-items-pills">
+            <span class="onboarding-pill">🔢 4-Digit Numeric PIN</span>
+            <span class="onboarding-pill">🔑 Password Memory Clue</span>
+            <span class="onboarding-pill">🛡️ Client-Side Web Crypto</span>
+            <span class="onboarding-pill">🔓 Biometric Touch ID</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flowchart Chain: First Time Setup -->
       <div class="taskflow-wrap">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">The Process of 60-Second Bedtime Voice Typesetting</div>
+        <div style="font-size: 12.5px; font-weight: 700; margin-bottom: 8px; color: var(--accent-caramel);">
+          Sequential Onboarding Flowchart (Cover ➔ Setup ➔ App Launch)
+        </div>
         <div class="flow-chain-biotic">
-          <div class="flow-node-biotic">Start App</div>
+          <div class="flow-node-biotic">Diary Front Cover</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Home Page</div>
+          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Tap "GET STARTED ➔"</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Tap Central Mic</div>
+          <div class="flow-node-biotic">Page 1: Identity & Photo</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Speak Story</div>
+          <div class="flow-node-biotic">Page 2: Theme Selection</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Live Speech on Paper</div>
+          <div class="flow-node-biotic">Page 3: Set 4-Digit Password</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Swipe-to-Save</div>
+          <div class="flow-node-biotic" style="background: var(--accent); color: #FFFDF9;">🔓 Clasp Unsnaps ➔ Enter Sanctuary Hub</div>
+        </div>
+      </div>
+
+      <!-- FLOW 02: Returning User Login Flow -->
+      <div class="taskflow-wrap" style="margin-top: 24px;">
+        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">
+          Flow 02: Returning User Instant Authentication (Login / Sign In)
+        </div>
+        <div class="flow-chain-biotic">
+          <div class="flow-node-biotic">Diary Front Cover</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Tap "LOGIN / SIGN IN"</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">Passcode Pad (Enter 4-Digit PIN)</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">PIN Verified / Biometric Match</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic" style="background: var(--accent); color: #FFFDF9;">Direct Entry to Home Sanctuary Hub</div>
+        </div>
+      </div>
+
+      <!-- FLOW 03: 60s Bedtime Voice Typesetting -->
+      <div class="taskflow-wrap" style="margin-top: 24px;">
+        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">
+          Flow 03: Bedtime 60-Second Voice Typesetting Ritual
+        </div>
+        <div class="flow-chain-biotic">
+          <div class="flow-node-biotic">Home Sanctuary Hub</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">Daily Studio</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">Tap Central Pulsating Mic</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">Dictate Freely (up to 60s)</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">Live Speech on Cream Paper</div>
+          <div class="flow-arrow-biotic">➔</div>
+          <div class="flow-node-biotic">Swipe-to-Save Slider</div>
           <div class="flow-arrow-biotic">➔</div>
           <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">"Another day kept ✨"</div>
         </div>
       </div>
 
+      <!-- FLOW 04: 6-Month Retrospective Keyword Search -->
       <div class="taskflow-wrap" style="margin-top: 24px;">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">The Process of 6-Month Retrospective Keyword Search</div>
+        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">
+          Flow 04: 6-Month Retrospective Keyword & Voice Capsule Search
+        </div>
         <div class="flow-chain-biotic">
-          <div class="flow-node-biotic">Start App</div>
-          <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Home Page</div>
+          <div class="flow-node-biotic">Home Sanctuary Hub</div>
           <div class="flow-arrow-biotic">➔</div>
           <div class="flow-node-biotic">Click Search Tab</div>
           <div class="flow-arrow-biotic">➔</div>
@@ -2109,9 +2267,9 @@
           <div class="flow-arrow-biotic">➔</div>
           <div class="flow-node-biotic">Filter 6 Months Ago</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic">Select Item</div>
+          <div class="flow-node-biotic">Select Memory Entry</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Replay Audio Capsule</div>
+          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Replay Saved Audio Capsule 🎙️</div>
         </div>
       </div>
     </section>
@@ -2163,11 +2321,28 @@
     <section>
       <h2 class="section-title">Information Architecture</h2>
       <div class="ia-tree-container">
-        <div class="ia-node-pill">Start Page (Photorealistic Cognac Cover)</div>
+        <div class="ia-node-pill" style="font-size: 13px; padding: 8px 22px;">00. Diary Front Cover (Dual Action: "GET STARTED" | "LOGIN / SIGN IN")</div>
+        
+        <div style="display: flex; justify-content: space-around; max-width: 550px; margin: 10px auto;">
+          <div style="color: var(--accent-caramel); font-size: 11.5px; font-weight: 700;">[New User: 3-Stage Setup] ↓</div>
+          <div style="color: var(--accent-caramel); font-size: 11.5px; font-weight: 700;">[Returning: Direct Passcode] ↓</div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1.8fr 1fr; gap: 12px; margin: 0 auto 14px; max-width: 650px;">
+          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 8px; padding: 10px 12px; font-size: 11px; text-align: left;">
+            <strong style="color: var(--text-main); display: block; margin-bottom: 3px;">3-Stage Onboarding Flow:</strong>
+            1. Identity: Name, Age, Language, About Me, Photo<br>
+            2. Theme: Simple Cognac vs. Vibrant Pastel Shades<br>
+            3. Security: Set 4-Digit Passcode & Vault
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--accent-caramel); border-radius: 8px; padding: 10px 12px; font-size: 11px; text-align: left;">
+            <strong style="color: var(--text-main); display: block; margin-bottom: 3px;">Instant Login:</strong>
+            Enter 4-Digit PIN Pad ➔ Web Crypto verify ➔ Direct Unlock
+          </div>
+        </div>
+
         <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: var(--accent-caramel);">↓</div>
-        <div class="ia-node-pill" style="background: var(--accent-espresso); border: 1px solid var(--accent-caramel);">Sign up / "This Journal Belongs To" / Passcode Vault</div>
-        <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: var(--accent-caramel);">↓</div>
-        <div class="ia-node-pill" style="background: var(--accent);">Home Sanctuary Hub</div>
+        <div class="ia-node-pill" style="background: var(--accent); font-size: 13px; padding: 8px 22px;">Home Sanctuary Hub (Main App Interface)</div>
 
         <div class="ia-subnode-grid">
           <div class="ia-box">

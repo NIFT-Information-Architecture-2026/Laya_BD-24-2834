@@ -508,21 +508,68 @@ Mainstream diary apps (Day One, Journey, Rosebud) charge **$34.99/year to $12.99
 
 ---
 
-## 18. TASK FLOWS (CORE SCENARIOS)
+## 18. TASK FLOWS & USER ONBOARDING ARCHITECTURE
 
-### Scenario 1: First-Time Onboarding & Passcode Lock
-`[Cognac Cover]` ➔ `[Belongs To Form]` ➔ `[Choose Simple / Vibrant]` ➔ `[Set 4-Digit PIN]` ➔ `[Home Sanctuary]`
-
-### Scenario 2: 60-Second Bedtime Voice Typesetting
-`[Home Sanctuary]` ➔ `[Tap Huge Central Mic]` ➔ `[Speak Story]` ➔ `[Live Words on Lined Paper]` ➔ `[Swipe-to-Save]` ➔ `["Another day kept ✨"]`
-
-### Scenario 3: Creative Physical Scrapbook Collage
-`[Daily Canvas]` ➔ `[Tap Photo Slot (+)]` ➔ `[Pin Polaroid]` ➔ `[Attach Wire Clip]` ➔ `[Apply Pastel Washi Tape]` ➔ `[Save]`
-
-### Scenario 4: Retrospective 6-Month Keyword Time-Travel
-`[Dock Search (🔍)]` ➔ `[Type Keyword (#Housewarming)]` ➔ `[Filter 6 Months Ago]` ➔ `[Open Historic Entry]` ➔ `[Replay Raw Audio Capsule]`
-
----
+```
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│ MASTER ACCESS & ONBOARDING USER FLOW ARCHITECTURE                                      │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ ENTRY GATEWAY: HEIRLOOM DIARY FRONT COVER                                              │
+│ • Photorealistic cognac saddle leather cover with 5 raised spine ribs & brass clasp.   │
+│ • Two primary entry pathways:                                                          │
+│   [Pathway A: First-Time User] ➔ Clicks "GET STARTED ➔" (Initiates 3-Stage Setup)      │
+│   [Pathway B: Returning User]  ➔ Clicks "LOGIN / SIGN IN" (Bypasses setup to Passcode) │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ PATHWAY A: THE 3-STAGE ONBOARDING & SETUP PIPELINE                                     │
+│                                                                                        │
+│ 1. STAGE 1: PERSONAL DETAILS & EDITORIAL IDENTITY ("THIS JOURNAL BELONGS TO")         │
+│    • User arrives at crumpled parchment sheet with 4 rounded pill inputs.              │
+│    • Inputs:                                                                           │
+│      - Name (e.g. "Sandra")                                                            │
+│      - Age (e.g. "26")                                                                 │
+│      - Preferred Language (Dropdown: English + Malayalam / Manglish, Hindi, German, etc.)│
+│      - About Me / Intention (Bio / reflection intention)                               │
+│      - Profile Picture (+ button: upload polaroid snapshot or camera snapshot)         │
+│    • User taps "NEXT ➔" button to proceed.                                             │
+│                                                                                        │
+│ 2. STAGE 2: JOURNAL THEME SELECTION (GENERATIONAL AESTHETICS)                          │
+│    • User chooses their ambient visual language between two bespoke themes:            │
+│      - [Simple Theme]: Rich warm cognac leather, 28px ruled cream paper, sepia ink,    │
+│        classic serif type. Tailored for calm, deep focus, and mature adults.           │
+│      - [Vibrant Pastel Shades Journal Theme]: Playful VIBGYOR / pastel color palette,  │
+│        washi masking tapes, polaroid pinned with wire clips, scrapbook aesthetics.     │
+│        Tailored for creative visual storytellers and young journaling enthusiasts.     │
+│    • User taps "NEXT ➔" pencil-style button to proceed.                                │
+│                                                                                        │
+│ 3. STAGE 3: SECURITY & PASSWORD VAULT SETTING                                          │
+│    • Tactile brass-lined passcode screen with 4 empty gold ring indicators.            │
+│    • User sets a confidential 4-digit numeric passcode on a haptic keypad.             │
+│    • Sets optional memory hint / clue (e.g., "First pet name").                        │
+│    • Optional: Enables biometric Touch ID / Face ID hardware authentication.           │
+│    • Data is encrypted locally on device via browser Web Crypto standards.             │
+│                                                                                        │
+│ 4. ACCESS GRANTED & SANCTUARY LAUNCH:                                                  │
+│    • Digital book clasp makes an audible mechanical snap sound with haptic feedback.   │
+│    • Diary opens smoothly into Home Sanctuary Hub (Daily Studio with 60s Bedtime Mic). │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ PATHWAY B: RETURNING USER INSTANT AUTHENTICATION (LOGIN / SIGN IN)                     │
+│                                                                                        │
+│ • User taps "LOGIN / SIGN IN" directly on the Leather Front Cover.                     │
+│ • Directly displays the 4-digit Passcode Keypad (bypassing onboarding setup).          │
+│ • User inputs 4-digit PIN (or touches biometric sensor).                               │
+│ • Passcode hash verified client-side via IndexedDB in <100ms.                          │
+│ • Immediate access granted directly into Home Sanctuary Hub.                           │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ IN-APP TASK FLOWS:                                                                     │
+│ • Bedtime 60-Second Voice Typesetting:                                                 │
+│   [Home Hub] ➔ [Tap 1-Touch Mic] ➔ [Speak Freely (up to 60s)] ➔ [Words Stream Live]    │
+│   ➔ [Analog Swipe-to-Save Slider] ➔ [Mechanical Commit: "Another day kept ✨"]        │
+│                                                                                        │
+│ • 6-Month Retrospective Time-Travel:                                                   │
+│   [Search Dock (🔍)] ➔ [Filter 6+ Months Ago] ➔ [Type Keyword (#Housewarming)]         │
+│   ➔ [Open Historic Ruled Entry] ➔ [Replay Preserved Voice Capsule Audio 🎙️]            │
+└────────────────────────────────────────────────────────────────────────────────────────┘
+```
 
 ## 19. SKETCHES & WIREFRAME BLUEPRINTS (6 PHYSICAL SHEETS)
 
