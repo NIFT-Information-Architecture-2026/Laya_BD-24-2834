@@ -830,12 +830,28 @@ TO MYSELF is architected around two fundamentally distinct sensory and visual en
 
 ---
 
-## 23. VISUAL DESIGN & SKEUOMORPHIC MATERIALITY
+## 23. VISUAL DESIGN, HIGH-FIDELITY WIREFRAMES & SCREEN MOCKUPS
 
-1. **Raised Leather Spine Ribs:** 5 horizontal raised ribs with dark drop-shadows simulating hand-bound bookbinding.
-2. **Brushed Brass Snap Clasp:** Physical closure that anchors the emotional sense of sealing a private heirloom.
-3. **Hardware Stationery:** Real metal wire paper clips holding polaroids; fibrous translucent washi tape strips with diagonal adhesive cuts.
-4. **Mechanical Swipe-to-Save Rail:** An analog tactile slider that commits speech to paper with physical finality.
+### 23.1 High-Fidelity Editorial Canvas & Perspective Spread
+* **Studio Editorial Desk Environment:** The high-fidelity system is framed as a warm wooden studio workstation, integrating a smartphone displaying live bilingual Malayalam and English voice typesetting alongside authentic analog ephemera.
+* **Analog Stationery Ephemera:** A Polaroid photo snapshot titled *"NIFT Jury Day ✨"* pinned with real washi masking tape, crumpled kraft reminder slips, a vintage brass fountain pen, dark ink droplets, and fresh eucalyptus leaves alongside a warm cup of spiced chai.
+* **Perforated Detachment Line:** A visible diagonal tear line in the top right corner indicating the tactile *"Tear a Page from Journal"* keepsake feature.
+
+### 23.2 Centerpiece Phone Mockup & Callout System
+* **3-Column Visual Design Architecture:** Matching professional design case studies, the primary interface is anchored by an upright smartphone mockup in the center, flanked by precision callout annotations:
+  - **Left Callouts:** 5 Raised Leather Spine Ribs, Brushed Brass Snap Clasp, Camel Stitched `GET STARTED ➔` Pill, Passcode Vault Trigger, and 1-Month Default Voice Cache.
+  - **Right Callouts:** Large Centerpiece Microphone, Date/Month/Year Top Switcher, 4-Option Bottom Dock, Swipe-to-Save Rail (*"Another Day Kept ✨"*), Deep Temporal Search (2–3 Years Archive), and Gentle Manifestation Notifications.
+
+### 23.3 End-to-End Smartphone Screen Mockup Showcase
+Every key touchpoint is enclosed within a realistic titanium smartphone frame with Dynamic Island and glass reflections:
+1. **Front Leather Cover Screen:** Cognac leather, gold embossed lettering, brass snap button, and dual CTAs.
+2. **"This Journal Belongs To" Screen:** Onboarding Set 01 capturing identity, age, dialect preference, and photo upload on wrinkled parchment.
+3. **Editorial Live Spread:** Voice dictation typeset onto 28px ruled cream paper with pinned memories.
+4. **Physical Heirloom Mode:** Realistic leather publication phone mockup draped over natural textured linen.
+5. **Onboarding & Architectural Wireframe Blueprints:** Hand-drawn concept sketches validating the user flows.
+6. **Home Sanctuary Hub:** Large central mic trigger, date switcher, and 4-option bottom dock.
+7. **Retrospective Deep Search:** Chronological Date/Month/Year/Hour scanning across 2–3 years with keyword acceleration.
+8. **Manifestation Board & Caring Nudges:** Private goal-setting and non-intrusive mindful recall.
 
 ---
 
