@@ -892,31 +892,40 @@ Furthermore, a powerful audio insight surfaced: many young users (including desi
 ## 30. DETAILED TASK FLOW LOGIC
 
 ```
-[Start App] ──► [Cover Screen] ──► [Tap 'Log in / Sign in']
-       │
-       ▼
-[Belongs To Form] ──► [Fill Name, Age, Lang] ──► [Click Wooden Pencil NEXT]
-       │
-       ▼
-[Theme Selection] ──► [Choose: Simple (40s+) OR Vibrant (Youth)] ──► [Pencil NEXT]
-       │
-       ▼
-[Passcode Vault] ──► [Enter 4-Digit PIN or Bio Touch]
-       │
-       ▼
-[Sanctuary Home Hub] ◄─────────────────────────────────────────────┐
-       │                                                           │
-       ├─► [Tap Huge Central Mic] ──► [Dictate Day (No AI)]        │
-       │                                    │                      │
-       │                                    ▼                      │
-       │                             [Live Typesetting]            │
-       │                                    │                      │
-       │                                    ▼                      │
-       │                        [Swipe-to-Save Track] ──► [Saved!] ┤
-       │                                                           │
-       ├─► [Tap Search (🔍)] ──► [Filter by Date / Keyword / Star] ─┤
-       │                                                           │
-       └─► [Tap Vision Board] ──► [Manifestation Post-Its] ────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│ MASTER ACCESS & APP NAVIGATION USER FLOW MATRIX                                        │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ ENTRY GATEWAY: HEIRLOOM DIARY FRONT COVER (DUAL ACTION CTAs)                           │
+│   [Pathway A: First-Time User]      ➔ Tap "GET STARTED ➔" (3-Stage Onboarding Setup)   │
+│   [Pathway B: Already Logged In]    ➔ Tap "GET STARTED ➔" (Direct Home Screen Bypass)  │
+│   [Pathway C: Returning User / Lock]➔ Tap "LOGIN / SIGN IN" (4-Digit PIN Keypad / Bio) │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ PATHWAY A: THE 3-STAGE ONBOARDING PIPELINE                                             │
+│ 1. Step 1 (Personal Details & Picture): Name, Age, Preferred Language, Bio, Picture   │
+│ 2. Step 2 (Theme Selection): Simple Theme (Cognac & Cream) vs. Vibrant Pastel Journal │
+│ 3. Step 3 (Password Vault): Set 4-Digit Passcode & Clue ➔ App Can Be Started!          │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ PATHWAY B & C: INSTANT AUTHENTICATION & DIRECT UNLOCK                                  │
+│ • Already Logged In: Tap "GET STARTED ➔" skips all setup and opens Home Screen directly│
+│ • Returning Login: Tap "LOGIN / SIGN IN" enters 4-digit PIN pad for <100ms unlock      │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ HOME SCREEN SANCTUARY ARCHITECTURE                                                     │
+│ • Top Header: Date, Month, Year Switcher (Today default, switchable for past backfills)│
+│ • Top-Right Corner: ⚙ Settings (Theme Switcher: Simple vs. Vibrant Pastel)             │
+│ • Centerpiece Hero: Large Central Microphone Option (pulsating 1-tap recording trigger)│
+│ • Bottom Navigation Dock (4 Options Under Mic):                                        │
+│   [🏠 Home] | [🔍 Search & Vault] | [👤 Profile Details] | [✂️ Tear a Page Keepsake]   │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│ THE RECORDING PROCESS (CLICKING THE MICROPHONE ➔ JOURNAL BOOK PAGE)                    │
+│ 1. Tap Large Mic ➔ Starts recording & flips directly into open Journal Book Page       │
+│ 2. Theme Applied: Renders in chosen aesthetic (Simple Cognac or Vibrant Pastel)        │
+│ 3. Live Speech-to-Text: Dictate freely (up to 60s); words stream onto 28px ruled paper │
+│ 4. Keywords Option: Add indexing hashtags (#tags) for future retrospective search      │
+│ 5. Add Pictures Option: Pin photo snapshots / polaroid memories with hardware clips    │
+│ 6. Voice Record Option (30-Day Cache): Saved for 1 month by default; star in Search    │
+│    to move into permanent audio vault ("Save for Long Run")                            │
+│ 7. Finishing & Saving: Swipe record button ➔ "Another Day Kept ✨" caption ➔ Saved!    │
+└────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---

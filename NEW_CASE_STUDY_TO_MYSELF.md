@@ -602,6 +602,110 @@ Mainstream diary apps (Day One, Journey, Rosebud) charge **$34.99/year to $12.99
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
+### 18.1 Master Entry Gate & Dynamic Access Routing
+The entry experience begins at the tactile **Heirloom Diary Front Cover** (crafted with cognac saddle leather, 5 raised spine ribs, and a brushed brass lock clasp). The interface features dual action buttons with intelligent routing:
+
+* **Pathway A (New User Onboarding):** Tapping `GET STARTED ➔` launches the 3-stage setup sequence (Personal Details ➔ Theme Selection ➔ Password Setting) to initialize the user's private vault.
+* **Pathway B (Already Logged In Smart Bypass):** For users who have previously authenticated and completed onboarding, tapping `GET STARTED ➔` seamlessly bypasses all setup screens and launches directly into the **Home Screen Sanctuary Hub** with zero friction.
+* **Pathway C (Returning User Passcode Authentication):** Tapping `LOGIN / SIGN IN` directly displays the 4-digit PIN keypad or prompts for biometric Touch ID / Face ID. Local client-side Web Crypto verification unlocks the diary in under 100 milliseconds.
+
+---
+
+### 18.2 The 3 Sets of Onboarding (First-Time Setup Flow)
+To establish intimate ownership without overwhelming users, onboarding is partitioned into three focused steps:
+
+1. **Set 01 — Personal Identity Details & Picture ("This Journal Belongs To"):**
+   * Emulates the classic frontispiece of a hardcover book.
+   * **Name / Pen Name:** Establishes author identity (e.g., "Sandra" or "Laya").
+   * **Age:** Tailors contextual prompts and milestone reminders.
+   * **Preferred Language:** Selects the conversational dialect (English, Malayalam / Manglish, Hindi, Tamil, Telugu).
+   * **About Me / Daily Intention:** Short bio or grounding purpose statement.
+   * **Add Picture / Polaroid:** Uploads a circular profile avatar or taped polaroid photograph.
+2. **Set 02 — Journal Theme Selection:**
+   * Selects the ambient visual aesthetic of the notebook:
+     * **Simple Theme (Cognac & Cream):** Warm saddle leather, 28px ruled cream paper, sepia diary ink, minimalist typography. Tailored for calm bedtime reflection and mature adults.
+     * **Vibrant Pastel Shades Journal Theme:** Playful pastel VIBGYOR colors, washi masking tape strips, metal wire paperclips, and scrapbook collage elements. Tailored for visual artists and creative journaling.
+   * *Note:* The theme can also be switched anytime later via Settings on the top right.
+3. **Set 03 — Password Vault Setting:**
+   * Prompts the user to create a private 4-digit numeric PIN.
+   * Configures an optional memory clue (e.g., "Childhood street name").
+   * Enables optional biometric Touch ID / Face ID.
+   * Completing this step immediately snaps the mechanical clasp open with haptic feedback: **the app can now be started!**
+
+---
+
+### 18.3 Home Screen Architecture: The Voice-First Sanctuary Hub
+Upon entering the app, users arrive at the **Home Screen Sanctuary Hub**, engineered around effortless bedtime capture:
+
+1. **Dates, Month, and Year Selector (Top Header):**
+   * Positioned prominently at the top of the screen.
+   * **Default:** Automatically displays the current date (today) on which the recording takes place.
+   * **Date Switcher Controls:** Includes interactive date chips and a date picker (`◀ Today ▶`). If the user wants to record or backfill memories for a **previous day's diary**, they can switch dates, months, and years freely without losing chronological fidelity!
+2. **Settings Option (Right Side Top):**
+   * Located on the top-right corner (`⚙️ Settings`).
+   * Provides immediate access to switch themes (Simple Theme vs. Vibrant Pastel Shades), adjust audio dictation languages, and manage security settings.
+3. **The Main Element: Large Central Microphone:**
+   * The undeniable centerpiece and hero interaction of the app.
+   * An oversized circular microphone button radiating soft amber aura waves.
+   * Eliminates the cognitive fatigue of typing after long working shifts: 1 tap triggers the recording engine and transitions directly into the journal book page!
+4. **Options Under the Microphone (4-Option Bottom Dock):**
+   * **`🏠 Home`:** Returns to the Home Screen Sanctuary Hub.
+   * **`🔍 Search`:** Retrospective search engine to discover past days via keywords, dates, and permanent audio recordings.
+   * **`👤 Profile`:** Displays personal pen name, bio, dialect preferences, and avatar.
+   * **`✂️ Tear Page`:** "Tear a page from the journal" keepsake feature to extract entries as vintage souvenir letters.
+
+---
+
+### 18.4 The Recording Process (Microphone Click ➔ Journal Book Page)
+1. **Immediate Page Transition:** Tapping the large microphone button starts recording and flips the screen directly into an authentic open **Journal Book Page**.
+2. **Theme-Adaptive Visual Atmosphere:** The journal page renders with the user's pre-selected theme (Warm Cream & Cognac Leather or Vibrant Pastel Washi Scrapbook).
+3. **Real-Time Voice Typesetting:** The user speaks freely (for up to 60 seconds); speech recognition transcribes words in real-time directly onto 28px notebook ruled lines without typewriter lag.
+
+---
+
+### 18.5 In-Journal Features: Keywords, Pictures & 1-Month Voice Storage
+While on the journal recording page, users have access to three core ephemera tools:
+
+1. **Keywords Option (`#tags`):**
+   * A dedicated keyword tagging bar above the notebook lines.
+   * Allows users to append indexing tags (e.g., `#college #juryday #fashion #family`).
+   * Ensures that entries can be instantly searched and retrieved in the future.
+2. **Add Pictures Option:**
+   * Allows attaching polaroid photo snapshots or camera photos.
+   * Renders with hardware stationery: held in place with a matte black binder clip (Simple Theme) or silver wire paperclip (Vibrant Theme).
+3. **Voice Record Option & 30-Day Auto-Pruning Storage Policy:**
+   * Alongside the written text, the spoken audio recording is captured.
+   * **Default Storage (1 Month / 30 Days):** Audio is saved locally for 1 month by default. Routine daily audios auto-prune after 30 days to protect device storage from bloat and ensure zero monthly server costs ($0 forever).
+   * **Save for Long Run (Permanent Audio Vault):** If the user loves their audio recording and wishes to preserve it permanently, they can navigate to **Search** and tap the star (**🌟 "Save for Long Run"**) to move it into the permanent audio vault.
+
+---
+
+### 18.6 Finishing & Committing: The "Another Day Kept" Swipe-to-Save Ritual
+* Rather than a sterile "Done" or "Submit" button, finishing the entry uses an analog **Swipe-to-Save rail**.
+* The user drags the tactile brass slider from left to right.
+* Upon completion, a reassuring, soothing caption displays:
+  > **"Another Day Kept ✨"**
+* The journal page is permanently committed and cataloged under the selected date, month, and year!
+
+---
+
+### 18.7 Retrospective Search & Permanent Audio Preservation Flow
+* Accessed via the `🔍 Search` button on the bottom navigation dock.
+* **Keyword Indexing:** Type any tag (e.g., `#juryday`) to instantly display all matching daily entries across months.
+* **Date / Month / Year Filters:** Filter entries from 6 months ago, 1 year ago, or custom month views.
+* **Audio Time-Capsule Replay:** Tap any entry to re-read the handwritten transcript and listen back to the original 60-second voice note.
+* **Permanent Vault Toggle:** If an audio note is cherished, tap **"Save for Long Run"** to lock the audio from 30-day auto-pruning.
+
+---
+
+### 18.8 "Tear a Page from Journal" Keepsake Letter Export
+* Accessed from the bottom dock (`✂️ Tear Page`) or the perforated scissors tag on the corner of the journal canvas.
+* Simulates the nostalgic tactile action of carefully tearing a physical page out of a personal diary along perforated micro-dashes.
+* Generates an isolated, beautifully formatted vintage souvenir letter / postcard containing the reflection and photo.
+* Can be shared privately via WhatsApp or downloaded as a standalone keepsake, completely quarantined from the rest of the private diary vault.
+
+---
+
 ## 19. SKETCHES & WIREFRAME BLUEPRINTS (6 PHYSICAL SHEETS)
 
 All interaction models were conceived and tested through original hand-drawn sketchbook sheets:
