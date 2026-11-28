@@ -483,7 +483,320 @@
       display: inline-block;
     }
 
-    /* 09. DEFINE PHASE & PERSONAS (Biotic Milk 2-Column Split) */
+    /* 09. DEDICATED PERSONA PAGE SHEETS & COMPONENTS */
+    .persona-page-sheet {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 28px;
+      margin-bottom: 35px;
+      background: #FFFFFF;
+      position: relative;
+      page-break-inside: avoid;
+    }
+    .persona-sheet-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid #111111;
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+    }
+    .persona-sheet-badge {
+      background: #111111;
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+    .persona-sheet-page-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .persona-hero-header {
+      margin-bottom: 20px;
+    }
+    .persona-sheet-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+      letter-spacing: -0.3px;
+    }
+    .persona-sheet-subtitle {
+      font-size: 13px;
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .persona-sheet-grid {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 26px;
+    }
+    @media (max-width: 768px) {
+      .persona-sheet-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .persona-left-sidebar {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #ECECEC;
+      padding-right: 22px;
+    }
+    @media (max-width: 768px) {
+      .persona-left-sidebar {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid #ECECEC;
+        padding-bottom: 22px;
+      }
+    }
+    .persona-avatar-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .persona-avatar-circle-lg {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: #111111;
+      color: #FFFFFF;
+      font-size: 28px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+      border: 3px solid var(--accent-gold);
+    }
+    .persona-sidebar-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: #111111;
+    }
+    .persona-sidebar-role {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+    .persona-meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+      margin: 14px 0;
+    }
+    .persona-meta-table td {
+      padding: 5px 0;
+      border-bottom: 1px solid #F0F0F0;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+    .persona-meta-table td strong {
+      color: #111111;
+      font-weight: 700;
+      display: inline-block;
+      min-width: 72px;
+    }
+    .personality-tags-row {
+      display: flex;
+      gap: 5px;
+      margin: 10px 0 14px;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+    .persona-tag-pill {
+      font-size: 10px;
+      font-weight: 700;
+      background: #F0F2F6;
+      color: #111111;
+      padding: 3px 8px;
+      border-radius: 10px;
+    }
+    .trait-meter-title {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #111111;
+      margin: 14px 0 8px;
+    }
+    .trait-meter-group {
+      margin-bottom: 8px;
+    }
+    .trait-meter-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+    .trait-bar-track {
+      width: 100%;
+      height: 5px;
+      background: #EAEAEA;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .trait-bar-fill {
+      height: 100%;
+      background: #111111;
+      border-radius: 3px;
+    }
+    .hardware-tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 10px;
+    }
+    .hardware-tag {
+      font-size: 9.5px;
+      font-weight: 700;
+      background: #F4F5F7;
+      color: #333333;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid #E5E7EB;
+    }
+
+    /* Right Column Cards */
+    .persona-verbatim-quote {
+      background: #FDFBF7;
+      border-left: 3.5px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      font-size: 12px;
+      line-height: 1.6;
+      font-style: italic;
+      color: #222222;
+      margin-bottom: 18px;
+      border: 1px solid #EADBCC;
+      border-left-width: 4px;
+    }
+    .persona-story-card {
+      background: #FFFFFF;
+      border: 1px solid #ECECEC;
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .persona-story-card h5 {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #111111;
+      margin-bottom: 6px;
+    }
+    .persona-story-card p {
+      font-size: 11.5px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .persona-story-card p:last-child {
+      margin-bottom: 0;
+    }
+    .day-in-life-box {
+      background: #F8F9FA;
+      border: 1px solid #EAEAEA;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+    .day-in-life-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .day-timeline-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .day-timeline-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 11px;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+    .day-time-badge {
+      background: #111111;
+      color: #FFFFFF;
+      font-size: 9px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+      min-width: 60px;
+      text-align: center;
+    }
+    .day-time-badge.accent {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .quadrant-grid-expanded {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 600px) {
+      .quadrant-grid-expanded {
+        grid-template-columns: 1fr;
+      }
+    }
+    .quadrant-expanded-card {
+      background: #F8F9FA;
+      border-radius: 8px;
+      padding: 12px 14px;
+      border: 1px solid #ECECEC;
+    }
+    .quadrant-expanded-card h5 {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #111111;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .quadrant-expanded-card ul {
+      margin-left: 14px;
+    }
+    .quadrant-expanded-card li {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 3px;
+    }
+    .quadrant-expanded-card li:last-child {
+      margin-bottom: 0;
+    }
+    /* Legacy fallback */
     .persona-box {
       border: 1px solid var(--border);
       border-radius: 12px;
@@ -494,11 +807,6 @@
       grid-template-columns: 220px 1fr;
       gap: 26px;
     }
-    @media (max-width: 700px) {
-      .persona-box {
-        grid-template-columns: 1fr;
-      }
-    }
     .persona-profile-col {
       display: flex;
       flex-direction: column;
@@ -506,14 +814,6 @@
       text-align: center;
       border-right: 1px solid #ECECEC;
       padding-right: 20px;
-    }
-    @media (max-width: 700px) {
-      .persona-profile-col {
-        border-right: none;
-        padding-right: 0;
-        border-bottom: 1px solid #ECECEC;
-        padding-bottom: 20px;
-      }
     }
     .persona-photo-circle {
       width: 72px;
@@ -542,37 +842,16 @@
       color: var(--text-muted);
       line-height: 1.6;
     }
-    .personality-tags-row {
-      display: flex;
-      gap: 6px;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-    .persona-tag-pill {
-      font-size: 10px;
-      font-weight: 700;
-      background: #F0F2F6;
-      color: #111111;
-      padding: 3px 8px;
-      border-radius: 10px;
-    }
     .persona-story-desc {
       font-size: 11.5px;
       line-height: 1.5;
       color: var(--text-muted);
       text-align: left;
     }
-
     .persona-quadrants-col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
-    }
-    @media (max-width: 600px) {
-      .persona-quadrants-col {
-        grid-template-columns: 1fr;
-      }
     }
     .p-quadrant {
       background: #F8F9FA;
@@ -977,6 +1256,15 @@
       section, .persona-box, .empathy-blocks-grid, .card-sorting-row, .donut-charts-row, .visual-design-grid {
         page-break-inside: avoid !important;
         break-inside: avoid !important;
+      }
+      .persona-page-sheet {
+        page-break-before: always !important;
+        page-break-after: always !important;
+        break-before: page !important;
+        break-after: page !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        margin: 20px 0 !important;
       }
       .section-divider {
         margin: 25px 0 !important;
@@ -1390,89 +1678,311 @@
 
     <div class="section-divider"></div>
 
-    <!-- 09. DEFINE PHASE & PERSONAS (Biotic Milk 2-Column Split) -->
+    <!-- 09. DEFINE PHASE & DEDICATED PERSONA PAGE SHEETS -->
     <section>
       <h2 class="section-title">Define Phase</h2>
-      <div class="research-subheading">User Persona</div>
+      <p class="section-desc">
+        Synthesizing our quantitative findings and qualitative inquiries revealed two polar archetypes suffering from acute bedtime journaling friction: the screen-exhausted domestic tech professional and the physically depleted healthcare trainee abroad. Each persona represents distinct ergonomic, psychological, and security requirements.
+      </p>
 
-      <!-- Persona 1: Sandra -->
-      <div class="persona-box">
-        <div class="persona-profile-col">
-          <div class="persona-photo-circle">S</div>
-          <div class="persona-name">Sandra</div>
-          <table class="persona-demog-table">
-            <tr><td><strong>Age:</strong> 26</td></tr>
-            <tr><td><strong>Education:</strong> B.Tech CS</td></tr>
-            <tr><td><strong>Status:</strong> Single</td></tr>
-            <tr><td><strong>Occupation:</strong> Software Engineer</td></tr>
-            <tr><td><strong>Location:</strong> Kottayam, Kerala</td></tr>
-          </table>
-          <div class="personality-tags-row">
-            <span class="persona-tag-pill">Calm</span>
-            <span class="persona-tag-pill">Thinker</span>
-            <span class="persona-tag-pill">Creative</span>
-          </div>
-          <div class="persona-story-desc">
-            <strong>Brief Story:</strong> Software engineer working from home. Loved writing physical diaries since age 10, but now 9-hour coding shifts and evening household chores leave her hands and eyes too drained to hold a pen.
-          </div>
+      <!-- PERSONA 01: SANDRA (DEDICATED FULL-PAGE SHEET) -->
+      <div class="persona-page-sheet" id="persona-sandra">
+        <div class="persona-sheet-topbar">
+          <div class="persona-sheet-badge">Primary Target Audience • Tech & Work-From-Home</div>
+          <div class="persona-sheet-page-num">Persona 01 of 02</div>
         </div>
-        <div class="persona-quadrants-col">
-          <div class="p-quadrant">
-            <h5>Goals</h5>
-            <p>• Keep childhood diary habit alive.<br>• Hands-free recording while making tea/doing chores.<br>• See words typeset onto cream paper.</p>
+
+        <div class="persona-hero-header">
+          <h3 class="persona-sheet-title">Sandra — The Screen-Fatigued Remote Engineer</h3>
+          <div class="persona-sheet-subtitle">"The nostalgic analog soul trapped behind digital monitors and evening household chores."</div>
+        </div>
+
+        <div class="persona-sheet-grid">
+          <!-- Left Sidebar -->
+          <div class="persona-left-sidebar">
+            <div class="persona-avatar-box">
+              <div class="persona-avatar-circle-lg">S</div>
+              <div class="persona-sidebar-name">Sandra</div>
+              <div class="persona-sidebar-role">Senior Frontend Engineer (Remote)</div>
+            </div>
+
+            <table class="persona-meta-table">
+              <tr><td><strong>Age:</strong> 26 Years Old</td></tr>
+              <tr><td><strong>Education:</strong> B.Tech Computer Science</td></tr>
+              <tr><td><strong>Status:</strong> Single</td></tr>
+              <tr><td><strong>Location:</strong> Kottayam, Kerala</td></tr>
+              <tr><td><strong>Work Setup:</strong> 100% Remote (Bengaluru Tech Co.)</td></tr>
+              <tr><td><strong>Living:</strong> Family Home (with parents)</td></tr>
+              <tr><td><strong>Screen Time:</strong> 10.5 Hours Daily Average</td></tr>
+            </table>
+
+            <div class="personality-tags-row">
+              <span class="persona-tag-pill">Analytical</span>
+              <span class="persona-tag-pill">Introvert</span>
+              <span class="persona-tag-pill">Analog Lover</span>
+              <span class="persona-tag-pill">Burnout Risk</span>
+              <span class="persona-tag-pill">Mindful</span>
+            </div>
+
+            <div class="trait-meter-title">Behavioral Spectrum</div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Technical Fluency</span><span>88%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 88%;"></div></div>
+            </div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Digital / Screen Burnout</span><span>94%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 94%;"></div></div>
+            </div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Tactile & Skeuomorphic Affinity</span><span>96%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 96%;"></div></div>
+            </div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Late-Night Physical Fatigue</span><span>92%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 92%;"></div></div>
+            </div>
+
+            <div class="trait-meter-title">Devices & Tools</div>
+            <div class="hardware-tag-list">
+              <span class="hardware-tag">MacBook Pro M2</span>
+              <span class="hardware-tag">iPhone 15 Pro</span>
+              <span class="hardware-tag">VS Code</span>
+              <span class="hardware-tag">Slack</span>
+              <span class="hardware-tag">Noise-Canceling Pods</span>
+            </div>
           </div>
-          <div class="p-quadrant">
-            <h5>Frustrations</h5>
-            <p>• Severe screen fatigue after programming.<br>• Typing feels like work.<br>• Hates monthly subscription paywalls.</p>
-          </div>
-          <div class="p-quadrant">
-            <h5>Needs</h5>
-            <p>• 1-tap bedtime voice dictation.<br>• 100% Free Forever with local device storage.<br>• Zero synthetic AI rewriting her thoughts.</p>
-          </div>
-          <div class="p-quadrant">
-            <h5>Motivations</h5>
-            <p>• Reconnecting with personal peace and memories without adding friction to a packed remote workday.</p>
+
+          <!-- Right Content Area -->
+          <div class="persona-right-content">
+            <div class="persona-verbatim-quote">
+              “I spend 10 hours a day staring at pull requests and error logs. When I shut my laptop and finish making tea, my aching fingers physically reject typing into another glass screen. I want to whisper my day into something that feels like an heirloom leather book, not an office ticket tracker.”
+            </div>
+
+            <div class="persona-story-card">
+              <h5>In-Depth Narrative & Emotional Context</h5>
+              <p>
+                <strong>The Lost Ritual:</strong> Sandra grew up journaling with fountain pens in hardbound diaries since age 10. The sensory ritual of turning thick cream paper and watching sepia ink dry gave her an irreplaceable emotional anchor throughout school and college.
+              </p>
+              <p>
+                <strong>The Work-from-Home Dilemma:</strong> Today, working as a full-stack engineer from her home in Kottayam, her reality has radically shifted. After 9–10 hours of continuous coding sprints, architectural reviews, and Slack notifications, repetitive strain injury (RSI) makes typing agonizing. In the evenings, she helps her mother cook dinner, cleans dishes, and brews evening chai.
+              </p>
+              <p>
+                <strong>Why Existing Apps Fail Her:</strong> By 11:00 PM in bed, her mind is full of unexpressed emotions and creative thoughts, but opening Notion, Apple Notes, or Day One triggers intense workplace PTSD. The stark white backlight, clinical sans-serif grids, and keyboard typing feel like unpaid overtime. She tried voice-memo apps, but unlabelled audio clips got lost in a disorganized graveyard.
+              </p>
+            </div>
+
+            <div class="day-in-life-box">
+              <div class="day-in-life-title"><span>⏳</span> A Day in the Life of Sandra</div>
+              <ul class="day-timeline-list">
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">08:30 AM</span>
+                  <div><strong>Morning Standup & Chai:</strong> Sips hot tea on the veranda while reviewing Jira tickets for the upcoming engineering sprint.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">10:00 AM - 06:30 PM</span>
+                  <div><strong>Intense Coding Sprint:</strong> Writes 400+ lines of TypeScript, conducts code reviews, joins video scrums; wrists begin aching by 4:00 PM.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">07:30 PM - 09:30 PM</span>
+                  <div><strong>Domestic Detox:</strong> Kitchen chores, cooking dinner with family, completely disconnected from laptop screens.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge accent">11:00 PM</span>
+                  <div><strong>Bedtime Ritual in TO MYSELF:</strong> Lying in dim bedroom; taps central mic, speaks freely for 52s in mixed Malayalam and English while resting her eyes. Watches words typeset onto 28px ruled cream paper. Swipes to save: <em>"Another day kept ✨"</em>.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="quadrant-grid-expanded">
+              <div class="quadrant-expanded-card">
+                <h5><span>🎯</span> Goals & Aspirations</h5>
+                <ul>
+                  <li>Rebuild her childhood reflection habit without keyboard fatigue.</li>
+                  <li>Speak naturally in her bilingual voice (English + Malayalam Manglish).</li>
+                  <li>Maintain an intimate, heirloom digital life archive without monthly bills.</li>
+                  <li>Re-read entries 6 months later during quiet Sunday mornings to observe mental growth.</li>
+                </ul>
+              </div>
+              <div class="quadrant-expanded-card">
+                <h5><span>⚠️</span> Frustrations & Pain Points</h5>
+                <ul>
+                  <li>Severe eye strain, dry-eye syndrome, and hand wrist aches from dual monitors.</li>
+                  <li>Clinical productivity apps (Notion, Keep) make personal thoughts feel like task tickets.</li>
+                  <li>Monthly subscription paywalls ($9.99/mo) holding personal words hostage.</li>
+                  <li>Paranoia about generative AI bots reading and training on private emotional vulnerability.</li>
+                </ul>
+              </div>
+              <div class="quadrant-expanded-card">
+                <h5><span>💡</span> Needs & TO MYSELF Solution</h5>
+                <ul>
+                  <li><strong>60s Bedtime Voice Mic:</strong> 1-tap voice dictation directly onto lined paper while lying down.</li>
+                  <li><strong>Tactile Skeuomorphism:</strong> Cognac leather, raised spine ribs, and cream paper restore dignity.</li>
+                  <li><strong>100% Free Local Vault:</strong> Zero cloud servers; cryptographic storage directly on device.</li>
+                  <li><strong>Zero AI Intrusion:</strong> Absolute privacy guarantee with no synthetic model summaries.</li>
+                </ul>
+              </div>
+              <div class="quadrant-expanded-card">
+                <h5><span>❤️</span> Motivations & Drivers</h5>
+                <ul>
+                  <li><strong>Mental Decompression:</strong> Exhaling toxic stress before sleeping leads to better circadian rest.</li>
+                  <li><strong>Authentic Ownership:</strong> Knowing her thoughts belong solely to her, forever free of rent.</li>
+                  <li><strong>Sensory Pleasure:</strong> Enjoying the visual warmth of vintage stationery in a digital world.</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Persona 2: Ujjwal Jayendran -->
-      <div class="persona-box">
-        <div class="persona-profile-col">
-          <div class="persona-photo-circle">U</div>
-          <div class="persona-name">Ujjwal Jayendran</div>
-          <table class="persona-demog-table">
-            <tr><td><strong>Age:</strong> 22</td></tr>
-            <tr><td><strong>Education:</strong> B.Sc Nursing</td></tr>
-            <tr><td><strong>Status:</strong> Single</td></tr>
-            <tr><td><strong>Occupation:</strong> Nurse / Trainee</td></tr>
-            <tr><td><strong>Location:</strong> Munich, Germany</td></tr>
-          </table>
-          <div class="personality-tags-row">
-            <span class="persona-tag-pill">Empathetic</span>
-            <span class="persona-tag-pill">Resilient</span>
-            <span class="persona-tag-pill">Hardworking</span>
-          </div>
-          <div class="persona-story-desc">
-            <strong>Brief Story:</strong> Nursing trainee living far away from India in Germany. Grueling 12-hour hospital shifts and survival jobs leave zero time to sit down. Used to star voice notes to friends just to hear how his day went.
-          </div>
+      <!-- PERSONA 02: UJJWAL JAYENDRAN (DEDICATED FULL-PAGE SHEET) -->
+      <div class="persona-page-sheet" id="persona-ujjwal">
+        <div class="persona-sheet-topbar">
+          <div class="persona-sheet-badge">Secondary Target Audience • Healthcare & Immigrant Diaspora</div>
+          <div class="persona-sheet-page-num">Persona 02 of 02</div>
         </div>
-        <div class="persona-quadrants-col">
-          <div class="p-quadrant">
-            <h5>Goals</h5>
-            <p>• Record 60-second voice capsules while commuting or studying.<br>• Capture his survival and personal growth abroad.</p>
+
+        <div class="persona-hero-header">
+          <h3 class="persona-sheet-title">Ujjwal Jayendran — The Overworked Caregiver Living Abroad</h3>
+          <div class="persona-sheet-subtitle">"The resilient healthcare trainee seeking fast, confidential audio time-capsules far from home."</div>
+        </div>
+
+        <div class="persona-sheet-grid">
+          <!-- Left Sidebar -->
+          <div class="persona-left-sidebar">
+            <div class="persona-avatar-box">
+              <div class="persona-avatar-circle-lg" style="border-color: #A0522D;">U</div>
+              <div class="persona-sidebar-name">Ujjwal Jayendran</div>
+              <div class="persona-sidebar-role">Nursing Trainee & Care Assistant</div>
+            </div>
+
+            <table class="persona-meta-table">
+              <tr><td><strong>Age:</strong> 22 Years Old</td></tr>
+              <tr><td><strong>Education:</strong> B.Sc Nursing (in training)</td></tr>
+              <tr><td><strong>Status:</strong> Single</td></tr>
+              <tr><td><strong>Location:</strong> Munich, Germany (from Thrissur, Kerala)</td></tr>
+              <tr><td><strong>Work Setup:</strong> 12-Hour Hospital Shifts (Days & Nights)</td></tr>
+              <tr><td><strong>Living:</strong> Shared WG Student Apartment (3 Roommates)</td></tr>
+              <tr><td><strong>Daily Activity:</strong> 16,000+ Steps Per Clinical Shift</td></tr>
+            </table>
+
+            <div class="personality-tags-row">
+              <span class="persona-tag-pill">Resilient</span>
+              <span class="persona-tag-pill">Empathetic</span>
+              <span class="persona-tag-pill">Expatriate</span>
+              <span class="persona-tag-pill">Physically Drained</span>
+              <span class="persona-tag-pill">Thrifty</span>
+            </div>
+
+            <div class="trait-meter-title">Behavioral Spectrum</div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Empathy & Patient Care</span><span>98%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 98%;"></div></div>
+            </div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Physical Exhaustion Level</span><span>96%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 96%;"></div></div>
+            </div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Homesickness & Solitude</span><span>84%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 84%;"></div></div>
+            </div>
+            <div class="trait-meter-group">
+              <div class="trait-meter-label"><span>Budget for App Subscriptions</span><span>0%</span></div>
+              <div class="trait-bar-track"><div class="trait-bar-fill" style="width: 4%;"></div></div>
+            </div>
+
+            <div class="trait-meter-title">Devices & Tools</div>
+            <div class="hardware-tag-list">
+              <span class="hardware-tag">Budget Smartphone</span>
+              <span class="hardware-tag">Wired Earphones</span>
+              <span class="hardware-tag">DB Navigator</span>
+              <span class="hardware-tag">WhatsApp</span>
+              <span class="hardware-tag">Medical Lexicon</span>
+            </div>
           </div>
-          <div class="p-quadrant">
-            <h5>Frustrations</h5>
-            <p>• Deep physical exhaustion after hospital shifts.<br>• Phone notes apps feel cold and clinical.<br>• Cannot afford monthly subscriptions.</p>
-          </div>
-          <div class="p-quadrant">
-            <h5>Needs</h5>
-            <p>• Mixed-language Manglish dictation (Malayalam + English).<br>• 30-day auto-pruning audio cache with Starred (🌟) vault.<br>• Strict PIN & biometric lock.</p>
-          </div>
-          <div class="p-quadrant">
-            <h5>Motivations</h5>
-            <p>• Preserving an authentic audio time-capsule of his youth living abroad that he can replay 6 months later.</p>
+
+          <!-- Right Content Area -->
+          <div class="persona-right-content">
+            <div class="persona-verbatim-quote">
+              “When I clock out of a 12-hour hospital shift, my legs are trembling and my mind is overwhelmed with patient struggles. I don’t have the luxury of sitting at a desk with candles. I just need to speak for one minute into my phone on the empty train ride home, know my housemates can't peek, and know my memories won't be held hostage by a subscription I can't afford.”
+            </div>
+
+            <div class="persona-story-card">
+              <h5>In-Depth Narrative & Emotional Context</h5>
+              <p>
+                <strong>The Immigrant Realities:</strong> Ujjwal moved alone from Thrissur to Munich on a competitive nursing apprenticeship. He lives in a compact WG student apartment with shared kitchen facilities and thin drywall. Outside hospital shifts, he attends intensive German B2 medical classes and works survival odd jobs to support himself.
+              </p>
+              <p>
+                <strong>Physical & Emotional Burnout:</strong> His daily reality is heavy physical and emotional labor: lifting post-operative patients, monitoring IV infusions, handling emergency calls, and dealing with patient grief in a second language. By midnight, he has zero physical energy or cognitive bandwidth to compose written diary entries.
+              </p>
+              <p>
+                <strong>The Voice Habit & Subscription Barrier:</strong> To stay grounded, he used to send raw 60-second voice memos to his best friends back in Kerala, but often felt self-conscious or watched them get buried in WhatsApp media clutter. When he tried Day One and Rosebud, they locked voice recordings behind a $69.99/year subscription paywall after a 7-day trial—a prohibitive sum on an apprentice stipend. He needs a compassionate, strictly free, PIN-protected voice capsule.
+              </p>
+            </div>
+
+            <div class="day-in-life-box">
+              <div class="day-in-life-title"><span>⏳</span> A Day in the Life of Ujjwal</div>
+              <ul class="day-timeline-list">
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">05:15 AM</span>
+                  <div><strong>Freezing Dawn Commute:</strong> S-Bahn ride into Munich central medical center; studies German medical flashcards with wired earbuds.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">06:30 AM - 04:30 PM</span>
+                  <div><strong>Grueling Clinical Shift:</strong> 16,000 steps; administering geriatric care, wound dressings, doctor rounds; emotionally draining patient interactions.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">05:30 PM - 07:30 PM</span>
+                  <div><strong>Language School:</strong> Medical German B2 certification class; learning patient communication protocols.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge">08:30 PM - 10:00 PM</span>
+                  <div><strong>Student Kitchen & Call Home:</strong> Cooks quick dinner in shared flat; 20-minute video check-in with parents in Thrissur.</div>
+                </li>
+                <li class="day-timeline-item">
+                  <span class="day-time-badge accent">11:15 PM</span>
+                  <div><strong>Voice Capsule in TO MYSELF:</strong> In his room with door locked; enters 4-digit PIN, records a 58-second raw voice memo in Malayalam about comforting a dementia patient today. Stars (🌟) the recording to keep it permanently, views his Manifestation Board ("Pass B2 Exam in October"), and sleeps peacefully.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="quadrant-grid-expanded">
+              <div class="quadrant-expanded-card">
+                <h5><span>🎯</span> Goals & Aspirations</h5>
+                <ul>
+                  <li>Preserve an authentic audio time-capsule of his youth and immigration struggle.</li>
+                  <li>Re-listen to spoken voice notes 6 months later to hear his German fluency and confidence grow.</li>
+                  <li>Keep private thoughts strictly confidential from shared-apartment roommates.</li>
+                  <li>Maintain sight of long-term nursing goals via visual manifestation.</li>
+                </ul>
+              </div>
+              <div class="quadrant-expanded-card">
+                <h5><span>⚠️</span> Frustrations & Pain Points</h5>
+                <ul>
+                  <li>Total physical depletion—muscles ache too severely to write or type at night.</li>
+                  <li>Emotional isolation with no immediate family physically present in Germany.</li>
+                  <li>Aggressive app monetization: Trainee stipend cannot support recurring software subscriptions.</li>
+                  <li>Complex journaling frameworks with mood meters and habit checklists that feel like extra chores.</li>
+                </ul>
+              </div>
+              <div class="quadrant-expanded-card">
+                <h5><span>💡</span> Needs & TO MYSELF Solution</h5>
+                <ul>
+                  <li><strong>30-Day Auto-Pruned Voice Cache:</strong> Routine voice notes prune automatically; starred (🌟) milestone notes are preserved in a permanent vault.</li>
+                  <li><strong>4-Digit PIN & Biometric Passcode:</strong> Absolute privacy inside a shared flat.</li>
+                  <li><strong>100% Free Forever Architecture:</strong> Zero financial burden on an apprentice budget.</li>
+                  <li><strong>Action Manifestation Board:</strong> Intention cards with discreet check-in nudges.</li>
+                </ul>
+              </div>
+              <div class="quadrant-expanded-card">
+                <h5><span>❤️</span> Motivations & Drivers</h5>
+                <ul>
+                  <li><strong>Emotional Catharsis:</strong> Voicing unedited feelings aloud unburdens heavy hospital trauma.</li>
+                  <li><strong>Proof of Resilience:</strong> Documenting the struggle so future self can look back with pride.</li>
+                  <li><strong>Financial Peace:</strong> Never worrying that memories will be wiped if a card expires.</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </div>
