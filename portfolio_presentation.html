@@ -178,29 +178,95 @@
       color: var(--text-main);
     }
     .hero-right-mockups {
-      flex: 1.1;
+      flex: 1.25;
       display: flex;
       justify-content: center;
       align-items: center;
       position: relative;
+      min-height: 400px;
     }
-    .hero-mockup-single-wrap {
+    .hero-bg-rings {
+      position: absolute;
+      width: 140%;
+      height: 140%;
+      top: -20%;
+      left: -20%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-mockups-trio {
+      position: relative;
       width: 100%;
-      max-width: 360px;
-      border-radius: 18px;
+      max-width: 440px;
+      height: 380px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+    }
+    .hero-mockup-item {
+      position: absolute;
+      border-radius: 28px;
       overflow: hidden;
-      box-shadow: 0 16px 40px rgba(42, 22, 14, 0.18);
-      border: 1.5px solid #E4D7C8;
-      background: #F4ECE1;
-      transition: transform 0.3s ease;
+      box-shadow: 0 20px 45px rgba(42, 22, 14, 0.22);
+      transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+      background: #1A1816;
+      border: 2px solid #3E3228;
     }
-    .hero-mockup-single-wrap:hover {
-      transform: translateY(-4px);
-    }
-    .hero-mockup-hero-img {
+    .hero-mockup-item img {
       width: 100%;
-      height: auto;
+      height: 100%;
+      object-fit: cover;
       display: block;
+    }
+    .hero-mockup-item.left-device {
+      width: 165px;
+      height: 335px;
+      left: 10px;
+      top: 20px;
+      transform: rotate(-9deg) scale(0.92);
+      z-index: 1;
+      opacity: 0.92;
+      box-shadow: -10px 20px 40px rgba(42, 22, 14, 0.25);
+    }
+    .hero-mockup-item.right-device {
+      width: 165px;
+      height: 335px;
+      right: 10px;
+      top: 25px;
+      transform: rotate(9deg) scale(0.92);
+      z-index: 2;
+      opacity: 0.92;
+      box-shadow: 10px 20px 40px rgba(42, 22, 14, 0.25);
+    }
+    .hero-mockup-item.center-device {
+      width: 195px;
+      height: 390px;
+      z-index: 3;
+      transform: translateY(-8px);
+      box-shadow: 0 28px 65px rgba(42, 22, 14, 0.35);
+      border: 3px solid #C69239;
+    }
+    .hero-mockup-item:hover {
+      transform: translateY(-14px) scale(1.02);
+      z-index: 10;
+    }
+    @media (max-width: 650px) {
+      .hero-mockups-trio {
+        height: 320px;
+      }
+      .hero-mockup-item.left-device {
+        width: 130px;
+        height: 270px;
+      }
+      .hero-mockup-item.right-device {
+        width: 130px;
+        height: 270px;
+      }
+      .hero-mockup-item.center-device {
+        width: 155px;
+        height: 310px;
+      }
     }
 
     /* Target Audience & Approach Grid */
@@ -1795,8 +1861,27 @@
         </div>
       </div>
       <div class="hero-right-mockups">
-        <div class="hero-mockup-single-wrap">
-          <img src="assets/hero_iphone_leather_mockup.jpg" alt="TO MYSELF: Editorial Leather Journal iPhone Mockup" class="hero-mockup-hero-img">
+        <!-- Artistic Organic Contour Lines in Background (matching Biotic Milk) -->
+        <svg class="hero-bg-rings" viewBox="0 0 420 340" fill="none">
+          <ellipse cx="230" cy="170" rx="180" ry="135" stroke="#C69239" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.4"/>
+          <ellipse cx="220" cy="165" rx="145" ry="110" stroke="#8B5A2B" stroke-width="1.2" opacity="0.35"/>
+          <ellipse cx="210" cy="160" rx="115" ry="85" stroke="#4A2514" stroke-width="1" opacity="0.3"/>
+          <path d="M 40,240 C 120,130 290,270 400,150" stroke="#C69239" stroke-width="2" opacity="0.45" stroke-linecap="round"/>
+        </svg>
+
+        <div class="hero-mockups-trio">
+          <!-- Left Device: Belongs To Screen (Tilted) -->
+          <div class="hero-mockup-item left-device" title="Onboarding: Belongs To Screen">
+            <img src="assets/app_screen_02_belongs_to.png" alt="Onboarding Screen">
+          </div>
+          <!-- Center Device: Leather Cover Screen (Upright, Foreground) -->
+          <div class="hero-mockup-item center-device" title="Cover: TO MYSELF Leather App Cover">
+            <img src="assets/app_screen_01_cover.png" alt="Front Leather App Cover">
+          </div>
+          <!-- Right Device: Editorial Open Spread (Tilted) -->
+          <div class="hero-mockup-item right-device" title="Editorial Showcase Spread">
+            <img src="assets/hero_iphone_leather_mockup.jpg" alt="Editorial Showcase Spread">
+          </div>
         </div>
       </div>
     </header>
