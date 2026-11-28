@@ -863,9 +863,78 @@
       padding: 6px 16px;
       border-radius: 20px;
     }
+
+    /* Floating PDF Action Bar */
+    .pdf-action-bar {
+      position: fixed;
+      top: 15px;
+      right: 20px;
+      z-index: 9999;
+    }
+    .pdf-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #111111;
+      color: #FFFFFF;
+      border: 1.5px solid #000000;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+      transition: all 0.2s ease;
+    }
+    .pdf-download-btn:hover {
+      background: #333333;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.24);
+    }
+    .pdf-download-btn svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* Print & PDF Media Styles */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        padding: 0 !important;
+      }
+      .board-container {
+        box-shadow: none !important;
+        max-width: 100% !important;
+        padding: 20px 25px !important;
+        border-radius: 0 !important;
+      }
+      .pdf-action-bar {
+        display: none !important;
+      }
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      section, .persona-box, .empathy-blocks-grid, .card-sorting-row, .donut-charts-row, .visual-design-grid {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .section-divider {
+        margin: 25px 0 !important;
+      }
+    }
   </style>
 </head>
 <body>
+
+  <!-- Floating PDF Download Button -->
+  <div class="pdf-action-bar">
+    <button class="pdf-download-btn" onclick="window.print()" title="Print or save as PDF">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Download as PDF
+    </button>
+  </div>
 
   <div class="board-container">
 
