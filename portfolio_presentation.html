@@ -9,17 +9,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Chilanka&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #F4F5F7;
+      --bg: #F4ECE1; /* Warm natural linen beige */
+      --board-bg: #FCF9F5; /* Warm creamy ivory parchment canvas */
       --card-bg: #FFFFFF;
-      --text-main: #111111;
-      --text-muted: #595959;
-      --accent: #4A2514;
-      --accent-sub: #351A0E;
-      --accent-gold: #D4AF37;
-      --accent-pill: #D9B88F;
-      --border: #E5E7EB;
-      --border-dark: #111111;
-      --tag-bg: #F0F2F6;
+      --card-sub: #F7F1E8; /* Soft warm oatmeal cream */
+      --text-main: #2A160E; /* Deep roasted espresso brown - authoritative & warm */
+      --text-muted: #6E5A4E; /* Warm mocha taupe */
+      --text-sub: #8C786C;
+      --accent-espresso: #25130A; /* Darkest chocolate espresso for badges and pills */
+      --accent: #4A2514; /* Deep saddle cognac leather */
+      --accent-sub: #381B0E;
+      --accent-caramel: #8B5A2B; /* Warm golden caramel brown */
+      --accent-gold: #C69239; /* Antique gold leaf / brass metallic */
+      --accent-pill: #D9B88F; /* Soft camel tan */
+      --border: #E8DFD3; /* Subtle warm beige border */
+      --border-dark: #2A160E;
+      --tag-bg: #EFE6DC; /* Warm sand tag background */
     }
     * {
       box-sizing: border-box;
@@ -38,8 +43,9 @@
     .board-container {
       width: 100%;
       max-width: 860px;
-      background: var(--card-bg);
-      box-shadow: 0 15px 50px rgba(0,0,0,0.07);
+      background: var(--board-bg);
+      box-shadow: 0 20px 60px rgba(42, 22, 14, 0.09);
+      border: 1px solid #EAE0D4;
       border-radius: 16px;
       overflow: hidden;
       padding: 60px 70px;
@@ -50,7 +56,7 @@
       }
     }
 
-    /* Headings & Section Styling matching Biotic Milk */
+    /* Headings & Section Styling */
     .section-title {
       font-size: 24px;
       font-weight: 800;
@@ -66,11 +72,11 @@
     }
     .section-divider {
       height: 1px;
-      background: #EAEAEA;
+      background: #E8DFD3;
       margin: 48px 0;
     }
 
-    /* 01. HERO HEADER (Exact Biotic Milk Match) */
+    /* 01. HERO HEADER */
     .hero-header {
       display: flex;
       justify-content: space-between;
@@ -90,14 +96,16 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       padding: 8px 16px;
       border-radius: 8px;
       font-weight: 800;
       font-size: 14px;
       letter-spacing: 0.5px;
       margin-bottom: 24px;
+      border: 1px solid var(--accent);
+      box-shadow: 0 4px 12px rgba(42, 22, 14, 0.15);
     }
     .brand-badge span {
       color: var(--accent-gold);
@@ -107,7 +115,7 @@
       font-weight: 700;
       letter-spacing: 1.5px;
       text-transform: uppercase;
-      color: var(--text-muted);
+      color: var(--accent-caramel);
       margin-bottom: 6px;
     }
     .hero-main-title {
@@ -136,11 +144,11 @@
       width: 36px;
       height: 36px;
       border-radius: 8px;
-      background: #F4F5F8;
-      border: 1px solid #E2E5EB;
+      background: #F4EBE0;
+      border: 1px solid #E4D7C8;
       font-size: 13px;
       font-weight: 700;
-      color: #111111;
+      color: var(--text-main);
     }
     .hero-right-mockups {
       flex: 1.1;
@@ -154,8 +162,8 @@
       max-width: 360px;
       border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 16px 40px rgba(0,0,0,0.14);
-      border: 1px solid rgba(0,0,0,0.08);
+      box-shadow: 0 16px 40px rgba(42, 22, 14, 0.18);
+      border: 1.5px solid #E4D7C8;
       background: #F4ECE1;
       transition: transform 0.3s ease;
     }
@@ -194,7 +202,7 @@
     }
     .audience-bullets li::before {
       content: '●';
-      color: #111111;
+      color: var(--accent-caramel);
       position: absolute;
       left: 0;
       font-size: 11px;
@@ -203,7 +211,7 @@
     .silhouette-box {
       margin-top: 24px;
       text-align: center;
-      background: #F8F9FA;
+      background: #F7F1E8;
       border-radius: 12px;
       padding: 20px;
       border: 1px solid var(--border);
@@ -212,6 +220,7 @@
       max-width: 180px;
       height: auto;
     }
+
     /* Detailed Feature Cards & Rationale */
     .feature-card-grid {
       display: grid;
@@ -225,7 +234,7 @@
       }
     }
     .feature-card {
-      background: #F8F9FA;
+      background: #F7F1E8;
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 16px 18px;
@@ -233,7 +242,7 @@
     .feature-card h4 {
       font-size: 13.5px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 6px;
       display: flex;
       align-items: center;
@@ -253,25 +262,26 @@
       font-size: 11.5px;
     }
     .journey-table th {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       padding: 8px 10px;
       text-align: left;
       font-weight: 700;
       font-size: 11px;
+      border: 1px solid var(--accent);
     }
     .journey-table td {
-      border: 1px solid #ECECEC;
+      border: 1px solid var(--border);
       padding: 8px 10px;
       vertical-align: top;
       color: var(--text-muted);
       line-height: 1.45;
     }
     .journey-table tr:nth-child(even) td {
-      background: #F9F9FB;
+      background: #F7F1E8;
     }
 
-    /* 05. MY ROLE (Exact Biotic Milk Solid Black Rounded Pills) */
+    /* 05. MY ROLE (Deep Espresso Brown Rounded Pills) */
     .role-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -284,14 +294,21 @@
       }
     }
     .role-pill-black {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       border-radius: 30px;
       padding: 12px 16px;
       font-size: 12.5px;
       font-weight: 600;
       text-align: center;
       letter-spacing: 0.2px;
+      border: 1px solid var(--accent);
+      box-shadow: 0 4px 12px rgba(42, 22, 14, 0.12);
+      transition: all 0.2s ease;
+    }
+    .role-pill-black:hover {
+      background: var(--accent);
+      transform: translateY(-1px);
     }
 
     /* 06. DESIGN THINKING PROCESS (5-Step Pipeline) */
@@ -314,18 +331,19 @@
       width: 48px;
       height: 48px;
       border-radius: 50%;
-      border: 1.5px solid #111111;
+      border: 1.5px solid var(--accent);
       display: flex;
       align-items: center;
       justify-content: center;
       margin: 0 auto 12px;
       font-size: 18px;
-      color: #111111;
+      color: var(--accent);
+      background: #F7F1E8;
     }
     .dt-title {
       font-size: 14px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 8px;
     }
     .dt-items {
@@ -335,7 +353,7 @@
       color: var(--text-muted);
     }
 
-    /* 07. PROJECT TIMELINE (Gantt Chart with Black Pill Tabs) */
+    /* 07. PROJECT TIMELINE (Gantt Chart with Espresso Pill Tabs) */
     .timeline-tabs {
       display: flex;
       justify-content: center;
@@ -343,13 +361,14 @@
       margin: 20px 0 25px;
     }
     .timeline-tab-black {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       padding: 8px 30px;
       border-radius: 20px;
       font-size: 12.5px;
       font-weight: 700;
       letter-spacing: 0.5px;
+      border: 1px solid var(--accent);
     }
     .timeline-chart {
       width: 100%;
@@ -357,15 +376,15 @@
       margin-top: 15px;
     }
     .timeline-chart th {
-      border-bottom: 1.5px solid #111111;
+      border-bottom: 1.5px solid var(--accent-espresso);
       padding: 10px 4px;
       font-size: 11px;
       font-weight: 700;
       text-align: center;
-      color: #111111;
+      color: var(--text-main);
     }
     .timeline-chart td {
-      border-bottom: 1px solid #ECECEC;
+      border-bottom: 1px solid var(--border);
       padding: 9px 4px;
       font-size: 11.5px;
       text-align: center;
@@ -378,8 +397,8 @@
       width: 32%;
     }
     .timeline-bar {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent);
+      color: #FFFDF9;
       border-radius: 4px;
       font-size: 9.5px;
       font-weight: 700;
@@ -397,11 +416,12 @@
       display: flex;
       align-items: center;
       gap: 8px;
+      color: var(--text-main);
     }
     .research-subheading::before {
       content: '●';
       font-size: 10px;
-      color: #111111;
+      color: var(--accent-caramel);
     }
     .research-question-list {
       margin-left: 20px;
@@ -448,12 +468,12 @@
     }
     .donut-bg-circle {
       fill: none;
-      stroke: #EAEAEA;
+      stroke: #E8DFD3;
       stroke-width: 4;
     }
     .donut-val-circle {
       fill: none;
-      stroke: #111111;
+      stroke: var(--accent);
       stroke-width: 4;
       stroke-linecap: round;
     }
@@ -465,7 +485,7 @@
       justify-content: center;
       font-size: 14px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
     }
     .donut-legend {
       display: flex;
@@ -489,32 +509,34 @@
       border-radius: 14px;
       padding: 30px 28px;
       margin-bottom: 35px;
-      background: #FFFFFF;
+      background: #FCF9F5;
       position: relative;
       page-break-inside: avoid;
+      box-shadow: 0 8px 30px rgba(42, 22, 14, 0.04);
     }
     .persona-sheet-topbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1.5px solid #111111;
+      border-bottom: 1.5px solid var(--accent);
       padding-bottom: 12px;
       margin-bottom: 20px;
     }
     .persona-sheet-badge {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       font-size: 10px;
       font-weight: 800;
       letter-spacing: 1.2px;
       padding: 5px 14px;
       border-radius: 20px;
       text-transform: uppercase;
+      border: 1px solid var(--accent);
     }
     .persona-sheet-page-num {
       font-size: 11px;
       font-weight: 700;
-      color: var(--text-muted);
+      color: var(--accent-caramel);
       letter-spacing: 1.5px;
       text-transform: uppercase;
     }
@@ -548,14 +570,14 @@
     .persona-left-sidebar {
       display: flex;
       flex-direction: column;
-      border-right: 1px solid #ECECEC;
+      border-right: 1px solid var(--border);
       padding-right: 22px;
     }
     @media (max-width: 768px) {
       .persona-left-sidebar {
         border-right: none;
         padding-right: 0;
-        border-bottom: 1px solid #ECECEC;
+        border-bottom: 1px solid var(--border);
         padding-bottom: 22px;
       }
     }
@@ -570,21 +592,21 @@
       width: 76px;
       height: 76px;
       border-radius: 50%;
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       font-size: 28px;
       font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
       margin-bottom: 8px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+      box-shadow: 0 4px 15px rgba(42, 22, 14, 0.2);
       border: 3px solid var(--accent-gold);
     }
     .persona-sidebar-name {
       font-size: 16px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
     }
     .persona-sidebar-role {
       font-size: 11px;
@@ -600,12 +622,12 @@
     }
     .persona-meta-table td {
       padding: 5px 0;
-      border-bottom: 1px solid #F0F0F0;
+      border-bottom: 1px solid var(--border);
       color: var(--text-muted);
       line-height: 1.4;
     }
     .persona-meta-table td strong {
-      color: #111111;
+      color: var(--text-main);
       font-weight: 700;
       display: inline-block;
       min-width: 72px;
@@ -620,17 +642,18 @@
     .persona-tag-pill {
       font-size: 10px;
       font-weight: 700;
-      background: #F0F2F6;
-      color: #111111;
+      background: #EFE6DC;
+      color: var(--text-main);
       padding: 3px 8px;
       border-radius: 10px;
+      border: 1px solid #DFD2C4;
     }
     .trait-meter-title {
       font-size: 10.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
-      color: #111111;
+      color: var(--text-main);
       margin: 14px 0 8px;
     }
     .trait-meter-group {
@@ -647,13 +670,13 @@
     .trait-bar-track {
       width: 100%;
       height: 5px;
-      background: #EAEAEA;
+      background: #E8DFD3;
       border-radius: 3px;
       overflow: hidden;
     }
     .trait-bar-fill {
       height: 100%;
-      background: #111111;
+      background: var(--accent);
       border-radius: 3px;
     }
     .hardware-tag-list {
@@ -665,30 +688,30 @@
     .hardware-tag {
       font-size: 9.5px;
       font-weight: 700;
-      background: #F4F5F7;
-      color: #333333;
+      background: #F4EBE0;
+      color: var(--text-main);
       padding: 2px 6px;
       border-radius: 4px;
-      border: 1px solid #E5E7EB;
+      border: 1px solid #E2D6C7;
     }
 
     /* Right Column Cards */
     .persona-verbatim-quote {
-      background: #FDFBF7;
-      border-left: 3.5px solid var(--accent);
+      background: #F7F1E8;
+      border-left: 4px solid var(--accent);
       padding: 14px 18px;
       border-radius: 0 8px 8px 0;
       font-size: 12px;
       line-height: 1.6;
       font-style: italic;
-      color: #222222;
+      color: var(--text-main);
       margin-bottom: 18px;
-      border: 1px solid #EADBCC;
+      border: 1px solid var(--border);
       border-left-width: 4px;
     }
     .persona-story-card {
       background: #FFFFFF;
-      border: 1px solid #ECECEC;
+      border: 1px solid var(--border);
       border-radius: 8px;
       padding: 16px 18px;
       margin-bottom: 18px;
@@ -698,7 +721,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 6px;
     }
     .persona-story-card p {
@@ -711,8 +734,8 @@
       margin-bottom: 0;
     }
     .day-in-life-box {
-      background: #F8F9FA;
-      border: 1px solid #EAEAEA;
+      background: #F7F1E8;
+      border: 1px solid var(--border);
       border-radius: 8px;
       padding: 14px 16px;
       margin-bottom: 18px;
@@ -743,8 +766,8 @@
       color: var(--text-muted);
     }
     .day-time-badge {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       font-size: 9px;
       font-weight: 700;
       padding: 2px 6px;
@@ -752,10 +775,11 @@
       white-space: nowrap;
       min-width: 60px;
       text-align: center;
+      border: 1px solid var(--accent);
     }
     .day-time-badge.accent {
-      background: var(--accent);
-      color: #FFFFFF;
+      background: var(--accent-caramel);
+      color: #FFFDF9;
     }
     .quadrant-grid-expanded {
       display: grid;
@@ -768,17 +792,17 @@
       }
     }
     .quadrant-expanded-card {
-      background: #F8F9FA;
+      background: #F7F1E8;
       border-radius: 8px;
       padding: 12px 14px;
-      border: 1px solid #ECECEC;
+      border: 1px solid var(--border);
     }
     .quadrant-expanded-card h5 {
       font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 6px;
       display: flex;
       align-items: center;
@@ -812,26 +836,27 @@
       flex-direction: column;
       align-items: center;
       text-align: center;
-      border-right: 1px solid #ECECEC;
+      border-right: 1px solid var(--border);
       padding-right: 20px;
     }
     .persona-photo-circle {
       width: 72px;
       height: 72px;
       border-radius: 50%;
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       font-size: 26px;
       font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
       margin-bottom: 10px;
+      border: 2px solid var(--accent-gold);
     }
     .persona-name {
       font-size: 15px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 4px;
     }
     .persona-demog-table {
@@ -854,17 +879,17 @@
       gap: 14px;
     }
     .p-quadrant {
-      background: #F8F9FA;
+      background: #F7F1E8;
       border-radius: 8px;
       padding: 12px 14px;
-      border: 1px solid #ECECEC;
+      border: 1px solid var(--border);
     }
     .p-quadrant h5 {
       font-size: 11.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 6px;
     }
     .p-quadrant p, .p-quadrant li {
@@ -874,7 +899,7 @@
       list-style: none;
     }
 
-    /* EMPATHY MAP (Solid Black/Dark Quadrant Blocks) */
+    /* EMPATHY MAP (Solid Espresso Quadrant Blocks) */
     .empathy-blocks-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -887,10 +912,12 @@
       }
     }
     .empathy-black-card {
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       border-radius: 10px;
       padding: 18px 20px;
+      border: 1px solid var(--accent);
+      box-shadow: 0 4px 15px rgba(42, 22, 14, 0.1);
     }
     .empathy-black-card h5 {
       font-size: 13px;
@@ -898,15 +925,15 @@
       text-transform: uppercase;
       letter-spacing: 1px;
       margin-bottom: 8px;
-      color: #FFFFFF;
+      color: var(--accent-gold);
     }
     .empathy-black-card p {
       font-size: 12px;
       line-height: 1.55;
-      color: #D1D5DB;
+      color: #EBDDCC;
     }
 
-    /* 10. TASK FLOW (Exact Biotic Milk Flowchart Boxes with Arrows) */
+    /* 10. TASK FLOW */
     .taskflow-wrap {
       margin: 20px 0;
     }
@@ -919,18 +946,18 @@
     }
     .flow-node-biotic {
       background: #FFFFFF;
-      border: 1.5px solid #111111;
+      border: 1.5px solid var(--accent);
       border-radius: 8px;
       padding: 8px 14px;
       font-size: 11.5px;
       font-weight: 700;
-      color: #111111;
+      color: var(--text-main);
       text-align: center;
     }
     .flow-arrow-biotic {
       font-size: 14px;
       font-weight: bold;
-      color: #111111;
+      color: var(--accent-caramel);
     }
 
     /* 11. CARD SORTING (4 Clean Cards) */
@@ -948,16 +975,17 @@
     .sorting-white-card {
       background: #FFFFFF;
       border: 1px solid var(--border);
+      border-top: 3.5px solid var(--accent);
       border-radius: 10px;
       padding: 16px 14px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+      box-shadow: 0 4px 12px rgba(42, 22, 14, 0.04);
     }
     .sorting-white-card h5 {
       font-size: 13px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 10px;
-      border-bottom: 1.5px solid #111111;
+      border-bottom: 1.5px solid var(--border);
       padding-bottom: 6px;
     }
     .sorting-white-card li {
@@ -965,12 +993,12 @@
       font-size: 11.5px;
       color: var(--text-muted);
       padding: 4px 0;
-      border-bottom: 1px dashed #EAEAEA;
+      border-bottom: 1px dashed var(--border);
     }
 
     /* 12. INFORMATION ARCHITECTURE (Tree Hierarchy Diagram) */
     .ia-tree-container {
-      background: #F8F9FA;
+      background: #F7F1E8;
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 24px;
@@ -979,13 +1007,14 @@
     }
     .ia-node-pill {
       display: inline-block;
-      background: #111111;
-      color: #FFFFFF;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
       padding: 7px 18px;
       border-radius: 20px;
       font-size: 12px;
       font-weight: 700;
       margin-bottom: 12px;
+      border: 1px solid var(--accent);
     }
     .ia-subnode-grid {
       display: grid;
@@ -1005,7 +1034,7 @@
       padding: 10px 8px;
       font-size: 11px;
       font-weight: 600;
-      color: #111111;
+      color: var(--text-main);
     }
     .ia-box span {
       display: block;
@@ -1024,13 +1053,13 @@
       border-radius: 12px;
       padding: 24px;
       margin-bottom: 24px;
-      background: #FFFFFF;
+      background: #FCF9F5;
     }
     .font-specimen-header {
       font-size: 16px;
       font-weight: 800;
       margin-bottom: 8px;
-      color: #111111;
+      color: var(--text-main);
     }
     .font-desc-text {
       font-size: 12.5px;
@@ -1041,7 +1070,7 @@
     .font-alphabet-display {
       font-size: 13px;
       letter-spacing: 1px;
-      color: #111111;
+      color: var(--text-main);
       font-weight: 600;
       margin-bottom: 12px;
       word-break: break-all;
@@ -1054,9 +1083,10 @@
     .f-weight-pill {
       font-size: 11.5px;
       padding: 4px 12px;
-      background: #F0F2F6;
+      background: var(--accent-espresso);
       border-radius: 6px;
-      color: #111111;
+      color: #FFFDF9;
+      border: 1px solid var(--accent);
     }
 
     .color-swatches-grid {
@@ -1077,13 +1107,13 @@
       height: 50px;
       border-radius: 50%;
       margin-bottom: 8px;
-      border: 1px solid rgba(0,0,0,0.1);
-      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+      border: 1.5px solid rgba(42, 22, 14, 0.15);
+      box-shadow: 0 4px 10px rgba(42, 22, 14, 0.08);
     }
     .c-name {
       font-size: 11px;
       font-weight: 700;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 2px;
     }
     .c-hex {
@@ -1107,9 +1137,9 @@
     }
     .visual-mockup-frame {
       border-radius: 12px;
-      border: 3px solid #111111;
+      border: 3px solid var(--accent);
       overflow: hidden;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      box-shadow: 0 10px 30px rgba(42, 22, 14, 0.15);
     }
     .visual-mockup-frame img {
       width: 100%;
@@ -1121,12 +1151,12 @@
     .callout-item {
       margin-bottom: 14px;
       padding-left: 14px;
-      border-left: 3px solid #111111;
+      border-left: 3px solid var(--accent);
     }
     .callout-item h5 {
       font-size: 13px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 2px;
     }
     .callout-item p {
@@ -1148,7 +1178,7 @@
       }
     }
     .gallery-item {
-      background: #F8F9FA;
+      background: #F7F1E8;
       border-radius: 10px;
       border: 1px solid var(--border);
       padding: 8px;
@@ -1158,16 +1188,16 @@
       width: 100%;
       border-radius: 6px;
       display: block;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+      box-shadow: 0 4px 10px rgba(42, 22, 14, 0.08);
     }
     .gallery-caption {
       font-size: 10.5px;
       font-weight: 700;
-      color: #111111;
+      color: var(--text-main);
       margin-top: 6px;
     }
 
-    /* 16. FOOTER (Exact Biotic Milk Sitting Figure & Copy) */
+    /* 16. FOOTER */
     .biotic-footer {
       text-align: center;
       padding: 50px 0 20px;
@@ -1182,7 +1212,7 @@
     .footer-thanks-title {
       font-size: 20px;
       font-weight: 800;
-      color: #111111;
+      color: var(--text-main);
       margin-bottom: 6px;
     }
     .footer-sub-text {
@@ -1195,10 +1225,11 @@
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 1.5px;
-      color: #111111;
-      background: #F0F2F6;
+      color: var(--text-main);
+      background: #EFE6DC;
       padding: 6px 16px;
       border-radius: 20px;
+      border: 1px solid #DFD2C4;
     }
 
     /* Floating PDF Action Bar */
@@ -1212,22 +1243,22 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #111111;
-      color: #FFFFFF;
-      border: 1.5px solid #000000;
+      background: var(--accent-espresso);
+      color: #FFFDF9;
+      border: 1.5px solid var(--accent-gold);
       padding: 10px 20px;
       border-radius: 30px;
       font-family: inherit;
       font-size: 13px;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+      box-shadow: 0 8px 24px rgba(42, 22, 14, 0.25);
       transition: all 0.2s ease;
     }
     .pdf-download-btn:hover {
-      background: #333333;
+      background: var(--accent);
       transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(0,0,0,0.24);
+      box-shadow: 0 12px 28px rgba(42, 22, 14, 0.35);
     }
     .pdf-download-btn svg {
       width: 15px;
@@ -1237,7 +1268,7 @@
     /* Print & PDF Media Styles */
     @media print {
       body {
-        background: #FFFFFF !important;
+        background: #FCF9F5 !important;
         padding: 0 !important;
       }
       .board-container {
@@ -1245,6 +1276,8 @@
         max-width: 100% !important;
         padding: 20px 25px !important;
         border-radius: 0 !important;
+        border: none !important;
+        background: #FCF9F5 !important;
       }
       .pdf-action-bar {
         display: none !important;
@@ -1381,7 +1414,7 @@
             <li><strong>Target Audience 4:</strong> Sunita Menon (52, Literature Teacher) — Mature adult seeking calm lined cream paper with zero subscription paywalls.</li>
           </ul>
           <div class="silhouette-box">
-            <svg viewBox="0 0 160 80" fill="#111111">
+            <svg viewBox="0 0 160 80" fill="#2A160E">
               <circle cx="35" cy="22" r="10"/>
               <path d="M20,65 C20,45 50,45 50,65 L50,75 L20,75 Z"/>
               <circle cx="80" cy="18" r="12"/>
@@ -1397,7 +1430,7 @@
             We approached memory keeping not as a clinical productivity utility, but as an authentic editorial heirloom publication. By substituting end-of-day typing fatigue with ambient 60-second speech dictation, and eliminating server subscriptions through local-first encryption, TO MYSELF guarantees both emotional intimacy and total data sovereignty.
           </p>
           <div class="silhouette-box">
-            <svg viewBox="0 0 160 80" fill="none" stroke="#111111" stroke-width="2.5">
+            <svg viewBox="0 0 160 80" fill="none" stroke="#2A160E" stroke-width="2.5">
               <rect x="25" y="15" width="110" height="50" rx="6"/>
               <line x1="45" y1="30" x2="115" y2="30"/>
               <line x1="45" y1="42" x2="95" y2="42"/>
@@ -1605,8 +1638,8 @@
             <div class="donut-center-pct">88%</div>
           </div>
           <div class="donut-legend">
-            <span><span class="legend-dot" style="background:#111;"></span> Yes 88%</span>
-            <span><span class="legend-dot" style="background:#DDD;"></span> No 12%</span>
+            <span><span class="legend-dot" style="background:var(--accent);"></span> Yes 88%</span>
+            <span><span class="legend-dot" style="background:#D8CFC4;"></span> No 12%</span>
           </div>
         </div>
 
@@ -1621,8 +1654,8 @@
             <div class="donut-center-pct">82%</div>
           </div>
           <div class="donut-legend">
-            <span><span class="legend-dot" style="background:#111;"></span> Yes 82%</span>
-            <span><span class="legend-dot" style="background:#DDD;"></span> No 18%</span>
+            <span><span class="legend-dot" style="background:var(--accent);"></span> Yes 82%</span>
+            <span><span class="legend-dot" style="background:#D8CFC4;"></span> No 18%</span>
           </div>
         </div>
 
@@ -1637,8 +1670,8 @@
             <div class="donut-center-pct">78%</div>
           </div>
           <div class="donut-legend">
-            <span><span class="legend-dot" style="background:#111;"></span> Yes 78%</span>
-            <span><span class="legend-dot" style="background:#DDD;"></span> No 22%</span>
+            <span><span class="legend-dot" style="background:var(--accent);"></span> Yes 78%</span>
+            <span><span class="legend-dot" style="background:#D8CFC4;"></span> No 22%</span>
           </div>
         </div>
 
@@ -1653,8 +1686,8 @@
             <div class="donut-center-pct">96%</div>
           </div>
           <div class="donut-legend">
-            <span><span class="legend-dot" style="background:#111;"></span> Yes 96%</span>
-            <span><span class="legend-dot" style="background:#DDD;"></span> No 4%</span>
+            <span><span class="legend-dot" style="background:var(--accent);"></span> Yes 96%</span>
+            <span><span class="legend-dot" style="background:#D8CFC4;"></span> No 4%</span>
           </div>
         </div>
 
@@ -1669,8 +1702,8 @@
             <div class="donut-center-pct">92%</div>
           </div>
           <div class="donut-legend">
-            <span><span class="legend-dot" style="background:#111;"></span> Yes 92%</span>
-            <span><span class="legend-dot" style="background:#DDD;"></span> No 8%</span>
+            <span><span class="legend-dot" style="background:var(--accent);"></span> Yes 92%</span>
+            <span><span class="legend-dot" style="background:#D8CFC4;"></span> No 8%</span>
           </div>
         </div>
       </div>
@@ -2021,14 +2054,14 @@
         </thead>
         <tbody>
           <tr>
-            <td style="font-weight: 700; color: #111;">Sandra (26)<br>Remote SWE</td>
+            <td style="font-weight: 700; color: var(--text-main);">Sandra (26)<br>Remote SWE</td>
             <td>Stares at dual screens debugging code for 9 hours. Wrist aches.</td>
             <td>Cooks dinner, makes evening tea. Hands are wet and busy.</td>
             <td>Lies in bed. Remembers childhood diary habit. Typing feels like work.</td>
             <td>Taps central mic, speaks in Malayalam/English. Words typeset live. Peaceful sleep.</td>
           </tr>
           <tr>
-            <td style="font-weight: 700; color: #111;">Ujjwal (22)<br>Nurse Abroad</td>
+            <td style="font-weight: 700; color: var(--text-main);">Ujjwal (22)<br>Nurse Abroad</td>
             <td>12-hour hospital shift in Munich, patient care, language exams.</td>
             <td>Freezing commute on S-Bahn train. Heavy emotional exhaustion.</td>
             <td>Eats solitary dinner. Wants to share day without burdening friends.</td>
@@ -2045,7 +2078,7 @@
       <h2 class="section-title">Task Flow</h2>
       
       <div class="taskflow-wrap">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px;">The Process of 60-Second Bedtime Voice Typesetting</div>
+        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">The Process of 60-Second Bedtime Voice Typesetting</div>
         <div class="flow-chain-biotic">
           <div class="flow-node-biotic">Start App</div>
           <div class="flow-arrow-biotic">➔</div>
@@ -2059,12 +2092,12 @@
           <div class="flow-arrow-biotic">➔</div>
           <div class="flow-node-biotic">Swipe-to-Save</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: #111; color: #FFF;">"Another day kept ✨"</div>
+          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">"Another day kept ✨"</div>
         </div>
       </div>
 
       <div class="taskflow-wrap" style="margin-top: 24px;">
-        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px;">The Process of 6-Month Retrospective Keyword Search</div>
+        <div style="font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">The Process of 6-Month Retrospective Keyword Search</div>
         <div class="flow-chain-biotic">
           <div class="flow-node-biotic">Start App</div>
           <div class="flow-arrow-biotic">➔</div>
@@ -2078,7 +2111,7 @@
           <div class="flow-arrow-biotic">➔</div>
           <div class="flow-node-biotic">Select Item</div>
           <div class="flow-arrow-biotic">➔</div>
-          <div class="flow-node-biotic" style="background: #111; color: #FFF;">Replay Audio Capsule</div>
+          <div class="flow-node-biotic" style="background: var(--accent-espresso); color: #FFFDF9; border: 1px solid var(--accent);">Replay Audio Capsule</div>
         </div>
       </div>
     </section>
@@ -2131,9 +2164,9 @@
       <h2 class="section-title">Information Architecture</h2>
       <div class="ia-tree-container">
         <div class="ia-node-pill">Start Page (Photorealistic Cognac Cover)</div>
-        <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px;">↓</div>
-        <div class="ia-node-pill" style="background: #333;">Sign up / "This Journal Belongs To" / Passcode Vault</div>
-        <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px;">↓</div>
+        <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: var(--accent-caramel);">↓</div>
+        <div class="ia-node-pill" style="background: var(--accent-espresso); border: 1px solid var(--accent-caramel);">Sign up / "This Journal Belongs To" / Passcode Vault</div>
+        <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: var(--accent-caramel);">↓</div>
         <div class="ia-node-pill" style="background: var(--accent);">Home Sanctuary Hub</div>
 
         <div class="ia-subnode-grid">
@@ -2168,22 +2201,22 @@
         </thead>
         <tbody>
           <tr>
-            <td style="font-weight: 700; color: #111;">Primary Use Case</td>
+            <td style="font-weight: 700; color: var(--text-main);">Primary Use Case</td>
             <td>Daytime reflections, cafe scrapbooking, photo collage.</td>
             <td>Bedtime voice journaling in dark bedrooms before sleep.</td>
           </tr>
           <tr>
-            <td style="font-weight: 700; color: #111;">Book Base & Paper</td>
+            <td style="font-weight: 700; color: var(--text-main);">Book Base & Paper</td>
             <td>Warm Saddle Cognac Leather (#4A2514) on Cream Paper (#FDFBF7).</td>
             <td>Deep Midnight Espresso (#1A0D07) on Smoked Paper (#1E1B18).</td>
           </tr>
           <tr>
-            <td style="font-weight: 700; color: #111;">Typography Ink</td>
+            <td style="font-weight: 700; color: var(--text-main);">Typography Ink</td>
             <td>Sepia Diary Ink (#381E12) with 28px notebook rules.</td>
             <td>Luminous Gold Parchment (#EADCC9) with amber low-light rules.</td>
           </tr>
           <tr>
-            <td style="font-weight: 700; color: #111;">Circadian Impact</td>
+            <td style="font-weight: 700; color: var(--text-main);">Circadian Impact</td>
             <td>Non-glare natural daylight reading contrast.</td>
             <td>Zero blue-light emission; protects bedtime melatonin.</td>
           </tr>
@@ -2218,37 +2251,37 @@
       </div>
 
       <!-- Colors Used -->
-      <div style="font-size: 15px; font-weight: 800; margin-bottom: 12px;">Color Used</div>
+      <div style="font-size: 15px; font-weight: 800; margin-bottom: 12px; color: var(--text-main);">Color Used (Warm Beige & Brown Palette)</div>
       <div class="color-swatches-grid">
         <div class="color-swatch-card">
           <div class="c-circle" style="background: #4A2514;"></div>
-          <div class="c-name">Primary Color</div>
+          <div class="c-name">Saddle Cognac</div>
           <div class="c-hex">#4A2514</div>
         </div>
         <div class="color-swatch-card">
-          <div class="c-circle" style="background: #D9B88F;"></div>
-          <div class="c-name">Secondary Color</div>
-          <div class="c-hex">#D9B88F</div>
+          <div class="c-circle" style="background: #8B5A2B;"></div>
+          <div class="c-name">Warm Caramel</div>
+          <div class="c-hex">#8B5A2B</div>
         </div>
         <div class="color-swatch-card">
-          <div class="c-circle" style="background: #111111;"></div>
-          <div class="c-name">Text Color</div>
-          <div class="c-hex">#111111</div>
+          <div class="c-circle" style="background: #2A160E;"></div>
+          <div class="c-name">Deep Espresso</div>
+          <div class="c-hex">#2A160E</div>
         </div>
         <div class="color-swatch-card">
-          <div class="c-circle" style="background: #595959;"></div>
-          <div class="c-name">Text Color</div>
-          <div class="c-hex">#595959</div>
+          <div class="c-circle" style="background: #6E5A4E;"></div>
+          <div class="c-name">Mocha Taupe</div>
+          <div class="c-hex">#6E5A4E</div>
         </div>
         <div class="color-swatch-card">
-          <div class="c-circle" style="background: #F4F1EA;"></div>
-          <div class="c-name">BG Color</div>
-          <div class="c-hex">#F4F1EA</div>
+          <div class="c-circle" style="background: #F4ECE1;"></div>
+          <div class="c-name">Linen Beige</div>
+          <div class="c-hex">#F4ECE1</div>
         </div>
         <div class="color-swatch-card">
-          <div class="c-circle" style="background: #D4AF37;"></div>
-          <div class="c-name">Accent Gold</div>
-          <div class="c-hex">#D4AF37</div>
+          <div class="c-circle" style="background: #C69239;"></div>
+          <div class="c-name">Antique Gold</div>
+          <div class="c-hex">#C69239</div>
         </div>
       </div>
     </section>
@@ -2363,10 +2396,10 @@
     <!-- 17. FOOTER (Exact Biotic Milk Silhouette & Copy) -->
     <footer class="biotic-footer">
       <div class="footer-illus-box">
-        <svg viewBox="0 0 120 100" fill="#111111">
+        <svg viewBox="0 0 120 100" fill="#2A160E">
           <circle cx="55" cy="24" r="12"/>
           <path d="M30,85 L45,50 L75,50 L85,85 L70,85 L65,65 L48,65 L42,85 Z"/>
-          <rect x="65" y="48" width="30" height="20" rx="3" fill="#333"/>
+          <rect x="65" y="48" width="30" height="20" rx="3" fill="#4A2514"/>
         </svg>
       </div>
       <div class="footer-thanks-title">Thank you for your time :)</div>
