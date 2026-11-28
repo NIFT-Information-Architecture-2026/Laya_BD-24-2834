@@ -899,6 +899,132 @@
       list-style: none;
     }
 
+    /* DEDICATED THEME PAGE SHEET & COMPONENTS */
+    .theme-page-sheet {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 28px;
+      margin-bottom: 35px;
+      background: #FCF9F5;
+      position: relative;
+      page-break-inside: avoid;
+      box-shadow: 0 8px 30px rgba(42, 22, 14, 0.04);
+    }
+    .theme-sheet-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+    }
+    .theme-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-top: 18px;
+    }
+    @media (max-width: 768px) {
+      .theme-cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .theme-showcase-card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 20px;
+      position: relative;
+      box-shadow: 0 4px 16px rgba(42, 22, 14, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .theme-showcase-card.simple {
+      border-top: 4px solid #4A2514;
+    }
+    .theme-showcase-card.vibrant {
+      border-top: 4px solid #D8B4E2;
+    }
+    .theme-card-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      padding: 4px 10px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .tag-simple {
+      background: #2A160E;
+      color: #FFFDF9;
+      border: 1px solid var(--accent);
+    }
+    .tag-vibrant {
+      background: linear-gradient(135deg, #D8B4E2, #B3D9FF, #C1E1C1, #FFD1A4);
+      color: #2A160E;
+      border: 1px solid rgba(42, 22, 14, 0.2);
+    }
+    .theme-card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+    .theme-card-subtitle {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 14px;
+      font-style: italic;
+    }
+    .theme-meta-list {
+      list-style: none;
+      margin: 10px 0;
+      padding: 0;
+    }
+    .theme-meta-list li {
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      padding-left: 18px;
+      position: relative;
+    }
+    .theme-meta-list li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      font-size: 10px;
+      color: var(--accent-caramel);
+    }
+    .theme-palette-preview {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+    .theme-chip {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(42, 22, 14, 0.2);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+    }
+    .theme-mockup-snippet {
+      background: #FDFBF7;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 14px;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
     /* EMPATHY MAP (Solid Espresso Quadrant Blocks) */
     .empathy-blocks-grid {
       display: grid;
@@ -1550,7 +1676,7 @@
         page-break-inside: avoid !important;
         break-inside: avoid !important;
       }
-      .persona-page-sheet {
+      .persona-page-sheet, .theme-page-sheet {
         page-break-before: always !important;
         page-break-after: always !important;
         break-before: page !important;
@@ -2785,6 +2911,134 @@
 
     <div class="section-divider"></div>
 
+    <!-- DEDICATED THEME PAGE SHEET: DUAL THEMES (SIMPLE VS. VIBRANT COLORFUL) -->
+    <div class="theme-page-sheet" id="theme-system-page">
+      <div class="theme-sheet-topbar">
+        <span class="persona-sheet-badge">THEME SYSTEM SPECIFICATION</span>
+        <span class="persona-sheet-page-num">DEDICATED THEME PAGE • SETTINGS CUSTOMIZABLE</span>
+      </div>
+
+      <div class="persona-hero-header">
+        <h3 class="persona-sheet-title">Dual Themes: Simple vs. Vibrant Colorful</h3>
+        <p class="persona-sheet-subtitle">
+          Two tailored sensory environments: Timeless warm minimalism for mature adults &amp; playful pastel VIBGYOR scrapbooking for creative youth
+        </p>
+      </div>
+
+      <div class="theme-cards-grid">
+        <!-- 1. SIMPLE THEME SHOWCASE -->
+        <div class="theme-showcase-card simple">
+          <div>
+            <span class="theme-card-tag tag-simple">Theme 01 • Classic Editorial</span>
+            <h4 class="theme-card-title">Simple Theme</h4>
+            <div class="theme-card-subtitle">Black, Beige, Brown, White &amp; Earth Neutrals</div>
+            
+            <p style="font-size: 11.5px; color: var(--text-muted); line-height: 1.5; margin-bottom: 12px;">
+              Designed for mature adults (40s–50s), minimalist writers, and professionals seeking quiet peace after exhaustive screen shifts. Zero visual noise or distractions.
+            </p>
+
+            <ul class="theme-meta-list">
+              <li><strong>Color Palette:</strong> Deep Obsidian Black, Saddle Cognac, Warm Caramel, Linen Beige, and Cloud Parchment White.</li>
+              <li><strong>Paper Texture:</strong> Clean 28px ruled cream parchment paper with subtle fiber grain and high-contrast sepia ink typography.</li>
+              <li><strong>Materiality:</strong> Cognac leather cover, 5 raised spine ribs, single brass gold closure clasp, and neat stitched borders.</li>
+              <li><strong>Bedtime Calm:</strong> Generous white space engineered for dim-light reading and strain-free nightly voice review.</li>
+            </ul>
+
+            <!-- Mini Visual Notebook Mockup Snippet -->
+            <div class="theme-mockup-snippet" style="border-left: 3px solid var(--accent); background: #FAF7F2;">
+              <div style="display: flex; justify-content: space-between; font-size: 9.5px; color: var(--text-muted); font-weight: 700; margin-bottom: 6px;">
+                <span>📅 14 OCT 2026 • 11:15 PM</span>
+                <span style="color: var(--accent);">Simple Journal Spread</span>
+              </div>
+              <div style="font-family: 'DM Sans', sans-serif; font-size: 11px; color: var(--text-main); border-bottom: 1px solid #E5D8C8; padding-bottom: 4px; margin-bottom: 4px;">
+                Quiet reflections after evening tea. Today was productive and calm.
+              </div>
+              <div style="font-family: 'DM Sans', sans-serif; font-size: 11px; color: var(--text-muted); border-bottom: 1px solid #E5D8C8; padding-bottom: 4px;">
+                No urgent tasks left. Spoke my thoughts in 50 seconds. Peaceful sleep.
+              </div>
+            </div>
+          </div>
+
+          <div class="theme-palette-preview">
+            <span style="font-size: 10px; font-weight: 800; color: var(--text-main); margin-right: 4px;">Palette:</span>
+            <div class="theme-chip" style="background: #111111;" title="Obsidian Black (#111111)"></div>
+            <div class="theme-chip" style="background: #2A160E;" title="Deep Espresso (#2A160E)"></div>
+            <div class="theme-chip" style="background: #4A2514;" title="Saddle Cognac (#4A2514)"></div>
+            <div class="theme-chip" style="background: #8B5A2B;" title="Warm Caramel (#8B5A2B)"></div>
+            <div class="theme-chip" style="background: #F4ECE1;" title="Linen Beige (#F4ECE1)"></div>
+            <div class="theme-chip" style="background: #FFFDF9;" title="Parchment White (#FFFDF9)"></div>
+          </div>
+        </div>
+
+        <!-- 2. VIBRANT THEME SHOWCASE -->
+        <div class="theme-showcase-card vibrant">
+          <div>
+            <span class="theme-card-tag tag-vibrant">Theme 02 • Creative Collage</span>
+            <h4 class="theme-card-title">Vibrant Theme</h4>
+            <div class="theme-card-subtitle">Soft Pastel Shades of VIBGYOR (Violet to Red)</div>
+            
+            <p style="font-size: 11.5px; color: var(--text-muted); line-height: 1.5; margin-bottom: 12px;">
+              Crafted for students, fashion and design creatives, visual scrapbookers, and expressive journaling lovers who celebrate everyday tactile memories.
+            </p>
+
+            <ul class="theme-meta-list">
+              <li><strong>Pastel VIBGYOR Shades:</strong> Violet, Indigo, Blue, Green, Yellow, Orange, and Red curated in delicate, non-glare pastel saturation.</li>
+              <li><strong>Collage Stationery:</strong> Multi-color washi masking tape with realistic jagged cuts, and polaroid photo prints pinned with wire clips.</li>
+              <li><strong>Expressive Tags:</strong> Soft pastel category badges (#juryday, #nift2026, #firstcar) for visual indexing and cheerful recall.</li>
+              <li><strong>Creative Soul:</strong> Playful handwriting cursive fonts, expressive mood stamps, and action manifestation star pins.</li>
+            </ul>
+
+            <!-- Mini Visual Scrapbook Mockup Snippet -->
+            <div class="theme-mockup-snippet" style="border-left: 3px solid #D8B4E2; background: #FFFDFB; position: relative;">
+              <!-- Washi Tape Simulation -->
+              <div style="position: absolute; top: -6px; right: 12px; background: #FFD1A4; color: #4A2514; font-size: 8px; font-weight: 800; padding: 2px 8px; transform: rotate(3deg); box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                WASHI TAPE
+              </div>
+              <div style="display: flex; gap: 6px; font-size: 9px; margin-bottom: 6px; align-items: center;">
+                <span style="background: #D8B4E2; color: #2A160E; padding: 1px 6px; border-radius: 4px; font-weight: 700;">#nift</span>
+                <span style="background: #B3D9FF; color: #2A160E; padding: 1px 6px; border-radius: 4px; font-weight: 700;">#juryday</span>
+                <span style="background: #C1E1C1; color: #2A160E; padding: 1px 6px; border-radius: 4px; font-weight: 700;">📸 photo attached</span>
+              </div>
+              <div style="font-family: 'Caveat', cursive, sans-serif; font-size: 13.5px; color: var(--text-main); line-height: 1.35;">
+                Finished jury today! Presented my handloom portfolio and celebrated with friends ✨
+              </div>
+            </div>
+          </div>
+
+          <div class="theme-palette-preview">
+            <span style="font-size: 10px; font-weight: 800; color: var(--text-main); margin-right: 4px;">Pastel VIBGYOR:</span>
+            <div class="theme-chip" style="background: #D8B4E2;" title="Pastel Violet (#D8B4E2)"></div>
+            <div class="theme-chip" style="background: #AEC6CF;" title="Pastel Indigo (#AEC6CF)"></div>
+            <div class="theme-chip" style="background: #B3D9FF;" title="Pastel Blue (#B3D9FF)"></div>
+            <div class="theme-chip" style="background: #C1E1C1;" title="Pastel Green (#C1E1C1)"></div>
+            <div class="theme-chip" style="background: #FDFD96;" title="Pastel Yellow (#FDFD96)"></div>
+            <div class="theme-chip" style="background: #FFD1A4;" title="Pastel Orange (#FFD1A4)"></div>
+            <div class="theme-chip" style="background: #FFB7B2;" title="Pastel Red (#FFB7B2)"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings Theme Toggle Callout Banner -->
+      <div style="background: #F2E8DC; border: 1.5px solid var(--border); border-radius: 10px; padding: 14px 18px; margin-top: 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 22px;">⚙️</span>
+          <div>
+            <div style="font-size: 12.5px; font-weight: 800; color: var(--text-main);">
+              Freedom of Customization via Settings
+            </div>
+            <div style="font-size: 11px; color: var(--text-muted); line-height: 1.45;">
+              Users select their theme during Onboarding Set 02, and can swap between the Simple Theme and Vibrant Pastel Theme anytime in the top-right Settings menu without losing journal entries or audio recordings.
+            </div>
+          </div>
+        </div>
+        <div style="font-size: 10.5px; font-weight: 700; color: var(--accent); background: #FFFFFF; padding: 6px 12px; border-radius: 20px; border: 1px solid var(--border); white-space: nowrap;">
+          Top-Right ⚙️ Settings ➔ Change Theme
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
     <!-- 13. TYPOGRAPHY & COLORS -->
     <section class="type-color-section">
       <h2 class="section-title">Typography & Colors</h2>
@@ -2810,8 +3064,31 @@
       </div>
 
       <!-- Colors Used -->
-      <div style="font-size: 15px; font-weight: 800; margin-bottom: 12px; color: var(--text-main);">Color Used (Warm Beige & Brown Palette)</div>
-      <div class="color-swatches-grid">
+      <div style="font-size: 17px; font-weight: 800; margin-top: 28px; margin-bottom: 6px; color: var(--text-main);">
+        Color Palette Architecture
+      </div>
+      <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 18px;">
+        TO MYSELF provides two curated color systems engineered for different journaling rituals, cognitive states, and generational sensibilities:
+      </p>
+
+      <!-- 1. Simple Theme Color Palette -->
+      <div style="font-size: 14px; font-weight: 800; color: var(--text-main); margin-bottom: 4px; display: flex; align-items: center; gap: 8px;">
+        <span>📖</span> Simple Theme Color Palette (Black, Beige, Brown, White &amp; Neutrals)
+      </div>
+      <p style="font-size: 11.5px; color: var(--text-muted); margin-bottom: 12px;">
+        Classic editorial publication tones, calm earth shades, and high-legibility contrast for mature adults and peaceful bedside reflection:
+      </p>
+      <div class="color-swatches-grid" style="margin-bottom: 30px;">
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #111111;"></div>
+          <div class="c-name">Obsidian Black</div>
+          <div class="c-hex">#111111</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #2A160E;"></div>
+          <div class="c-name">Deep Espresso</div>
+          <div class="c-hex">#2A160E</div>
+        </div>
         <div class="color-swatch-card">
           <div class="c-circle" style="background: #4A2514;"></div>
           <div class="c-name">Saddle Cognac</div>
@@ -2823,24 +3100,64 @@
           <div class="c-hex">#8B5A2B</div>
         </div>
         <div class="color-swatch-card">
-          <div class="c-circle" style="background: #2A160E;"></div>
-          <div class="c-name">Deep Espresso</div>
-          <div class="c-hex">#2A160E</div>
-        </div>
-        <div class="color-swatch-card">
-          <div class="c-circle" style="background: #6E5A4E;"></div>
-          <div class="c-name">Mocha Taupe</div>
-          <div class="c-hex">#6E5A4E</div>
-        </div>
-        <div class="color-swatch-card">
-          <div class="c-circle" style="background: #F4ECE1;"></div>
+          <div class="c-circle" style="background: #F4ECE1; border: 1.5px solid #DFD2C4;"></div>
           <div class="c-name">Linen Beige</div>
           <div class="c-hex">#F4ECE1</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #FFFDF9; border: 1.5px solid #DFD2C4;"></div>
+          <div class="c-name">Parchment White</div>
+          <div class="c-hex">#FFFDF9</div>
         </div>
         <div class="color-swatch-card">
           <div class="c-circle" style="background: #C69239;"></div>
           <div class="c-name">Antique Gold</div>
           <div class="c-hex">#C69239</div>
+        </div>
+      </div>
+
+      <!-- 2. Vibrant Theme Color Palette -->
+      <div style="font-size: 14px; font-weight: 800; color: var(--text-main); margin-bottom: 4px; display: flex; align-items: center; gap: 8px;">
+        <span>🎨</span> Vibrant Theme Color Palette (Pastel Shades of VIBGYOR)
+      </div>
+      <p style="font-size: 11.5px; color: var(--text-muted); margin-bottom: 12px;">
+        Curated soothing pastel spectrum of Violet, Indigo, Blue, Green, Yellow, Orange, and Red for expressive youth collaging, washi tape, and visual scrapbooking:
+      </p>
+      <div class="color-swatches-grid">
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #D8B4E2;"></div>
+          <div class="c-name">Pastel Violet</div>
+          <div class="c-hex">#D8B4E2</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #AEC6CF;"></div>
+          <div class="c-name">Pastel Indigo</div>
+          <div class="c-hex">#AEC6CF</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #B3D9FF;"></div>
+          <div class="c-name">Pastel Blue</div>
+          <div class="c-hex">#B3D9FF</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #C1E1C1;"></div>
+          <div class="c-name">Pastel Green</div>
+          <div class="c-hex">#C1E1C1</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #FDFD96;"></div>
+          <div class="c-name">Pastel Yellow</div>
+          <div class="c-hex">#FDFD96</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #FFD1A4;"></div>
+          <div class="c-name">Pastel Orange</div>
+          <div class="c-hex">#FFD1A4</div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="c-circle" style="background: #FFB7B2;"></div>
+          <div class="c-name">Pastel Red</div>
+          <div class="c-hex">#FFB7B2</div>
         </div>
       </div>
     </section>

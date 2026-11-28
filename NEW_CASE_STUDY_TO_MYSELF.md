@@ -750,7 +750,58 @@ All interaction models were conceived and tested through original hand-drawn ske
 
 ---
 
-## 21. TYPOGRAPHY & COLOR ARCHITECTURE
+## 21. DUAL JOURNAL THEMES (SIMPLE THEME VS. VIBRANT THEME)
+
+TO MYSELF is architected around two fundamentally distinct sensory and visual environments, acknowledging that a 50-year-old teacher and a 20-year-old fashion student seek radically different emotional spaces for personal memory keeping:
+
+### 21.1 The Simple Theme (Classic Minimalist Editorial)
+* **Target Audience:** 40s–50s mature adults, minimalist thinkers, software engineers, and writers decompressing in dim bedrooms.
+* **Core Philosophy:** Pure quietude, timeless dignity, and zero cognitive load. The interface recedes completely, leaving only the warmth of real lined paper and authentic spoken reflections.
+* **Color Spectrum:** Dominated by **Black, Beige, Brown, White, and Warm Earth Neutrals**.
+  - Deep Obsidian Black (`#111111`)
+  - Rich Espresso (`#2A160E`)
+  - Saddle Cognac Leather (`#4A2514`)
+  - Warm Caramel (`#8B5A2B`)
+  - Soft Linen Beige (`#F4ECE1`)
+  - Cloud Parchment White (`#FFFDF9`)
+  - Antique Brass Gold (`#C69239`)
+* **Key Materiality & UI Elements:**
+  - Cognac leather outer binding with 5 raised spine ribs.
+  - Generous 28px horizontal notebook rules on warm cream paper.
+  - High-contrast obsidian black and sepia diary ink body text.
+  - Single brass snap clasp with authentic tactile feedback.
+  - Clean, distraction-free header displaying the day's date, month, and year.
+
+---
+
+### 21.2 The Vibrant Theme (Colorful Pastel VIBGYOR Scrapbook)
+* **Target Audience:** Creative youth cohort, fashion communication and design students, visual scrapbooking lovers, and tactile memory collectors.
+* **Core Philosophy:** Creative play, multi-sensory joy, and visual collage art. Reflection is not just writing—it is scrapbooking the ephemera of life.
+* **Color Spectrum:** Curated soothing **Pastel Shades of VIBGYOR** (Violet, Indigo, Blue, Green, Yellow, Orange, Red):
+  - **V - Pastel Violet (`#D8B4E2`):** Soft lavender accents, reflection milestone badges.
+  - **I - Pastel Indigo (`#AEC6CF`):** Muted periwinkle tags, calm evening notes.
+  - **B - Pastel Blue (`#B3D9FF`):** Baby sky blue washi tape, audio capsule cards.
+  - **G - Pastel Green (`#C1E1C1`):** Mint sage photo frames, manifestation pins.
+  - **Y - Pastel Yellow (`#FDFD96`):** Soft buttercup paper highlights, memory stars.
+  - **O - Pastel Orange (`#FFD1A4`):** Apricot peach tape strips, cheerful emotion accents.
+  - **R - Pastel Red (`#FFB7B2`):** Gentle coral rose borders, keepsake tags.
+* **Key Materiality & UI Elements:**
+  - Multi-colored pastel washi tape strips with diagonal adhesive cuts and fibrous textures.
+  - Realistic metal wire paper clips holding Polaroid snapshots.
+  - Pastel color-coded category badges (`#juryday`, `#nift2026`, `#firstcar`).
+  - Organic handwritten cursive fonts (Caveat, Chilanka).
+  - Joyful manifestation board pins and milestone celebration stars.
+
+---
+
+### 21.3 Dynamic Customization via Settings
+* **Freedom of Choice:** Users can select their preferred journal theme during **Onboarding Set 02**.
+* **Seamless In-App Switching:** At any point during their journaling journey, users can tap the `⚙️ Settings` icon on the top right of the Home Screen to swap themes instantly.
+* **Preservation of Memory Data:** Switching themes changes only the visual skin, typography styles, and paper ephemera—all recorded speech transcripts, voice notes, photos, and keywords remain 100% intact and uncorrupted.
+
+---
+
+## 22. TYPOGRAPHY & COLOR ARCHITECTURE
 
 ### Typography Hierarchy:
 * **Playfair Display (Editorial Serif Headlines):** 44px / 28px line-height. Conveys luxury, authority, and editorial publication craft.
@@ -759,17 +810,27 @@ All interaction models were conceived and tested through original hand-drawn ske
 * **Caveat & Patrick Hand (English Casual Handwriting):** Organic cursive with natural baseline bounce for personal reflections.
 * **JetBrains Mono (Archival Chronometrics):** Monospaced typography for audio timers (`00:48 / 01:00`), 4-digit PIN digits, and timestamps.
 
-### Master Brand Color Palette:
-* **Cognac Leather (`#4A2514`):** Primary cover leather and raised spine ribs.
-* **Rich Espresso (`#351A0E`):** Profile header leather and binding shadows.
-* **Camel Stitched (`#D9B88F`):** Primary action button `GET STARTED ➔` with perimeter stitch dashes.
-* **Crumpled Parchment (`#F4F1EA`):** Personal details card and writing spread.
-* **Radiant Brass Gold (`#D4AF37`):** Clasp snap button, debossed title, and star accents.
-* **Diary Ink Sepia (`#381E12` / `#111111`):** High-contrast readability typography.
+### Simple Theme Color Palette (Black, Beige, Brown, White & Neutrals):
+* **Obsidian Black (`#111111`):** High-contrast headline rules, borders, and tactile ink.
+* **Deep Espresso (`#2A160E`):** Profile header leather, dark mode binding, and deep shadow accents.
+* **Saddle Cognac (`#4A2514`):** Primary cover leather and 5 raised spine ribs.
+* **Warm Caramel (`#8B5A2B`):** Secondary metadata chips, subheadings, and warm accents.
+* **Linen Beige (`#F4ECE1`):** Main presentation background and vintage journal cover parchment.
+* **Parchment White / Cream (`#FFFDF9`):** Lined cream journal writing paper and modal card backgrounds.
+* **Antique Brass Gold (`#C69239`):** Debossed typography, brass snap clasps, and Star Vault icons (🌟).
+
+### Vibrant Theme Color Palette (Pastel Shades of VIBGYOR):
+* **Pastel Violet (`#D8B4E2`):** Soft lavender tags, gentle intention cards, and milestone badges.
+* **Pastel Indigo (`#AEC6CF`):** Muted periwinkle labels, night audio chips, and calm accents.
+* **Pastel Blue (`#B3D9FF`):** Sky blue washi tape strips, keyword pills, and photo highlights.
+* **Pastel Green (`#C1E1C1`):** Mint pistachio tags, manifestation cards, and memory pins.
+* **Pastel Yellow (`#FDFD96`):** Buttercup yellow stars, highlight tape, and warm reminders.
+* **Pastel Orange (`#FFD1A4`):** Apricot peach washi masking tape, energy badges, and creative collages.
+* **Pastel Red (`#FFB7B2`):** Coral blossom tags, heart reactions, and souvenir keepsake edges.
 
 ---
 
-## 22. VISUAL DESIGN & SKEUOMORPHIC MATERIALITY
+## 23. VISUAL DESIGN & SKEUOMORPHIC MATERIALITY
 
 1. **Raised Leather Spine Ribs:** 5 horizontal raised ribs with dark drop-shadows simulating hand-bound bookbinding.
 2. **Brushed Brass Snap Clasp:** Physical closure that anchors the emotional sense of sealing a private heirloom.
@@ -778,7 +839,7 @@ All interaction models were conceived and tested through original hand-drawn ske
 
 ---
 
-## 23. KEY LEARNINGS & CONCLUSION
+## 24. KEY LEARNINGS & CONCLUSION
 
 1. **Voice Removes the Fatigue Barrier:** Giving people the power to speak their day in 60 seconds eliminates the single biggest obstacle to journaling.
 2. **Zero AI Restores Vulnerability:** Without the fear of automated analysis, users write with complete, honest vulnerability.
