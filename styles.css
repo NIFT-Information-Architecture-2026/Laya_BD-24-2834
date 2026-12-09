@@ -652,8 +652,11 @@ body.mode-full .prop-eucalyptus {
 }
 
 /* ==========================================================================
-   APP SCREENS & TRANSITIONS
+   APP SCREENS & SILKY 3D BOOK PAGE-TURN TRANSITIONS
    ========================================================================== */
+.app-viewport {
+  perspective: 1800px;
+}
 .app-screen {
   position: absolute !important;
   top: 0 !important;
@@ -671,6 +674,8 @@ body.mode-full .prop-eucalyptus {
   visibility: hidden;
   pointer-events: none;
   z-index: 10;
+  transform-origin: left center;
+  backface-visibility: hidden;
 }
 .app-screen.active {
   display: flex !important;
@@ -679,6 +684,44 @@ body.mode-full .prop-eucalyptus {
   pointer-events: auto !important;
   transform: none !important;
   z-index: 20;
+}
+.app-screen.page-turn-in {
+  animation: bookPageTurnIn 0.56s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  z-index: 25;
+}
+.app-screen.page-turn-out {
+  display: flex !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 30;
+  animation: bookPageTurnOut 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes bookPageTurnIn {
+  0% {
+    opacity: 0.72;
+    transform: rotateY(22deg) scale(0.985);
+    filter: brightness(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateY(0deg) scale(1);
+    filter: brightness(1);
+  }
+}
+@keyframes bookPageTurnOut {
+  0% {
+    opacity: 1;
+    transform: rotateY(0deg) scale(1);
+    box-shadow: 0 0 0 rgba(42, 22, 14, 0);
+  }
+  50% {
+    box-shadow: 18px 0 40px rgba(42, 22, 14, 0.25);
+  }
+  100% {
+    opacity: 0;
+    transform: rotateY(-88deg) scale(0.96);
+    box-shadow: 24px 0 45px rgba(42, 22, 14, 0.15);
+  }
 }
 
 /* Topbars across screens */
@@ -3619,6 +3662,418 @@ body.theme-simple .photo-hardware-clip::after {
   border-radius: 6px 6px 0 0;
 }
 
+/* ==========================================================================
+   BLOOM-INSPIRED EDITORIAL SYSTEM (HOME, ONBOARDING, BENTO & VIBGYOR)
+   ========================================================================== */
+.btn-editorial-next {
+  width: 100%;
+  background: #42180D;
+  color: #FFFDF9;
+  border-radius: 999px;
+  padding: 14px 20px;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 10px 24px rgba(66, 24, 13, 0.22);
+}
+.btn-editorial-next:hover {
+  background: #2A0F08;
+  transform: translateY(-1px);
+}
+.btn-editorial-next:active {
+  transform: translateY(1px);
+}
+
+.editorial-step-pill {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #8B5A2B;
+  text-transform: uppercase;
+}
+.bloom-page-title {
+  font-family: var(--font-ui);
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #2A160E;
+  letter-spacing: -0.4px;
+  margin-bottom: 6px;
+}
+.bloom-page-sub {
+  font-size: 12px;
+  color: #6B5647;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+/* Segmented Pill Selector (Exact Bloom Day / Week / Month DNA) */
+.bloom-segment-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.bloom-seg-pill {
+  padding: 8px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: #EFE3CE;
+  color: #42180D;
+  border: none;
+  text-align: center;
+}
+.bloom-seg-pill.active {
+  background: #42180D;
+  color: #FFFDF9;
+  box-shadow: 0 4px 12px rgba(66, 24, 13, 0.22);
+}
+body.theme-vibrant .bloom-seg-pill {
+  background: #EAE2F8;
+  color: #2B2533;
+}
+body.theme-vibrant .bloom-seg-pill.active {
+  background: #D8B4E2;
+  color: #2B2533;
+}
+
+/* Onboarding Step 2 Settings Box */
+.onboard-settings-card {
+  background: #F4ECE1;
+  border-radius: 18px;
+  padding: 10px 14px;
+  margin-top: 10px;
+  border: 1px solid rgba(74, 37, 20, 0.12);
+}
+.onboard-setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2A160E;
+}
+.onboard-setting-row + .onboard-setting-row {
+  border-top: 1px solid rgba(74, 37, 20, 0.1);
+}
+
+/* Reusable Crisp Toggle Switch */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 22px;
+}
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: #D5C8B8;
+  border-radius: 999px;
+  transition: 0.25s;
+}
+.toggle-slider::before {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: 3px;
+  bottom: 3px;
+  background: #FFFDF9;
+  border-radius: 50%;
+  transition: 0.25s;
+}
+.toggle-switch input:checked + .toggle-slider {
+  background: #42180D;
+}
+.toggle-switch input:checked + .toggle-slider::before {
+  transform: translateX(18px);
+}
+
+/* Bloom Topbar & Circular Icon Controls */
+.bloom-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px 8px;
+  flex-shrink: 0;
+}
+.bloom-circle-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #EFE4DC;
+  color: #42180D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bloom-circle-icon-btn.dark {
+  background: #42180D;
+  color: #FFFDF9;
+}
+.bloom-brand-wordmark {
+  font-family: var(--font-serif-title);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  color: #2A160E;
+}
+.bell-notif-dot {
+  position: absolute;
+  top: 7px;
+  right: 8px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #CFA35E;
+  border: 1.5px solid #EFE4DC;
+}
+
+/* Bloom Editorial Home Page */
+.screen-sanctuary {
+  background: #FBF8F3;
+}
+.sanctuary-hub-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px 18px 14px;
+  text-align: left;
+  overflow-y: auto;
+  gap: 10px;
+}
+.sanctuary-hub-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 0;
+}
+.hub-date-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #7D675A;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.hub-user-greeting {
+  font-family: var(--font-ui);
+  font-size: 26px;
+  font-weight: 600;
+  color: #1F140E;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+.hub-year-pill {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #EFE4DC;
+  color: #42180D;
+  border: none;
+}
+
+/* Signature Caramel Bento Voice Card */
+.bloom-mic-bento-card {
+  width: 100%;
+  background: #D8A85B;
+  border-radius: 26px;
+  padding: 18px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #2A160E;
+  box-shadow: 0 12px 28px rgba(139, 90, 43, 0.18);
+  position: relative;
+}
+.mic-bento-meta {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  opacity: 0.72;
+  margin-bottom: 8px;
+}
+.bloom-huge-mic-btn {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: #42180D;
+  color: #FFFDF9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 8px rgba(66, 24, 13, 0.14), 0 12px 24px rgba(42, 22, 14, 0.28);
+  margin: 4px 0 12px;
+}
+.bloom-huge-mic-btn:hover {
+  transform: scale(1.05);
+}
+.mic-bento-title {
+  font-family: var(--font-ui);
+  font-size: 17px;
+  font-weight: 700;
+  color: #1F140E;
+  margin-bottom: 3px;
+}
+.mic-bento-sub {
+  font-size: 11px;
+  opacity: 0.78;
+  margin-bottom: 10px;
+}
+.btn-quiet-write {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 253, 249, 0.45);
+  color: #2A160E;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid rgba(42, 22, 14, 0.12);
+}
+
+/* 2-Column Mini Bento Cards */
+.bloom-bento-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+}
+.bloom-mini-card {
+  border-radius: 22px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 92px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.bloom-mini-card:hover {
+  transform: translateY(-2px);
+}
+.bloom-mini-card.tone-blush {
+  background: #E9DBD2;
+  color: #2A160E;
+}
+.bloom-mini-card.tone-cream {
+  background: #F1E8DA;
+  color: #2A160E;
+}
+.mini-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.mini-card-label {
+  font-size: 10px;
+  font-weight: 700;
+  opacity: 0.72;
+}
+.mini-card-headline {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1F140E;
+}
+.mini-card-sub {
+  font-size: 10px;
+  opacity: 0.68;
+  margin-top: 3px;
+}
+
+/* Bloom 4-Circle Bottom Navigation Bar */
+.bloom-bottom-dock {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px 18px 16px;
+  background: #FBF8F3;
+  flex-shrink: 0;
+}
+.bloom-dock-circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 52px;
+  border-radius: 999px;
+  background: #EFE4DC;
+  color: #42180D;
+  font-size: 9.5px;
+  font-weight: 700;
+}
+.bloom-dock-circle.active,
+.bloom-dock-circle.tone-espresso {
+  background: #42180D;
+  color: #FFFDF9;
+}
+.bloom-dock-circle.tone-gold {
+  background: #D8A85B;
+  color: #2A160E;
+}
+.bloom-dock-circle.tone-blush {
+  background: #E4CFC9;
+  color: #42180D;
+}
+
+/* Pastel VIBGYOR overrides for Home Bento when Vibrant Theme selected */
+body.theme-vibrant .screen-sanctuary {
+  background: #FFFDFB;
+}
+body.theme-vibrant .bloom-mic-bento-card {
+  background: linear-gradient(135deg, #D8B4E2 0%, #B3D9FF 55%, #C1E1C1 100%);
+  color: #2B2533;
+}
+body.theme-vibrant .bloom-huge-mic-btn {
+  background: #2B2533;
+  color: #FDFD96;
+}
+body.theme-vibrant .bloom-mini-card.tone-blush {
+  background: #FFB7B2;
+}
+body.theme-vibrant .bloom-mini-card.tone-cream {
+  background: #FDFD96;
+}
+body.theme-vibrant .bloom-bottom-dock {
+  background: #FFFDFB;
+}
+body.theme-vibrant .bloom-dock-circle.active {
+  background: #D8B4E2;
+  color: #2B2533;
+}
+body.theme-vibrant .bloom-dock-circle.tone-gold {
+  background: #FFD1A4;
+}
+body.theme-vibrant .bloom-dock-circle.tone-blush {
+  background: #C1E1C1;
+}
+body.theme-vibrant .bloom-dock-circle.tone-espresso {
+  background: #B3D9FF;
+  color: #2B2533;
+}
+
+/* Vibrant Pastel theme overrides on Canvas & Diary Spread */
 body.theme-vibrant .photo-hardware-clip {
   position: absolute;
   top: -14px;
@@ -3630,8 +4085,7 @@ body.theme-vibrant .photo-hardware-clip {
   z-index: 10;
   box-shadow: 0 3px 6px rgba(0,0,0,0.18);
 }
-body.theme-vibrant .screen-canvas,
-body.theme-vibrant .screen-sanctuary {
+body.theme-vibrant .screen-canvas {
   background: linear-gradient(180deg, #FFFDFB 0%, #FBF5FF 50%, #F4FAFF 100%);
 }
 body.theme-vibrant .polaroid-frame {
@@ -3656,13 +4110,6 @@ body.theme-vibrant .sheet-title {
   font-family: var(--font-editorial-zine) !important;
   font-weight: 800;
   letter-spacing: 2px;
-}
-body.theme-vibrant .huge-mic-btn {
-  background: linear-gradient(135deg, #D8B4E2 0%, #B3D9FF 50%, #FFB7B2 100%);
-  box-shadow: 0 14px 32px rgba(216, 180, 226, 0.55);
-}
-body.theme-vibrant .mic-inner-core {
-  background: radial-gradient(circle at 35% 35%, #FFFFFF 0%, #FDFD96 65%, #FFD1A4 100%);
 }
 
 /* Canvas Live Recording & Day Kept Banners */

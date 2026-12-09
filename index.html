@@ -145,17 +145,17 @@
         </section>
 
         <!-- ========================================================
-             SCREEN 2: THIS JOURNAL BELONGS TO (PROFILE SETUP - SET 1 OF 3)
+             SCREEN 2: THIS JOURNAL BELONGS TO (SET 1 OF 3 • PERSONAL DETAILS)
              ======================================================== -->
         <section class="app-screen screen-onboarding" id="screenOnboarding">
           <div class="belongs-screen-container">
             
-            <!-- Top Leather Header Section -->
+            <!-- Top Espresso Leather Header Section -->
             <div class="belongs-top-header">
               <div>
-                <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
-                  <button type="button" class="hidden" id="btnBackFromProfile" style="font-size:11px; color:#E8DDD1; background:rgba(255,255,255,0.12); padding:3px 9px; border-radius:999px; border:1px solid rgba(255,255,255,0.2);">← Home</button>
-                  <span id="onboardingStepBadge" style="font-size:10px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#D9B88F;">Set 1 of 3 • Personal Details</span>
+                <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
+                  <button type="button" class="hidden" id="btnBackFromProfile" style="font-size:11px; color:#F5EFEB; background:rgba(255,255,255,0.14); padding:4px 10px; border-radius:999px; border:1px solid rgba(255,255,255,0.22);">← Home</button>
+                  <span id="onboardingStepBadge" style="font-size:10px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; color:#CFA35E;">STEP 01 / 03 • PERSONAL DETAILS</span>
                 </div>
                 <h2 class="belongs-hero-title">
                   THIS<br>
@@ -164,52 +164,53 @@
                 </h2>
               </div>
 
-              <label class="belongs-avatar-circle" id="profilePhotoLabel" title="Upload Profile Photo" aria-label="Upload Profile Photo">
+              <label class="belongs-avatar-circle" id="profilePhotoLabel" title="Add Profile Picture" aria-label="Upload Profile Photo">
                 <img src="assets/editorial_showcase.jpg" alt="Profile" id="profilePreviewImg" class="belongs-avatar-preview" style="display: none;">
                 <span class="avatar-plus-char" id="avatarPlusChar">+</span>
                 <input type="file" id="inputProfileAvatar" accept="image/*" style="display: none;">
               </label>
             </div>
 
-            <!-- Lower Arched Crumpled Parchment Sheet -->
+            <!-- Lower Arched Warm Ivory Sheet (Bloom Style) -->
             <div class="belongs-crumpled-card">
               
-              <!-- Form Input Pills matching the mockup -->
               <div class="belongs-inputs-stack">
                 <div class="belongs-input-pill">
-                  <input type="text" id="inputProfileName" class="belongs-pill-field" placeholder="name" value="Laya" aria-label="Name">
+                  <input type="text" id="inputProfileName" class="belongs-pill-field" placeholder="Your Full Name" value="Laya" aria-label="Name">
                 </div>
 
                 <div class="belongs-input-pill">
-                  <input type="number" id="inputProfileAge" class="belongs-pill-field" placeholder="age" value="20" aria-label="Age">
+                  <input type="number" id="inputProfileAge" class="belongs-pill-field" placeholder="Age" value="20" aria-label="Age">
                 </div>
 
                 <div class="belongs-input-pill">
-                  <input type="text" id="inputProfileAbout" class="belongs-pill-field" placeholder="about me" value="Fashion Communication student at NIFT Hyderabad" aria-label="About me">
+                  <input type="text" id="inputProfileAbout" class="belongs-pill-field" placeholder="About Me (short bio or mood)" value="Fashion Communication student at NIFT Hyderabad" aria-label="About me">
                 </div>
 
                 <div class="belongs-input-pill belongs-select-pill">
                   <select id="selectProfileLang" class="belongs-pill-field belongs-select-field" aria-label="Select Language">
-                    <option value="en-ml" selected>language: English + Malayalam (Manglish)</option>
-                    <option value="en-IN">language: English (India)</option>
-                    <option value="ml-IN">language: മലയാളം (Malayalam)</option>
-                    <option value="hi-IN">language: हिंदी (Hindi)</option>
-                    <option value="ta-IN">language: தமிழ் (Tamil)</option>
-                    <option value="te-IN">language: తెలుగు (Telugu)</option>
-                    <option value="de-DE">language: Deutsch (German)</option>
+                    <option value="en-ml" selected>Language: English + Malayalam</option>
+                    <option value="en-IN">Language: English (India)</option>
+                    <option value="ml-IN">Language: മലയാളം (Malayalam)</option>
+                    <option value="hi-IN">Language: हिंदी (Hindi)</option>
+                    <option value="ta-IN">Language: தமிழ் (Tamil)</option>
+                    <option value="te-IN">Language: తెలుగు (Telugu)</option>
+                    <option value="de-DE">Language: Deutsch (German)</option>
                   </select>
-                  <span class="pill-dropdown-arrow" aria-hidden="true">↓</span>
+                  <span class="pill-dropdown-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+                  </span>
                 </div>
               </div>
 
-              <!-- Login redirect text -->
               <div class="belongs-login-note" id="belongsLoginNote">
-                <button type="button" class="btn-text-link" id="linkBelongsToLogin">already logged in earlier? unlock with PIN</button>
+                <button type="button" class="btn-text-link" id="linkBelongsToLogin">Already have a passcode? Unlock here</button>
               </div>
 
-              <!-- NEXT Action CTA Button -->
-              <button type="button" class="btn-belongs-next" id="btnNextFromProfile" title="Proceed to Theme Selection">
-                <span id="btnNextProfileLabel">NEXT ➔</span>
+              <!-- Clean Editorial Pill Button: NEXT -->
+              <button type="button" class="btn-editorial-next" id="btnNextFromProfile" title="Proceed to Settings & Theme">
+                <span id="btnNextProfileLabel">NEXT</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </button>
 
             </div>
@@ -218,116 +219,122 @@
         </section>
 
         <!-- ========================================================
-             SCREEN 0B: CHOOSE YOUR JOURNAL THEME (SET 2 OF 3)
+             SCREEN 0B: SETTINGS & THEME PREFERENCES (SET 2 OF 3)
              ======================================================== -->
         <section class="app-screen screen-theme-select" id="screenThemeSelect">
           <div class="theme-select-card">
             
-            <!-- Simulated Washi Tape Header Strip -->
-            <div class="theme-card-tape">
-              <span class="tape-text">SET 2 OF 3 • THEME SELECTION</span>
-            </div>
-
-            <div class="theme-header">
-              <h2 class="theme-headline">CHOOSE YOUR JOURNAL THEME</h2>
-              <p class="theme-subtext">Pick your sanctuary mood. You can change this anytime in Settings.</p>
-            </div>
-
-            <!-- Two Interactive Selection Cards: Simple vs Vibrant -->
-            <div class="theme-cards-stack">
-              
-              <!-- 1. The Simple Theme (Black, Beige, Brown, White) -->
-              <div class="theme-choice-card active" id="themeCardSimple" data-theme="theme-simple">
-                <div class="theme-card-topbar">
-                  <span class="theme-badge-pill">Theme 01 • Classic</span>
-                  <span class="theme-select-indicator">✓ Active</span>
-                </div>
-                <h3 class="theme-card-name">1. Simple Theme</h3>
-                <p class="theme-card-genre">Black, Beige, Brown &amp; White Minimalist Diary</p>
-                <div class="theme-card-swatches">
-                  <span class="swatch-circle" style="background: #111111;" title="Obsidian Charcoal (#111111)"></span>
-                  <span class="swatch-circle" style="background: #2A160E;" title="Deep Espresso (#2A160E)"></span>
-                  <span class="swatch-circle" style="background: #4A2514;" title="Cognac Brown (#4A2514)"></span>
-                  <span class="swatch-circle" style="background: #8B5A2B;" title="Warm Caramel (#8B5A2B)"></span>
-                  <span class="swatch-circle" style="background: #F4ECE1; border: 1px solid #D8D2C5;" title="Linen Beige (#F4ECE1)"></span>
-                  <span class="swatch-circle" style="background: #FFFDF9; border: 1px solid #D8D2C5;" title="Parchment White (#FFFDF9)"></span>
-                </div>
-                <p class="theme-card-manifesto">
-                  Timeless leather spine ribs, warm linen beige paper, espresso typography, and quiet focus.
-                </p>
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                <span class="editorial-step-pill">STEP 02 / 03 • SETTINGS &amp; THEME</span>
+                <span style="font-size:11px; font-weight:700; opacity:0.55; letter-spacing:1px;">2026</span>
               </div>
 
-              <!-- 2. The Vibrant Theme (Pastel VIBGYOR) -->
-              <div class="theme-choice-card" id="themeCardVibrant" data-theme="theme-vibrant">
-                <div class="theme-card-topbar">
-                  <span class="theme-badge-pill">Theme 02 • Creative</span>
-                  <span class="theme-select-indicator">Select</span>
-                </div>
-                <h3 class="theme-card-name">2. Vibrant Pastel Journal</h3>
-                <p class="theme-card-genre">Pastel Shades of VIBGYOR &amp; Washi Ephemera</p>
-                <div class="theme-card-swatches">
-                  <span class="swatch-circle" style="background: #D8B4E2;" title="V - Pastel Violet (#D8B4E2)"></span>
-                  <span class="swatch-circle" style="background: #AEC6CF;" title="I - Pastel Indigo (#AEC6CF)"></span>
-                  <span class="swatch-circle" style="background: #B3D9FF;" title="B - Pastel Blue (#B3D9FF)"></span>
-                  <span class="swatch-circle" style="background: #C1E1C1;" title="G - Pastel Green (#C1E1C1)"></span>
-                  <span class="swatch-circle" style="background: #FDFD96; border: 1px solid #DDD596;" title="Y - Pastel Yellow (#FDFD96)"></span>
-                  <span class="swatch-circle" style="background: #FFD1A4;" title="O - Pastel Orange (#FFD1A4)"></span>
-                  <span class="swatch-circle" style="background: #FFB7B2;" title="R - Pastel Red (#FFB7B2)"></span>
-                </div>
-                <p class="theme-card-manifesto">
-                  Soft rainbow pastel shades of VIBGYOR, polaroid frames, silver paperclips, and expressive collage.
-                </p>
+              <h2 class="bloom-page-title">Personalize Your<br>Diary Atelier</h2>
+              <p class="bloom-page-sub">Choose your paper aesthetic and sanctuary settings. Changeable anytime.</p>
+
+              <!-- Notebook Segmented Tab Switcher matching user sketch -->
+              <div class="bloom-segment-row" id="onboardThemeTabs">
+                <button type="button" class="bloom-seg-pill active" data-theme-tab="theme-simple">Simple Theme</button>
+                <button type="button" class="bloom-seg-pill" data-theme-tab="theme-vibrant">Vibrant Pastel</button>
               </div>
 
+              <!-- Theme Preview Cards -->
+              <div class="theme-cards-stack">
+                <div class="theme-choice-card active" id="themeCardSimple" data-theme="theme-simple">
+                  <div class="theme-card-topbar">
+                    <span class="theme-badge-pill">Classic Minimal</span>
+                    <span class="theme-select-indicator">Active ✓</span>
+                  </div>
+                  <h3 class="theme-card-name">1. Simple (Espresso &amp; Beige)</h3>
+                  <div class="theme-card-swatches">
+                    <span class="swatch-circle" style="background: #111111;"></span>
+                    <span class="swatch-circle" style="background: #42180D;"></span>
+                    <span class="swatch-circle" style="background: #CFA35E;"></span>
+                    <span class="swatch-circle" style="background: #F4ECE1; border: 1px solid #D8D2C5;"></span>
+                    <span class="swatch-circle" style="background: #FFFDF9; border: 1px solid #D8D2C5;"></span>
+                  </div>
+                  <p class="theme-card-manifesto">Warm beige linen, roasted espresso, caramel accents &amp; quiet editorial lines.</p>
+                </div>
+
+                <div class="theme-choice-card" id="themeCardVibrant" data-theme="theme-vibrant">
+                  <div class="theme-card-topbar">
+                    <span class="theme-badge-pill">Creative Collage</span>
+                    <span class="theme-select-indicator">Select</span>
+                  </div>
+                  <h3 class="theme-card-name">2. Vibrant (Pastel VIBGYOR)</h3>
+                  <div class="theme-card-swatches">
+                    <span class="swatch-circle" style="background: #D8B4E2;"></span>
+                    <span class="swatch-circle" style="background: #AEC6CF;"></span>
+                    <span class="swatch-circle" style="background: #B3D9FF;"></span>
+                    <span class="swatch-circle" style="background: #C1E1C1;"></span>
+                    <span class="swatch-circle" style="background: #FDFD96; border: 1px solid #DDD596;"></span>
+                    <span class="swatch-circle" style="background: #FFD1A4;"></span>
+                    <span class="swatch-circle" style="background: #FFB7B2;"></span>
+                  </div>
+                  <p class="theme-card-manifesto">Soft Pastel VIBGYOR shades, silver paperclip &amp; playful scrapbook blocks.</p>
+                </div>
+              </div>
+
+              <!-- Essential App Settings during onboarding -->
+              <div class="onboard-settings-card">
+                <div class="onboard-setting-row">
+                  <span>Paper Ruling</span>
+                  <select id="onboardPaperStyle" class="settings-select">
+                    <option value="layout-lined">Ruled Lines</option>
+                    <option value="layout-grid">Grid Graph</option>
+                    <option value="layout-dotted">Dot Grid</option>
+                    <option value="layout-plain">Plain Paper</option>
+                  </select>
+                </div>
+                <div class="onboard-setting-row">
+                  <span>Manifestation Reminders</span>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="chkOnboardReminders" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
             </div>
 
-            <!-- Hand-drawn Wooden Pencil Shaped Next Button -->
-            <div class="pencil-button-wrapper">
-              <button class="btn-pencil-next" id="btnNextFromTheme" title="Proceed to Password Setup (Set 3 of 3)">
-                <div class="pencil-body">
-                  <span class="pencil-ferrule"></span>
-                  <span class="pencil-eraser"></span>
-                  <span class="pencil-label">NEXT</span>
-                </div>
-                <div class="pencil-cone">
-                  <div class="pencil-wood"></div>
-                  <div class="pencil-graphite">➔</div>
-                </div>
-              </button>
-            </div>
+            <button type="button" class="btn-editorial-next" id="btnNextFromTheme" title="Proceed to Security Lock (Step 3)">
+              <span>NEXT</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
 
           </div>
         </section>
 
         <!-- ========================================================
-             SCREEN 0C: PASSCODE SETUP (SET 3 OF 3) OR UNLOCK VAULT
+             SCREEN 0C: LOCK YOUR STORY — SET & REASSURE PASSWORD (SET 3 OF 3)
              ======================================================== -->
         <section class="app-screen screen-lock" id="screenLock">
           <div class="lock-backdrop">
             <div class="lock-header">
-              <div id="lockStepBadge" style="display:none; font-size:10px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--brass-dark); margin-bottom:6px;">Set 3 of 3 • Password Setting</div>
+              <div id="lockStepBadge" style="display:none; font-size:10px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; color:#8B5A2B; margin-bottom:8px;">STEP 03 / 03 • SETTING PASSWORD</div>
               <div class="brass-padlock-icon">
-                <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" fill="var(--brass-fill)"></rect>
-                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  <circle cx="12" cy="16" r="1.5" fill="#2C2523"></circle>
+                <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="3" fill="rgba(207,163,94,0.28)"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                  <circle cx="12" cy="16" r="1.4" fill="currentColor"></circle>
                 </svg>
               </div>
               <h2 class="lock-title" id="lockTitle">LOCK YOUR STORY</h2>
               <p class="lock-tagline" id="lockTagline">"Seal your page with 4-digit security."</p>
             </div>
 
-            <!-- PIN Display Dots -->
-            <div class="pin-display">
-              <span class="pin-dot" id="pinDot0"></span>
-              <span class="pin-dot" id="pinDot1"></span>
-              <span class="pin-dot" id="pinDot2"></span>
-              <span class="pin-dot" id="pinDot3"></span>
+            <!-- PIN Dots + Reassurance Indicator -->
+            <div style="display:flex; flex-direction:column; align-items:center;">
+              <div class="pin-display">
+                <span class="pin-dot" id="pinDot0"></span>
+                <span class="pin-dot" id="pinDot1"></span>
+                <span class="pin-dot" id="pinDot2"></span>
+                <span class="pin-dot" id="pinDot3"></span>
+              </div>
+              <div class="pin-feedback" id="pinFeedback">Enter 4-digit passcode</div>
             </div>
 
-            <div class="pin-feedback" id="pinFeedback">Enter 4-digit passcode</div>
-
-            <!-- Numeric Tactile Keypad -->
+            <!-- Bloom Circular Keypad -->
             <div class="keypad-grid">
               <button class="key-btn" data-key="1">1</button>
               <button class="key-btn" data-key="2">2</button>
@@ -338,142 +345,139 @@
               <button class="key-btn" data-key="7">7</button>
               <button class="key-btn" data-key="8">8</button>
               <button class="key-btn" data-key="9">9</button>
-              <button class="key-btn key-aux" id="btnPinBackspace" title="Delete last digit">
-                <span class="key-icon">⌫</span>
-                <span class="aux-label">Del</span>
+              <button class="key-btn key-aux" id="btnPinBackspace" title="Delete last digit" aria-label="Delete">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg>
               </button>
               <button class="key-btn" data-key="0">0</button>
-              <button class="key-btn key-aux" id="btnBiometric" title="Unlock via Touch / Face ID">
-                <span class="key-icon">👆</span>
-                <span class="aux-label">Bio</span>
+              <button class="key-btn key-aux" id="btnBiometric" title="Fingerprint / Face ID" aria-label="Fingerprint">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>
               </button>
             </div>
 
-            <div class="lock-footer">
-              <div style="display:flex; justify-content:center; gap:14px;">
-                <button class="text-link-btn" id="btnPinHint">🔑 Passcode Hint</button>
-                <button class="text-link-btn" id="btnResetVault">Erase &amp; Start Fresh</button>
+            <!-- Confirm & Proceed NEXT Button (shown when password reassured, or hint/reset footer when unlocking) -->
+            <div style="width:100%;">
+              <button type="button" class="btn-editorial-next hidden" id="btnFinishPasscodeSetup" style="margin-bottom:8px;">
+                <span>NEXT — ENTER DIARY</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+              <div class="lock-footer" id="lockFooterLinks">
+                <div style="display:flex; justify-content:center; gap:14px;">
+                  <button class="text-link-btn" id="btnPinHint">Passcode Hint</button>
+                  <button class="text-link-btn" id="btnResetVault">Erase &amp; Start Fresh</button>
+                </div>
+                <div class="default-pin-hint" id="lockDefaultHint">Demo PIN: <strong>2428</strong> or tap Fingerprint</div>
               </div>
-              <div class="default-pin-hint" id="lockDefaultHint">Demo PIN: <strong>2428</strong> (or tap 👆 Bio)</div>
             </div>
           </div>
         </section>
 
         <!-- ========================================================
-             SCREEN 1: THE SANCTUARY VOICE HUB (HOME SCREEN)
+             SCREEN 1: HOME PAGE (BLOOM-INSPIRED VOICE SANCTUARY)
              ======================================================== -->
         <section class="app-screen screen-sanctuary" id="screenSanctuary">
-          <!-- Top Utility Bar with Settings on Right Side Top -->
-          <header class="app-topbar">
-            <div style="display:flex; align-items:center; gap:6px;">
-              <button class="icon-btn" id="btnOpenArchiveFromSanctuary" title="Open Scrapbook Archive & Calendar">
-                <span style="font-size:15px;">📖</span>
+          <!-- Clean Minimal Top Bar with Settings on Top Right -->
+          <header class="bloom-topbar">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <button class="bloom-circle-icon-btn" id="btnOpenArchiveFromSanctuary" title="Archive &amp; Calendar">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
               </button>
-              <button class="icon-btn" id="btnOpenManifestations" title="Manifestations & Reminders" style="position:relative;">
-                <span style="font-size:15px;">🔔</span>
-                <span style="position:absolute; top:5px; right:5px; width:7px; height:7px; border-radius:50%; background:#D4AF37;"></span>
-              </button>
-            </div>
-            <div class="topbar-branding">
-              <span class="topbar-lock-icon">🔒</span>
-              <span class="topbar-title">TO MYSELF</span>
-            </div>
-            <div class="topbar-right-actions">
-              <!-- Settings on Right Side Top per User Flow -->
-              <button class="icon-btn" id="btnSanctuarySettings" title="Settings (Change Theme & Preferences)">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+              <button class="bloom-circle-icon-btn" id="btnOpenManifestations" title="Manifestations &amp; Reminders" style="position:relative;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                <span class="bell-notif-dot"></span>
               </button>
             </div>
+            <span class="bloom-brand-wordmark">TO MYSELF</span>
+            <button class="bloom-circle-icon-btn dark" id="btnSanctuarySettings" title="Settings (Themes &amp; Vault)">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </button>
           </header>
 
           <div class="sanctuary-hub-body">
             
-            <!-- Gentle Manifestation Notification Reminder -->
-            <div class="sanctuary-reminder-banner" id="sanctuaryReminderBanner">
-              <div class="reminder-icon">✨</div>
-              <div class="reminder-content" id="sanctuaryReminderClick">
-                <div class="reminder-label">MANIFESTATION REMINDER</div>
-                <div class="reminder-text" id="sanctuaryReminderText">"Fashion Week Graduate Debut" — trust your quiet progress today.</div>
-              </div>
-              <button class="reminder-dismiss" id="btnDismissReminder" title="Dismiss">✕</button>
-            </div>
-
-            <!-- Dates, Month, and Year Selector on Top (Defaults to today, switchable for previous days) -->
-            <div class="sanctuary-date-selector-bar">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-                <div class="date-selector-title">
-                  📅 Date / Month / Year:
-                </div>
-                <div class="date-quick-nav" style="display: flex; gap: 4px;">
-                  <button class="cal-nav-btn" id="btnPrevDay" title="Previous Day">◀</button>
-                  <button class="cal-nav-btn" id="btnToday" style="width:auto; padding: 2px 9px; border-radius:12px; font-size: 10px; font-weight: 700;" title="Jump to Today">Today</button>
-                  <button class="cal-nav-btn" id="btnNextDay" title="Next Day">▶</button>
-                </div>
-              </div>
-
-              <!-- Date, Month, Year Input Pickers -->
-              <div style="display: flex; gap: 8px; align-items: center;">
-                <input type="date" id="inputActiveJournalDate" class="sanctuary-date-input" title="Select date, month, and year to record or backfill previous days">
-                <span class="date-status-badge" id="sanctuaryDateStatus">Today • Ready</span>
-              </div>
-            </div>
-
-            <!-- User Greeting & Archive Year Badge -->
+            <!-- Editorial Date & Greeting Header (Exact Bloom Style) -->
             <div class="sanctuary-hub-header">
-              <div class="hub-user-col">
-                <h2 class="hub-user-greeting" id="hubGreeting">Hello Laya ✨</h2>
-                <p class="hub-whisper-motto" id="hubDayName">"A quiet sanctuary for your voice."</p>
+              <div>
+                <div class="hub-date-kicker" id="hubDayName">THURSDAY, DECEMBER 10, 2026</div>
+                <h2 class="hub-user-greeting" id="hubGreeting">Hello, Laya</h2>
               </div>
               <span class="hub-year-pill" id="hubThemeBadge">SIMPLE</span>
             </div>
 
-            <!-- THE HUGE VOICE RECORDER ICON EMBLEM (The Main Element) -->
-            <div class="huge-voice-recorder-stage">
-              <div class="recorder-aura-ring r1"></div>
-              <div class="recorder-aura-ring r2"></div>
-              <div class="recorder-aura-ring r3"></div>
-              
-              <button class="huge-mic-btn" id="btnHugeMic" title="Tap to start recording & open your Journal Book Page">
-                <div class="mic-inner-core">
-                  <span class="huge-mic-icon">🎙️</span>
-                </div>
-              </button>
-              
-              <h3 class="huge-mic-title">Tap to Speak Your Day</h3>
-              <p class="huge-mic-caption" id="hubLangCaption">Opens your journal page &amp; records directly on paper</p>
+            <!-- Bloom Segmented Date, Month & Year Switcher -->
+            <div class="sanctuary-date-selector-bar">
+              <div class="bloom-segment-row" style="margin-bottom:8px;">
+                <button type="button" class="bloom-seg-pill" id="btnPrevDay">Prev Day</button>
+                <button type="button" class="bloom-seg-pill active" id="btnToday">Today</button>
+                <button type="button" class="bloom-seg-pill" id="btnNextDay">Next Day</button>
+              </div>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <input type="date" id="inputActiveJournalDate" class="sanctuary-date-input" title="Select date, month, and year">
+                <span class="date-status-badge" id="sanctuaryDateStatus">Today</span>
+              </div>
             </div>
 
-            <!-- Quiet Fallback Action & Quick Memory Preview -->
-            <div class="sanctuary-hub-footer">
-              <button class="btn-quiet-write" id="btnQuietWrite" title="Open today's page and write with keyboard">
-                <span>✍️</span> Or open journal page &amp; write directly
+            <!-- Signature Caramel Bento Card: Large Voice Microphone Centerpiece -->
+            <div class="bloom-mic-bento-card">
+              <div class="mic-bento-meta">
+                <span>VOICE SANCTUARY</span>
+                <span id="hubLangCaption">EN + ML</span>
+              </div>
+              <button class="bloom-huge-mic-btn" id="btnHugeMic" title="Tap to start recording on your Journal Page">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                </svg>
               </button>
-              
-              <div class="recent-memory-glance" id="btnRecentGlance" title="Click to open latest journal page">
-                <span class="glance-tag">LATEST REFLECTION</span>
-                <p class="glance-text">"ഇന്ന് കോളേജിൽ വച്ച് ജൂറി കഴിഞ്ഞു... It went well! NIFT Jury Day ✨"</p>
+              <h3 class="mic-bento-title">Tap to Record Your Day</h3>
+              <p class="mic-bento-sub">Transitions cleanly onto your themed journal spread</p>
+              <button class="btn-quiet-write" id="btnQuietWrite" title="Open page and write manually">
+                Or open blank page &amp; write
+              </button>
+            </div>
+
+            <!-- 2-Column Bloom Bento Row: Manifestation Reminder + Latest Memory -->
+            <div class="bloom-bento-pair">
+              <div class="bloom-mini-card tone-blush" id="sanctuaryReminderBanner">
+                <div class="mini-card-top">
+                  <span class="mini-card-label">Manifestation</span>
+                  <button type="button" class="reminder-dismiss" id="btnDismissReminder" title="Dismiss">✕</button>
+                </div>
+                <div class="mini-card-val" id="sanctuaryReminderClick">
+                  <div class="mini-card-headline" id="sanctuaryReminderText">"Graduate Debut"</div>
+                  <div class="mini-card-sub">Gentle mindful nudge</div>
+                </div>
+              </div>
+
+              <div class="bloom-mini-card tone-cream" id="btnRecentGlance" title="Open latest entry">
+                <div class="mini-card-top">
+                  <span class="mini-card-label">Latest Entry</span>
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </div>
+                <div class="mini-card-headline" id="recentEntryHeadline">NIFT Jury Day</div>
+                <p class="glance-text" style="margin-top:2px;">"ഇന്ന് കോളേജിൽ വച്ച് ജൂറി കഴിഞ്ഞു..."</p>
               </div>
             </div>
 
           </div>
 
-          <!-- 4-OPTION BOTTOM NAVIGATION DOCK (Home, Search, Profile, Tear Page) -->
-          <nav class="sanctuary-bottom-dock" id="sanctuaryBottomDock" style="display:grid; grid-template-columns: repeat(4, 1fr);">
-            <button class="dock-btn active" id="dockSanctuaryHome" title="Home Sanctuary">
-              <span class="dock-btn-icon">🏠</span>
-              <span class="dock-btn-label">Home</span>
+          <!-- 4-CIRCLE BLOOM BOTTOM NAVIGATION DOCK (Home, Search, Profile, Tear Page) -->
+          <nav class="bloom-bottom-dock" id="sanctuaryBottomDock">
+            <button class="bloom-dock-circle active" id="dockSanctuaryHome" title="Home">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span>Home</span>
             </button>
-            <button class="dock-btn" id="dockSanctuarySearch" title="Search Diaries & Audio Vault">
-              <span class="dock-btn-icon">🔍</span>
-              <span class="dock-btn-label">Search</span>
+            <button class="bloom-dock-circle tone-gold" id="dockSanctuarySearch" title="Search">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <span>Search</span>
             </button>
-            <button class="dock-btn" id="dockSanctuaryProfile" title="Profile & Personal Details">
-              <span class="dock-btn-icon">👤</span>
-              <span class="dock-btn-label">Profile</span>
+            <button class="bloom-dock-circle tone-blush" id="dockSanctuaryProfile" title="Profile">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span>Profile</span>
             </button>
-            <button class="dock-btn" id="dockSanctuaryTearPage" title="Tear a Page from the Journal">
-              <span class="dock-btn-icon">✂️</span>
-              <span class="dock-btn-label">Tear Page</span>
+            <button class="bloom-dock-circle tone-espresso" id="dockSanctuaryTearPage" title="Tear a Page">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+              <span>Tear</span>
             </button>
           </nav>
         </section>
@@ -839,24 +843,34 @@ It went well! I presented my latest fashion designs. The feedback was encouragin
 
           <!-- Bottom Voice & Studio Controls Bar -->
           <footer class="canvas-action-dock">
-            <button class="dock-action-btn" id="btnTriggerSpeech" title="One-Tap Voice-to-Text Recognition">
-              <span class="dock-icon mic-pulse-ring">🎙️</span>
+            <button class="dock-action-btn" id="btnTriggerSpeech" title="Voice Recording & Dictation">
+              <span class="dock-icon mic-pulse-ring">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+              </span>
               <span class="dock-label" id="micStatusLabel">Speak</span>
             </button>
-            <button class="dock-action-btn" id="btnFocusType" title="Focus Ruled Lines for Keyboard Typing">
-              <span class="dock-icon">⌨️</span>
-              <span class="dock-label">Type</span>
+            <button class="dock-action-btn" id="btnFocusType" title="Write on Lines">
+              <span class="dock-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </span>
+              <span class="dock-label">Write</span>
             </button>
-            <button class="dock-action-btn" id="btnAddPolaroidDialog" title="Add Picture / Polaroid Frame">
-              <span class="dock-icon">📷</span>
+            <button class="dock-action-btn" id="btnAddPolaroidDialog" title="Add Picture">
+              <span class="dock-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </span>
               <span class="dock-label">Picture</span>
             </button>
-            <button class="dock-action-btn" id="btnAddScrapDialog" title="Add Physical Scrap with Washi Tape">
-              <span class="dock-icon">📝</span>
-              <span class="dock-label">Scrap</span>
+            <button class="dock-action-btn" id="btnAddScrapDialog" title="Add Paper Note">
+              <span class="dock-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </span>
+              <span class="dock-label">Note</span>
             </button>
-            <button class="dock-action-btn" id="btnOpenTearModal" title="Tear a Page Keepsake Letter">
-              <span class="dock-icon">💌</span>
+            <button class="dock-action-btn" id="btnOpenTearModal" title="Tear a Page">
+              <span class="dock-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+              </span>
               <span class="dock-label">Tear</span>
             </button>
           </footer>

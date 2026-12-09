@@ -24,6 +24,7 @@
     paperLayout: 'layout-lined',
     layoutMode: 'layout-ephemera',
     speechLang: 'en-ml',
+    remindersEnabled: true,
     onboarded: false
   };
 
@@ -187,7 +188,8 @@
     activePageIdx: 0,
     currentScreen: 'screenCover',
     previousScreen: 'screenSanctuary',
-    lockMode: 'unlock', // 'unlock' or 'create' (Step 3 of 3)
+    lockMode: 'unlock', // 'unlock', 'create', or 'confirm' (Reassure Password)
+    pendingPasscode: '',
     profileEditMode: false,
     pinInput: '',
     speechRecognition: null,
@@ -269,9 +271,13 @@
     profilePreviewImg: document.getElementById('profilePreviewImg'),
     themeCardSimple: document.getElementById('themeCardSimple'),
     themeCardVibrant: document.getElementById('themeCardVibrant'),
+    onboardThemeTabs: document.querySelectorAll('#onboardThemeTabs .bloom-seg-pill'),
+    onboardPaperStyle: document.getElementById('onboardPaperStyle'),
+    chkOnboardReminders: document.getElementById('chkOnboardReminders'),
     btnNextFromTheme: document.getElementById('btnNextFromTheme'),
-    btnContinueFromOnboarding: document.getElementById('btnContinueFromOnboarding'),
     screenLock: document.getElementById('screenLock'),
+    btnFinishPasscodeSetup: document.getElementById('btnFinishPasscodeSetup'),
+    lockFooterLinks: document.getElementById('lockFooterLinks'),
     screenSanctuary: document.getElementById('screenSanctuary'),
     // Onboarding / Profile elements
     onboardingStepBadge: document.getElementById('onboardingStepBadge'),
@@ -289,12 +295,12 @@
     btnHugeMic: document.getElementById('btnHugeMic'),
     btnQuietWrite: document.getElementById('btnQuietWrite'),
     btnRecentGlance: document.getElementById('btnRecentGlance'),
+    recentEntryHeadline: document.getElementById('recentEntryHeadline'),
     hubGreeting: document.getElementById('hubGreeting'),
     hubDayName: document.getElementById('hubDayName'),
     hubThemeBadge: document.getElementById('hubThemeBadge'),
     hubLangCaption: document.getElementById('hubLangCaption'),
     sanctuaryDateStatus: document.getElementById('sanctuaryDateStatus'),
-    dateRibbon: document.getElementById('dateRibbon'),
     // Archive / Home & Canvas
     screenHome: document.getElementById('screenHome'),
     btnBackFromArchive: document.getElementById('btnBackFromArchive'),
@@ -531,17 +537,30 @@
   }
 
   /* ==========================================================================
-     NAVIGATION & SCREEN SWITCHING
+     NAVIGATION & SILKY 3D BOOK PAGE-TURN TRANSITIONS
      ========================================================================== */
   function navigateTo(screenId, options = {}) {
+    const outgoingEl = state.currentScreen ? document.getElementById(state.currentScreen) : null;
     if (state.currentScreen && state.currentScreen !== screenId && state.currentScreen !== 'screenLock' && state.currentScreen !== 'screenCover') {
       state.previousScreen = state.currentScreen;
     }
+    const isSame = state.currentScreen === screenId;
     state.currentScreen = screenId;
-    DOM.screens.forEach(s => s.classList.remove('active'));
-    
+
     const target = document.getElementById(screenId);
-    if (target) {
+    DOM.screens.forEach(s => {
+      if (s !== target) {
+        s.classList.remove('active', 'page-turn-in', 'page-turn-out');
+      }
+    });
+
+    // Apply weighted page-turn animation between distinct pages
+    if (!isSame && outgoingEl && target && options.animate !== false) {
+      outgoingEl.classList.add('page-turn-out');
+      setTimeout(() => outgoingEl.classList.remove('page-turn-out'), 520);
+      target.classList.add('active', 'page-turn-in');
+      setTimeout(() => target.classList.remove('page-turn-in'), 580);
+    } else if (target) {
       target.classList.add('active');
     }
 
@@ -561,33 +580,42 @@
       if (DOM.belongsLoginNote) DOM.belongsLoginNote.classList.toggle('hidden', state.profileEditMode);
       if (DOM.onboardingStepBadge) {
         DOM.onboardingStepBadge.textContent = state.profileEditMode
-          ? 'My Journal Profile'
-          : 'Set 1 of 3 • Personal Details';
+          ? 'MY JOURNAL PROFILE'
+          : 'STEP 01 / 03 • PERSONAL DETAILS';
       }
       if (DOM.btnNextProfileLabel) {
-        DOM.btnNextProfileLabel.textContent = state.profileEditMode ? 'SAVE PROFILE ✓' : 'NEXT ➔';
+        DOM.btnNextProfileLabel.textContent = state.profileEditMode ? 'SAVE PROFILE' : 'NEXT';
       }
     }
 
-    // Configure Lock Screen: Set 3 Passcode Creation vs Normal Unlock
+    // Configure Onboarding Step 2 Settings & Theme
+    if (screenId === 'screenThemeSelect') {
+      if (DOM.onboardPaperStyle) DOM.onboardPaperStyle.value = state.config.paperLayout || 'layout-lined';
+      if (DOM.chkOnboardReminders) DOM.chkOnboardReminders.checked = state.config.remindersEnabled !== false;
+    }
+
+    // Configure Lock Screen: Set 3 Passcode Setting + Reassurance vs Normal Unlock
     if (screenId === 'screenLock') {
       state.lockMode = options.mode || 'unlock';
+      state.pendingPasscode = '';
       state.pinInput = '';
       updatePinDisplay();
       DOM.pinFeedback.classList.remove('error');
+      if (DOM.btnFinishPasscodeSetup) DOM.btnFinishPasscodeSetup.classList.add('hidden');
 
       if (state.lockMode === 'create') {
         if (DOM.lockStepBadge) DOM.lockStepBadge.style.display = 'block';
-        if (DOM.lockTitle) DOM.lockTitle.textContent = 'SET YOUR PASSCODE';
-        if (DOM.lockTagline) DOM.lockTagline.textContent = '"Set a 4-digit passcode to start your journal."';
-        if (DOM.pinFeedback) DOM.pinFeedback.textContent = 'Choose 4 digits for your journal lock';
-        if (DOM.lockDefaultHint) DOM.lockDefaultHint.innerHTML = 'Tap any 4 numbers to create your personal PIN';
+        if (DOM.lockTitle) DOM.lockTitle.textContent = 'LOCK YOUR STORY';
+        if (DOM.lockTagline) DOM.lockTagline.textContent = '"Seal your page with 4-digit security."';
+        if (DOM.pinFeedback) DOM.pinFeedback.textContent = 'Step 1: Set a 4-digit passcode';
+        if (DOM.lockFooterLinks) DOM.lockFooterLinks.classList.add('hidden');
       } else {
         if (DOM.lockStepBadge) DOM.lockStepBadge.style.display = 'none';
         if (DOM.lockTitle) DOM.lockTitle.textContent = 'LOCK YOUR STORY';
         if (DOM.lockTagline) DOM.lockTagline.textContent = '"Seal your page with 4-digit security."';
         if (DOM.pinFeedback) DOM.pinFeedback.textContent = 'Enter 4-digit passcode';
-        if (DOM.lockDefaultHint) DOM.lockDefaultHint.innerHTML = `Your PIN: <strong>${state.config.passcode}</strong> (or tap 👆 Bio)`;
+        if (DOM.lockFooterLinks) DOM.lockFooterLinks.classList.remove('hidden');
+        if (DOM.lockDefaultHint) DOM.lockDefaultHint.innerHTML = `Your PIN: <strong>${state.config.passcode}</strong> or tap Fingerprint`;
       }
     }
   }
@@ -628,17 +656,41 @@
   }
 
   function verifyPin() {
+    // Sub-step 3A: Set initial password -> ask to confirm / reassure
     if (state.lockMode === 'create') {
-      state.config.passcode = state.pinInput;
-      state.config.onboarded = true;
-      saveConfig();
-      DOM.pinFeedback.textContent = 'Passcode Created! Opening Diary...';
+      state.pendingPasscode = state.pinInput;
+      state.lockMode = 'confirm';
+      DOM.pinFeedback.textContent = 'Step 2: Re-enter 4 digits to confirm';
       DOM.pinFeedback.classList.remove('error');
       setTimeout(() => {
-        updateSanctuaryHub();
-        navigateTo('screenSanctuary');
-        showToast(`Passcode set to ${state.config.passcode}. Welcome to TO MYSELF ✨`);
-      }, 350);
+        state.pinInput = '';
+        updatePinDisplay();
+      }, 260);
+      return;
+    }
+
+    // Sub-step 3B: Reassure / confirm password -> unlock NEXT CTA
+    if (state.lockMode === 'confirm') {
+      if (state.pinInput === state.pendingPasscode) {
+        state.config.passcode = state.pendingPasscode;
+        state.config.onboarded = true;
+        saveConfig();
+        DOM.pinFeedback.textContent = 'Passcode confirmed! Tap NEXT to enter';
+        DOM.pinFeedback.classList.remove('error');
+        if (DOM.btnFinishPasscodeSetup) {
+          DOM.btnFinishPasscodeSetup.classList.remove('hidden');
+        }
+        showToast('Password confirmed! Tap NEXT to start your diary');
+      } else {
+        DOM.pinFeedback.textContent = 'Passcodes did not match. Re-enter PIN';
+        DOM.pinFeedback.classList.add('error');
+        setTimeout(() => {
+          state.pinInput = '';
+          updatePinDisplay();
+          DOM.pinFeedback.textContent = 'Re-enter your 4-digit passcode';
+          DOM.pinFeedback.classList.remove('error');
+        }, 700);
+      }
       return;
     }
 
@@ -1522,6 +1574,13 @@
       }
     }
 
+    // Toggle segmented tabs in Onboarding Step 2
+    if (DOM.onboardThemeTabs) {
+      DOM.onboardThemeTabs.forEach(tab => {
+        tab.classList.toggle('active', tab.dataset.themeTab === themeName);
+      });
+    }
+
     updateHandwritingFont();
   }
 
@@ -1585,7 +1644,7 @@
     const selectedIso = state.selectedCalDate || getLocalTodayIso();
     const parts = selectedIso.split('-');
     const selectedDateObj = new Date(parts[0], parts[1] - 1, parts[2]);
-    const formatted = selectedDateObj.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    const formatted = selectedDateObj.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }).toUpperCase();
     if (DOM.hubDayName) DOM.hubDayName.textContent = formatted;
 
     if (DOM.inputActiveJournalDate && DOM.inputActiveJournalDate.value !== selectedIso) {
@@ -1596,46 +1655,56 @@
     const isToday = selectedIso === getLocalTodayIso();
     if (DOM.sanctuaryDateStatus) {
       if (existingForDate) {
-        DOM.sanctuaryDateStatus.textContent = isToday ? 'Today • Saved 📖' : 'Entry Found 📖';
+        DOM.sanctuaryDateStatus.textContent = isToday ? 'Today • Saved' : 'Saved';
       } else {
-        DOM.sanctuaryDateStatus.textContent = isToday ? 'Today • Ready' : 'Backfill Ready ✨';
+        DOM.sanctuaryDateStatus.textContent = isToday ? 'Today' : 'Backfill';
       }
+    }
+
+    if (DOM.btnToday) {
+      DOM.btnToday.classList.toggle('active', isToday);
     }
 
     const userName = state.config.userName || 'Laya';
     if (DOM.hubGreeting) {
-      DOM.hubGreeting.textContent = `Hello ${userName} ✨`;
+      DOM.hubGreeting.textContent = `Hello, ${userName}`;
     }
 
     if (DOM.hubThemeBadge) {
       DOM.hubThemeBadge.textContent = state.config.theme === 'theme-vibrant' ? 'VIBRANT' : 'SIMPLE';
     }
 
-    const langNames = {
-      'en-ml': 'English + Malayalam (Manglish)',
-      'ml-IN': 'മലയാളം (Malayalam)',
-      'en-IN': 'English (India)',
-      'hi-IN': 'हिंदी (Hindi)',
-      'ta-IN': 'தமிழ் (Tamil)',
-      'te-IN': 'తెలుగు (Telugu)',
-      'de-DE': 'Deutsch (German)'
+    const shortLangs = {
+      'en-ml': 'EN + ML',
+      'ml-IN': 'ML',
+      'en-IN': 'EN',
+      'hi-IN': 'HI',
+      'ta-IN': 'TA',
+      'te-IN': 'TE',
+      'de-DE': 'DE'
     };
     const activeLang = state.config.speechLang || 'en-ml';
     if (DOM.hubLangCaption) {
-      DOM.hubLangCaption.textContent = `Tap mic to open journal page & speak in ${langNames[activeLang] || 'English'}`;
+      DOM.hubLangCaption.textContent = shortLangs[activeLang] || 'EN';
     }
 
-    // Update Manifestation notification reminder text
+    // Update Manifestation notification reminder card
+    if (DOM.sanctuaryReminderBanner) {
+      DOM.sanctuaryReminderBanner.classList.toggle('hidden', state.config.remindersEnabled === false);
+    }
     if (DOM.sanctuaryReminderText && state.manifestations && state.manifestations.length > 0) {
       const m = state.manifestations[0];
-      DOM.sanctuaryReminderText.textContent = `Reminder: "${m.title}" (${m.targetDate}) — stay mindful today ✨`;
+      DOM.sanctuaryReminderText.textContent = m.title;
     }
 
     if (DOM.btnRecentGlance && state.entries.length > 0) {
       const latest = state.entries[0];
+      if (DOM.recentEntryHeadline) {
+        DOM.recentEntryHeadline.textContent = latest.dateStr.split(' ').slice(0, 3).join(' ');
+      }
       const p1 = latest.pages[0];
       if (p1 && p1.transcript) {
-        const glanceSnippet = p1.transcript.replace(/\n+/g, ' ').slice(0, 75);
+        const glanceSnippet = p1.transcript.replace(/\n+/g, ' ').slice(0, 50);
         const glanceTextEl = DOM.btnRecentGlance.querySelector('.glance-text');
         if (glanceTextEl) glanceTextEl.textContent = `"${glanceSnippet}..."`;
       }
@@ -1774,8 +1843,17 @@
      EVENT BINDINGS
      ========================================================================== */
   function bindEvents() {
-    // Front Diary Cover Page Turn Interaction (Tactile Leather Book)
+    // Front Diary Cover Page Turn Interaction
     function handleCoverOpen(action = 'start') {
+      if (action === 'start' && !state.config.onboarded) {
+        showToast('New user? Tap LOGIN / SIGN IN to set up your diary first.');
+        if (DOM.btnCoverLogin) {
+          DOM.btnCoverLogin.style.transform = 'scale(1.04)';
+          setTimeout(() => { DOM.btnCoverLogin.style.transform = ''; }, 300);
+        }
+        return;
+      }
+
       if (DOM.diaryCoverCard) {
         DOM.diaryCoverCard.classList.add('cover-opening');
         setTimeout(() => {
@@ -1787,14 +1865,10 @@
               navigateTo('screenOnboarding', { editMode: false });
             }
           } else {
-            if (state.config.onboarded) {
-              updateSanctuaryHub();
-              navigateTo('screenSanctuary');
-            } else {
-              navigateTo('screenOnboarding', { editMode: false });
-            }
+            updateSanctuaryHub();
+            navigateTo('screenSanctuary');
           }
-        }, 550);
+        }, 520);
       }
     }
 
@@ -1814,7 +1888,7 @@
 
     if (DOM.diaryCoverCard) {
       DOM.diaryCoverCard.addEventListener('click', () => {
-        handleCoverOpen('start');
+        handleCoverOpen(state.config.onboarded ? 'start' : 'login');
       });
     }
 
@@ -1844,10 +1918,9 @@
 
         if (state.profileEditMode) {
           navigateTo('screenSanctuary');
-          showToast(`Profile updated for ${state.config.userName} ✓`);
+          showToast(`Profile updated for ${state.config.userName}`);
         } else {
           navigateTo('screenThemeSelect');
-          showToast(`Personal details saved! Choose your journal theme.`);
         }
       });
     }
@@ -1881,25 +1954,52 @@
       });
     }
 
-    // Set 2 of 3: Choose Journal Theme
+    // Set 2 of 3: Settings & Journal Theme Preferences
+    if (DOM.onboardThemeTabs) {
+      DOM.onboardThemeTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          applyTheme(tab.dataset.themeTab);
+          updateSanctuaryHub();
+        });
+      });
+    }
     if (DOM.themeCardSimple) {
       DOM.themeCardSimple.addEventListener('click', () => {
         applyTheme('theme-simple');
         updateSanctuaryHub();
-        showToast('Selected: 1. Simple Theme (Black, Beige, Brown, White)');
       });
     }
     if (DOM.themeCardVibrant) {
       DOM.themeCardVibrant.addEventListener('click', () => {
         applyTheme('theme-vibrant');
         updateSanctuaryHub();
-        showToast('Selected: 2. Vibrant Pastel VIBGYOR Theme');
+      });
+    }
+    if (DOM.onboardPaperStyle) {
+      DOM.onboardPaperStyle.addEventListener('change', (e) => {
+        applyPaperLayout(e.target.value);
+        if (DOM.selectPaperStyle) DOM.selectPaperStyle.value = e.target.value;
+        if (DOM.selectPaperStyleSettings) DOM.selectPaperStyleSettings.value = e.target.value;
+      });
+    }
+    if (DOM.chkOnboardReminders) {
+      DOM.chkOnboardReminders.addEventListener('change', (e) => {
+        state.config.remindersEnabled = e.target.checked;
+        saveConfig();
       });
     }
     if (DOM.btnNextFromTheme) {
       DOM.btnNextFromTheme.addEventListener('click', () => {
         navigateTo('screenLock', { mode: 'create' });
-        showToast('Set your 4-digit passcode to enter your diary!');
+      });
+    }
+
+    // Set 3 NEXT button after password reassurance
+    if (DOM.btnFinishPasscodeSetup) {
+      DOM.btnFinishPasscodeSetup.addEventListener('click', () => {
+        updateSanctuaryHub();
+        navigateTo('screenSanctuary');
+        showToast('Welcome to TO MYSELF');
       });
     }
 
@@ -2193,7 +2293,17 @@
     });
 
     DOM.btnBiometric.addEventListener('click', () => {
-      triggerBiometric();
+      if (state.lockMode === 'create' || state.lockMode === 'confirm') {
+        triggerBiometric(() => {
+          state.config.onboarded = true;
+          saveConfig();
+          if (DOM.pinFeedback) DOM.pinFeedback.textContent = 'Fingerprint enrolled! Tap NEXT to enter';
+          if (DOM.btnFinishPasscodeSetup) DOM.btnFinishPasscodeSetup.classList.remove('hidden');
+          showToast('Fingerprint enrolled ✓ Tap NEXT to start your diary');
+        });
+      } else {
+        triggerBiometric();
+      }
     });
 
     DOM.btnResetVault.addEventListener('click', () => {
