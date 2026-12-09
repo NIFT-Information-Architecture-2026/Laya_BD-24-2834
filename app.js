@@ -35,8 +35,10 @@
       year: 2026,
       month: 10,
       day: 14,
+      hour: 21,
+      timeStr: '09:42 PM',
       speechLang: 'ml-IN',
-      theme: 'theme-paper',
+      theme: 'theme-simple',
       layout: 'layout-lined',
       isMilestone: true,
       audioDuration: '01:42',
@@ -54,13 +56,15 @@
           craftScrap: {
             text: 'Fabric weaves tell stories when words fail to breathe.',
             rotation: 1.8
-          }
+          },
+          ticketStub: true
         },
         {
           pageNumber: 2,
           transcript: `Evening reflection:\n\nProfessors were particularly intrigued by the indigenous handloom textures and the hybrid bilingual narrative concept.\n\nNeed to finalize the swatch book by Friday morning.`,
           polaroid: null,
-          craftScrap: null
+          craftScrap: null,
+          ticketStub: false
         }
       ]
     },
@@ -71,8 +75,10 @@
       year: 2025,
       month: 8,
       day: 14,
+      hour: 22,
+      timeStr: '10:35 PM',
       speechLang: 'ml-IN',
-      theme: 'theme-ink',
+      theme: 'theme-simple',
       layout: 'layout-lined',
       isMilestone: true,
       audioDuration: '02:15',
@@ -90,7 +96,37 @@
           craftScrap: {
             text: 'Milestone unlocked: Hard work and patience always arrive on time.',
             rotation: -1.5
-          }
+          },
+          ticketStub: false
+        }
+      ]
+    },
+    {
+      id: 'entry_20241103',
+      dateStr: 'Sunday, 3 November 2024',
+      dateIso: '2024-11-03',
+      year: 2024,
+      month: 11,
+      day: 3,
+      hour: 8,
+      timeStr: '08:20 AM',
+      speechLang: 'en-IN',
+      theme: 'theme-vibrant',
+      layout: 'layout-lined',
+      isMilestone: false,
+      audioDuration: '00:58',
+      isAudioPinned: false,
+      tags: ['#sunrise', '#kerala', '#gratitude'],
+      pages: [
+        {
+          pageNumber: 1,
+          transcript: `Sunday morning rain & cardamom tea by the veranda. Started sketching textile motifs for the next semester.`,
+          polaroid: null,
+          craftScrap: {
+            text: 'Slow mornings heal the mind.',
+            rotation: 1.2
+          },
+          ticketStub: false
         }
       ]
     }
@@ -132,6 +168,14 @@
     "some voice notes from last month are waiting for you tonight... want to listen back and relive how that day felt? 🎧"
   ];
 
+  function getLocalTodayIso() {
+    const now = new Date();
+    const y = now.getFullYear();
+    const m = String(now.getMonth() + 1).padStart(2, '0');
+    const d = String(now.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
   /* ==========================================================================
      APPLICATION STATE
      ========================================================================== */
@@ -143,6 +187,8 @@
     activePageIdx: 0,
     currentScreen: 'screenCover',
     previousScreen: 'screenSanctuary',
+    lockMode: 'unlock', // 'unlock' or 'create' (Step 3 of 3)
+    profileEditMode: false,
     pinInput: '',
     speechRecognition: null,
     isRecording: false,
@@ -154,9 +200,9 @@
     audioPlayer: null,
     recordingTimer: null,
     recordingStartTime: 0,
-    calYear: 2026,
-    calMonth: 10, // October
-    selectedCalDate: '2026-10-14',
+    calYear: new Date().getFullYear(),
+    calMonth: new Date().getMonth() + 1,
+    selectedCalDate: getLocalTodayIso(),
     whisperIndex: 0
   };
 
@@ -227,35 +273,55 @@
     btnContinueFromOnboarding: document.getElementById('btnContinueFromOnboarding'),
     screenLock: document.getElementById('screenLock'),
     screenSanctuary: document.getElementById('screenSanctuary'),
+    // Onboarding / Profile elements
+    onboardingStepBadge: document.getElementById('onboardingStepBadge'),
+    btnBackFromProfile: document.getElementById('btnBackFromProfile'),
+    belongsLoginNote: document.getElementById('belongsLoginNote'),
+    btnNextProfileLabel: document.getElementById('btnNextProfileLabel'),
+    // Sanctuary Hub elements
     btnSanctuarySettings: document.getElementById('btnSanctuarySettings'),
-    btnSanctuarySearch: document.getElementById('btnSanctuarySearch'),
     btnOpenArchiveFromSanctuary: document.getElementById('btnOpenArchiveFromSanctuary'),
+    btnOpenManifestations: document.getElementById('btnOpenManifestations'),
+    sanctuaryReminderBanner: document.getElementById('sanctuaryReminderBanner'),
+    sanctuaryReminderClick: document.getElementById('sanctuaryReminderClick'),
+    sanctuaryReminderText: document.getElementById('sanctuaryReminderText'),
+    btnDismissReminder: document.getElementById('btnDismissReminder'),
     btnHugeMic: document.getElementById('btnHugeMic'),
     btnQuietWrite: document.getElementById('btnQuietWrite'),
     btnRecentGlance: document.getElementById('btnRecentGlance'),
     hubGreeting: document.getElementById('hubGreeting'),
     hubDayName: document.getElementById('hubDayName'),
+    hubThemeBadge: document.getElementById('hubThemeBadge'),
     hubLangCaption: document.getElementById('hubLangCaption'),
+    sanctuaryDateStatus: document.getElementById('sanctuaryDateStatus'),
     dateRibbon: document.getElementById('dateRibbon'),
+    // Archive / Home & Canvas
     screenHome: document.getElementById('screenHome'),
+    btnBackFromArchive: document.getElementById('btnBackFromArchive'),
     screenCanvas: document.getElementById('screenCanvas'),
+    btnCanvasSettings: document.getElementById('btnCanvasSettings'),
+    liveRecordingBanner: document.getElementById('liveRecordingBanner'),
+    liveBannerTimer: document.getElementById('liveBannerTimer'),
+    btnStopRecBanner: document.getElementById('btnStopRecBanner'),
+    dayKeptBanner: document.getElementById('dayKeptBanner'),
+    keptDateLabel: document.getElementById('keptDateLabel'),
     btnCornerTurn: document.getElementById('btnCornerTurn'),
     keywordsInput: document.getElementById('keywordsInput'),
     audioSwipeSaveTrack: document.getElementById('audioSwipeSaveTrack'),
+    swipeHandle: document.getElementById('swipeHandle'),
+    swipeTrackText: document.getElementById('swipeTrackText'),
     screenSearch: document.getElementById('screenSearch'),
     screenVision: document.getElementById('screenVision'),
     screenSettings: document.getElementById('screenSettings'),
     btnSetThemeSimple: document.getElementById('btnSetThemeSimple'),
     btnSetThemeVibrant: document.getElementById('btnSetThemeVibrant'),
     
-    // Sanctuary Bottom Dock
+    // Sanctuary 4-Button Bottom Dock (Unique IDs)
     sanctuaryBottomDock: document.getElementById('sanctuaryBottomDock'),
-    dockBtnHome: document.getElementById('dockBtnHome'),
-    dockBtnSearch: document.getElementById('dockBtnSearch'),
-    dockBtnStudio: document.getElementById('dockBtnStudio'),
-    dockBtnProfile: document.getElementById('dockBtnProfile'),
-    dockBtnKeepsakes: document.getElementById('dockBtnKeepsakes'),
-    dockBtnTearPage: document.getElementById('dockBtnTearPage'),
+    dockSanctuaryHome: document.getElementById('dockSanctuaryHome'),
+    dockSanctuarySearch: document.getElementById('dockSanctuarySearch'),
+    dockSanctuaryProfile: document.getElementById('dockSanctuaryProfile'),
+    dockSanctuaryTearPage: document.getElementById('dockSanctuaryTearPage'),
     inputActiveJournalDate: document.getElementById('inputActiveJournalDate'),
     btnPrevDay: document.getElementById('btnPrevDay'),
     btnNextDay: document.getElementById('btnNextDay'),
@@ -268,6 +334,10 @@
     btnQuickLock: document.getElementById('btnQuickLock'),
     
     // Lock screen elements
+    lockStepBadge: document.getElementById('lockStepBadge'),
+    lockTitle: document.getElementById('lockTitle'),
+    lockTagline: document.getElementById('lockTagline'),
+    lockDefaultHint: document.getElementById('lockDefaultHint'),
     pinDots: [
       document.getElementById('pinDot0'),
       document.getElementById('pinDot1'),
@@ -276,13 +346,14 @@
     ],
     pinFeedback: document.getElementById('pinFeedback'),
     keypadBtns: document.querySelectorAll('.keypad-grid .key-btn[data-key]'),
+    btnPinBackspace: document.getElementById('btnPinBackspace'),
     btnPinHint: document.getElementById('btnPinHint'),
     btnBiometric: document.getElementById('btnBiometric'),
     btnResetVault: document.getElementById('btnResetVault'),
     modalBiometric: document.getElementById('modalBiometric'),
     bioStatusText: document.getElementById('bioStatusText'),
     
-    // Sanctuary Home elements
+    // Sanctuary Archive Home elements
     tabFeed: document.getElementById('tabFeed'),
     tabCalendar: document.getElementById('tabCalendar'),
     feedContainer: document.getElementById('feedContainer'),
@@ -298,10 +369,10 @@
     selectedDateBody: document.getElementById('selectedDateBody'),
     btnOpenSelectedDay: document.getElementById('btnOpenSelectedDay'),
     
-    // Floating Dock
-    dockBtnHome: document.getElementById('dockBtnHome'),
-    dockBtnRecord: document.getElementById('dockBtnRecord'),
-    dockBtnVision: document.getElementById('dockBtnVision'),
+    // Archive Floating Dock (Unique IDs)
+    dockArchiveHome: document.getElementById('dockArchiveHome'),
+    dockArchiveRecord: document.getElementById('dockArchiveRecord'),
+    dockArchiveVision: document.getElementById('dockArchiveVision'),
     homeFloatingDock: document.getElementById('homeFloatingDock'),
     
     // Canvas Studio elements
@@ -331,6 +402,7 @@
     polaroidCaption: document.getElementById('polaroidCaption'),
     btnChangePolaroid: document.getElementById('btnChangePolaroid'),
     activeScrap: document.getElementById('activeScrap'),
+    activeTicketStub: document.getElementById('activeTicketStub'),
     craftScrapText: document.getElementById('craftScrapText'),
     btnEditScrap: document.getElementById('btnEditScrap'),
     pageTagsStrip: document.getElementById('pageTagsStrip'),
@@ -349,6 +421,11 @@
     btnCloseSearch: document.getElementById('btnCloseSearch'),
     searchInput: document.getElementById('searchInput'),
     btnClearSearch: document.getElementById('btnClearSearch'),
+    searchFilterYear: document.getElementById('searchFilterYear'),
+    searchFilterMonth: document.getElementById('searchFilterMonth'),
+    searchFilterDay: document.getElementById('searchFilterDay'),
+    searchFilterHour: document.getElementById('searchFilterHour'),
+    searchStatusNote: document.getElementById('searchStatusNote'),
     searchResultsList: document.getElementById('searchResultsList'),
     filterBtns: document.querySelectorAll('.filter-pills .filter-btn'),
     tagFilterBtns: document.querySelectorAll('.tag-filters .tag-filter-btn'),
@@ -424,6 +501,18 @@
     if (DOM.inputProfileAge && state.config.userAge) DOM.inputProfileAge.value = state.config.userAge;
     if (DOM.inputProfileAbout && state.config.aboutMe) DOM.inputProfileAbout.value = state.config.aboutMe;
     if (DOM.selectProfileLang && state.config.speechLang) DOM.selectProfileLang.value = state.config.speechLang;
+    if (state.config.avatar && DOM.profilePreviewImg && DOM.avatarPlusChar) {
+      DOM.profilePreviewImg.src = state.config.avatar;
+      DOM.profilePreviewImg.style.display = 'block';
+      DOM.avatarPlusChar.style.display = 'none';
+    }
+
+    // Set Date selector default to today's real date
+    const todayIso = getLocalTodayIso();
+    state.selectedCalDate = todayIso;
+    if (DOM.inputActiveJournalDate) {
+      DOM.inputActiveJournalDate.value = todayIso;
+    }
 
     if (DOM.settingHintDisplay) DOM.settingHintDisplay.textContent = `"${state.config.passcodeHint}"`;
     if (DOM.chkAutoLock) DOM.chkAutoLock.checked = state.config.autoLock;
@@ -444,7 +533,7 @@
   /* ==========================================================================
      NAVIGATION & SCREEN SWITCHING
      ========================================================================== */
-  function navigateTo(screenId) {
+  function navigateTo(screenId, options = {}) {
     if (state.currentScreen && state.currentScreen !== screenId && state.currentScreen !== 'screenLock' && state.currentScreen !== 'screenCover') {
       state.previousScreen = state.currentScreen;
     }
@@ -456,22 +545,62 @@
       target.classList.add('active');
     }
 
-    // Toggle Floating Dock visibility
+    // Toggle Archive Floating Dock visibility
     if (screenId === 'screenHome') {
-      DOM.homeFloatingDock.style.display = 'flex';
-      DOM.dockBtnHome.classList.add('active');
-      DOM.dockBtnVision.classList.remove('active');
+      if (DOM.homeFloatingDock) DOM.homeFloatingDock.style.display = 'flex';
+      if (DOM.dockArchiveHome) DOM.dockArchiveHome.classList.add('active');
+      if (DOM.dockArchiveVision) DOM.dockArchiveVision.classList.remove('active');
     } else {
-      DOM.homeFloatingDock.style.display = 'none';
+      if (DOM.homeFloatingDock) DOM.homeFloatingDock.style.display = 'none';
     }
 
-    // Reset PIN if navigated to lock
+    // Configure Onboarding vs Profile Edit mode
+    if (screenId === 'screenOnboarding') {
+      state.profileEditMode = !!options.editMode;
+      if (DOM.btnBackFromProfile) DOM.btnBackFromProfile.classList.toggle('hidden', !state.profileEditMode);
+      if (DOM.belongsLoginNote) DOM.belongsLoginNote.classList.toggle('hidden', state.profileEditMode);
+      if (DOM.onboardingStepBadge) {
+        DOM.onboardingStepBadge.textContent = state.profileEditMode
+          ? 'My Journal Profile'
+          : 'Set 1 of 3 • Personal Details';
+      }
+      if (DOM.btnNextProfileLabel) {
+        DOM.btnNextProfileLabel.textContent = state.profileEditMode ? 'SAVE PROFILE ✓' : 'NEXT ➔';
+      }
+    }
+
+    // Configure Lock Screen: Set 3 Passcode Creation vs Normal Unlock
     if (screenId === 'screenLock') {
+      state.lockMode = options.mode || 'unlock';
       state.pinInput = '';
       updatePinDisplay();
-      DOM.pinFeedback.textContent = 'Enter 4-digit passcode';
       DOM.pinFeedback.classList.remove('error');
+
+      if (state.lockMode === 'create') {
+        if (DOM.lockStepBadge) DOM.lockStepBadge.style.display = 'block';
+        if (DOM.lockTitle) DOM.lockTitle.textContent = 'SET YOUR PASSCODE';
+        if (DOM.lockTagline) DOM.lockTagline.textContent = '"Set a 4-digit passcode to start your journal."';
+        if (DOM.pinFeedback) DOM.pinFeedback.textContent = 'Choose 4 digits for your journal lock';
+        if (DOM.lockDefaultHint) DOM.lockDefaultHint.innerHTML = 'Tap any 4 numbers to create your personal PIN';
+      } else {
+        if (DOM.lockStepBadge) DOM.lockStepBadge.style.display = 'none';
+        if (DOM.lockTitle) DOM.lockTitle.textContent = 'LOCK YOUR STORY';
+        if (DOM.lockTagline) DOM.lockTagline.textContent = '"Seal your page with 4-digit security."';
+        if (DOM.pinFeedback) DOM.pinFeedback.textContent = 'Enter 4-digit passcode';
+        if (DOM.lockDefaultHint) DOM.lockDefaultHint.innerHTML = `Your PIN: <strong>${state.config.passcode}</strong> (or tap 👆 Bio)`;
+      }
     }
+  }
+
+  function openCanvasForDate(dateIso) {
+    const targetIso = dateIso || state.selectedCalDate || getLocalTodayIso();
+    state.selectedCalDate = targetIso;
+    let entry = state.entries.find(e => e.dateIso === targetIso);
+    if (!entry) {
+      entry = createNewEntry(targetIso);
+    }
+    loadEntryIntoCanvas(entry.id);
+    navigateTo('screenCanvas');
   }
 
   /* ==========================================================================
@@ -499,6 +628,20 @@
   }
 
   function verifyPin() {
+    if (state.lockMode === 'create') {
+      state.config.passcode = state.pinInput;
+      state.config.onboarded = true;
+      saveConfig();
+      DOM.pinFeedback.textContent = 'Passcode Created! Opening Diary...';
+      DOM.pinFeedback.classList.remove('error');
+      setTimeout(() => {
+        updateSanctuaryHub();
+        navigateTo('screenSanctuary');
+        showToast(`Passcode set to ${state.config.passcode}. Welcome to TO MYSELF ✨`);
+      }, 350);
+      return;
+    }
+
     if (state.pinInput === state.config.passcode) {
       DOM.pinFeedback.textContent = 'Sanctuary Unlocked';
       DOM.pinFeedback.classList.remove('error');
@@ -685,7 +828,7 @@
     state.activeEntryId = entry.id;
     state.activePageIdx = 0;
 
-    DOM.canvasDateDisplay.textContent = entry.dateStr.split(' ')[0] + ', ' + entry.dateStr.split(' ')[1] + ' ' + entry.dateStr.split(' ')[2];
+    DOM.canvasDateDisplay.textContent = entry.dateStr.split(' ').slice(0, 3).join(' ');
     DOM.sheetDateDisplay.textContent = entry.dateStr;
     DOM.btnToggleMilestone.classList.toggle('active', !!entry.isMilestone);
     DOM.audioTimeLabel.textContent = entry.audioDuration || '01:42';
@@ -732,6 +875,16 @@
     } else {
       DOM.activeScrap.style.display = 'none';
     }
+
+    // Vintage Café Ticket Stub (show only on entries that include ticketStub)
+    if (DOM.activeTicketStub) {
+      DOM.activeTicketStub.style.display = activePage.ticketStub ? 'flex' : 'none';
+    }
+
+    // Reset Day Kept Banner & Swipe slider on page load
+    if (DOM.dayKeptBanner) DOM.dayKeptBanner.classList.add('hidden');
+    if (DOM.audioSwipeSaveTrack) DOM.audioSwipeSaveTrack.classList.remove('swiped');
+    if (DOM.swipeTrackText) DOM.swipeTrackText.textContent = 'Swipe ➔ Keep Day';
 
     // Tags
     renderTags(entry.tags);
@@ -790,6 +943,9 @@
     const parts = dateIso.split('-');
     const dateObj = new Date(parts[0], parts[1] - 1, parts[2]);
     const formatted = dateObj.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    const now = new Date();
+    const hourNum = now.getHours();
+    const timeFormatted = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
 
     const newEntry = {
       id: 'entry_' + dateIso.replace(/-/g, ''),
@@ -798,19 +954,22 @@
       year: parseInt(parts[0]),
       month: parseInt(parts[1]),
       day: parseInt(parts[2]),
+      hour: hourNum,
+      timeStr: timeFormatted,
       speechLang: state.config.speechLang,
       theme: state.config.theme,
       layout: state.config.paperLayout,
       isMilestone: false,
-      audioDuration: '01:10',
+      audioDuration: '00:00',
       isAudioPinned: false,
-      tags: ['#journal', '#reflection'],
+      tags: ['#journal'],
       pages: [
         {
           pageNumber: 1,
           transcript: '',
           polaroid: null,
-          craftScrap: null
+          craftScrap: null,
+          ticketStub: false
         }
       ]
     };
@@ -970,9 +1129,10 @@
   function startRecordingUI() {
     state.isRecording = true;
     state.recordingStartTime = Date.now();
-    DOM.btnTriggerSpeech.classList.add('recording');
-    DOM.micStatusLabel.textContent = 'Listening...';
-    DOM.marginAudioPill.classList.add('recording');
+    if (DOM.btnTriggerSpeech) DOM.btnTriggerSpeech.classList.add('recording');
+    if (DOM.micStatusLabel) DOM.micStatusLabel.textContent = 'Listening...';
+    if (DOM.marginAudioPill) DOM.marginAudioPill.classList.add('recording');
+    if (DOM.liveRecordingBanner) DOM.liveRecordingBanner.classList.remove('hidden');
 
     // Live duration counter
     if (state.recordingTimer) clearInterval(state.recordingTimer);
@@ -980,19 +1140,22 @@
       const elapsed = Math.floor((Date.now() - state.recordingStartTime) / 1000);
       const mins = String(Math.floor(elapsed / 60)).padStart(2, '0');
       const secs = String(elapsed % 60).padStart(2, '0');
-      DOM.audioTimeLabel.textContent = `${mins}:${secs}`;
+      const tStr = `${mins}:${secs}`;
+      if (DOM.audioTimeLabel) DOM.audioTimeLabel.textContent = tStr;
+      if (DOM.liveBannerTimer) DOM.liveBannerTimer.textContent = tStr;
     }, 500);
 
     const langSelect = DOM.selectSpeechLang;
     const langName = langSelect ? langSelect.options[langSelect.selectedIndex].text : 'English';
-    showToast(`🎙️ Recording voice in ${langName}... Speak your thoughts!`);
+    showToast(`🎙️ Recording voice in ${langName}... Speak or type your thoughts!`);
   }
 
   function stopRecording() {
     state.isRecording = false;
-    DOM.btnTriggerSpeech.classList.remove('recording');
-    DOM.micStatusLabel.textContent = 'Speak';
-    DOM.marginAudioPill.classList.remove('recording');
+    if (DOM.btnTriggerSpeech) DOM.btnTriggerSpeech.classList.remove('recording');
+    if (DOM.micStatusLabel) DOM.micStatusLabel.textContent = 'Speak';
+    if (DOM.marginAudioPill) DOM.marginAudioPill.classList.remove('recording');
+    if (DOM.liveRecordingBanner) DOM.liveRecordingBanner.classList.add('hidden');
 
     if (state.recordingTimer) {
       clearInterval(state.recordingTimer);
@@ -1013,12 +1176,30 @@
     // Update active entry audioDuration
     const entry = state.entries.find(e => e.id === state.activeEntryId);
     if (entry) {
-      entry.audioDuration = DOM.audioTimeLabel.textContent || '00:30';
+      entry.audioDuration = (DOM.audioTimeLabel && DOM.audioTimeLabel.textContent !== '00:00') ? DOM.audioTimeLabel.textContent : '00:15';
       saveEntries();
     }
 
     saveActivePageToState();
-    showToast('Voice memo saved & transcribed ✨ Tap ▶ on the audio pill to listen back!');
+    showToast('Voice saved (30-day cache). Swipe slider ➔ Another Day Kept!');
+  }
+
+  function commitAnotherDayKept() {
+    if (state.isRecording) {
+      stopRecording();
+    }
+    saveActivePageToState();
+    renderScrapbookFeed();
+    renderSearch();
+    updateSanctuaryHub();
+
+    const entry = state.entries.find(e => e.id === state.activeEntryId);
+    if (DOM.audioSwipeSaveTrack) DOM.audioSwipeSaveTrack.classList.add('swiped');
+    if (DOM.swipeTrackText) DOM.swipeTrackText.textContent = 'Another Day Kept ✨';
+    if (DOM.keptDateLabel && entry) DOM.keptDateLabel.textContent = entry.dateStr;
+    if (DOM.dayKeptBanner) DOM.dayKeptBanner.classList.remove('hidden');
+
+    showToast(`✨ Another Day Kept (${entry ? entry.dateStr : ''})`);
   }
 
   /* Audio Pill Playback (Plays Real Recorded Audio or Demo) */
@@ -1155,26 +1336,60 @@
   }
 
   /* ==========================================================================
-     SEARCH & EPISODIC RETRIEVAL
+     SEARCH & EPISODIC RETRIEVAL (Date, Month, Year, Hour + Keyword + Long-Run Audio)
      ========================================================================== */
-  function renderSearch(query = '', timeFilter = 'all', tagFilter = '') {
+  function matchHourBucket(hourVal, filterBucket) {
+    if (!filterBucket || filterBucket === 'all') return true;
+    const h = typeof hourVal === 'number' ? hourVal : 21;
+    if (filterBucket === 'morning') return h >= 6 && h <= 11;
+    if (filterBucket === 'afternoon') return h >= 12 && h <= 16;
+    if (filterBucket === 'evening') return h >= 17 && h <= 20;
+    if (filterBucket === 'night') return h >= 21 || h <= 5;
+    return true;
+  }
+
+  function renderSearch(query = undefined, timeFilter = undefined, tagFilter = undefined) {
+    if (!DOM.searchResultsList) return;
     DOM.searchResultsList.innerHTML = '';
 
+    const qStr = (query !== undefined ? query : (DOM.searchInput ? DOM.searchInput.value : '')).trim();
+    const activeTimeBtn = document.querySelector('#timeFilters .filter-btn.active');
+    const tFilter = timeFilter !== undefined ? timeFilter : (activeTimeBtn ? activeTimeBtn.dataset.time : 'all');
+    const activeTagBtn = document.querySelector('.tag-filters .tag-filter-btn.active');
+    const tgFilter = tagFilter !== undefined ? tagFilter : (activeTagBtn ? activeTagBtn.dataset.tag : '');
+
+    const yearVal = DOM.searchFilterYear ? DOM.searchFilterYear.value : 'all';
+    const monthVal = DOM.searchFilterMonth ? DOM.searchFilterMonth.value : 'all';
+    const dayVal = DOM.searchFilterDay && DOM.searchFilterDay.value ? parseInt(DOM.searchFilterDay.value, 10) : null;
+    const hourVal = DOM.searchFilterHour ? DOM.searchFilterHour.value : 'all';
+
+    if (DOM.searchStatusNote) {
+      if ((yearVal !== 'all' || monthVal !== 'all' || dayVal || hourVal !== 'all') && !qStr && !tgFilter) {
+        DOM.searchStatusNote.textContent = 'Scanning 2–3 year diary archive by Date/Month/Year/Hour... Tip: Add a keyword for instant recall!';
+      } else if (qStr || tgFilter) {
+        DOM.searchStatusNote.textContent = `⚡ Instant keyword + date search active across your local diary archive.`;
+      } else {
+        DOM.searchStatusNote.textContent = `Showing entries across 2024–2026 (${state.entries.length} kept days). Voice clips kept 30 days by default unless pinned for the long run.`;
+      }
+    }
+
     const results = state.entries.filter(entry => {
-      // Time filter
-      if (timeFilter === '2026' && entry.year !== 2026) return false;
-      if (timeFilter === '2025' && entry.year !== 2025) return false;
-      if (timeFilter === 'month' && (entry.year !== 2026 || entry.month !== 10)) return false;
+      if (yearVal !== 'all' && String(entry.year) !== String(yearVal)) return false;
+      if (monthVal !== 'all' && String(entry.month) !== String(monthVal)) return false;
+      if (dayVal && entry.day !== dayVal) return false;
+      if (!matchHourBucket(entry.hour, hourVal)) return false;
 
-      // Tag filter
-      if (tagFilter && !entry.tags.some(t => t.includes(tagFilter))) return false;
+      if (tFilter === 'audio-cache' && (!entry.audioDuration || entry.audioDuration === '00:00' || entry.isAudioPinned)) return false;
+      if (tFilter === 'audio-longrun' && !entry.isAudioPinned) return false;
+      if (tFilter === 'milestone' && !entry.isMilestone) return false;
 
-      // Query search
-      if (query.trim()) {
-        const q = query.toLowerCase();
-        const matchesTag = entry.tags.some(t => t.toLowerCase().includes(q));
-        const matchesTranscript = entry.pages.some(p => (p.transcript || '').toLowerCase().includes(q));
-        const matchesDate = entry.dateStr.toLowerCase().includes(q);
+      if (tgFilter && !(entry.tags || []).some(t => t.toLowerCase().includes(tgFilter.toLowerCase()))) return false;
+
+      if (qStr) {
+        const q = qStr.toLowerCase();
+        const matchesTag = (entry.tags || []).some(t => t.toLowerCase().includes(q));
+        const matchesTranscript = (entry.pages || []).some(p => (p.transcript || '').toLowerCase().includes(q));
+        const matchesDate = (entry.dateStr || '').toLowerCase().includes(q);
         return matchesTag || matchesTranscript || matchesDate;
       }
 
@@ -1182,7 +1397,7 @@
     });
 
     if (results.length === 0) {
-      DOM.searchResultsList.innerHTML = `<p style="text-align: center; font-size: 12px; opacity: 0.5; padding: 20px;">No matching memories found.</p>`;
+      DOM.searchResultsList.innerHTML = `<p style="text-align: center; font-size: 12px; opacity: 0.6; padding: 20px;">No matching diaries found for this date/hour/keyword combination.</p>`;
       return;
     }
 
@@ -1190,19 +1405,42 @@
       const card = document.createElement('div');
       card.className = 'scrapbook-feed-card';
       const page1 = entry.pages[0] || {};
+      const hasAudio = entry.audioDuration && entry.audioDuration !== '00:00';
+      const audioStatus = entry.isAudioPinned
+        ? '📌 Saved Long-Run'
+        : '⏱️ 1-Month Cache (Tap to Keep)';
+
       card.innerHTML = `
         <div class="card-header-meta">
-          <span class="card-date-badge">${entry.dateStr}</span>
-          <span class="card-pages-pill">${entry.pages.length} Pages</span>
+          <span class="card-date-badge">${entry.dateStr}${entry.timeStr ? ' • ' + entry.timeStr : ''}</span>
+          <span class="card-pages-pill">${entry.pages.length} ${entry.pages.length === 1 ? 'Page' : 'Pages'}</span>
         </div>
-        <p class="card-cursive-excerpt">${escapeHtml(page1.transcript || 'Reflections...')}</p>
+        <p class="card-cursive-excerpt">${escapeHtml(page1.transcript || 'Spoken diary reflection...')}</p>
         <div class="card-tags">
-          ${entry.tags.map(t => `<span class="card-tag">${t}</span>`).join('')}
+          ${(entry.tags || []).map(t => `<span class="card-tag">${t}</span>`).join('')}
         </div>
+        ${hasAudio ? `
+          <div class="search-card-audio-bar">
+            <span style="font-size:10px; opacity:0.75;">🎙️ Voice (${entry.audioDuration})</span>
+            <button type="button" class="btn-keep-audio-longrun ${entry.isAudioPinned ? 'kept' : ''}">${audioStatus}</button>
+          </div>
+        ` : ''}
       `;
+
+      const keepBtn = card.querySelector('.btn-keep-audio-longrun');
+      if (keepBtn) {
+        keepBtn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          entry.isAudioPinned = !entry.isAudioPinned;
+          saveEntries();
+          renderSearch();
+          showToast(entry.isAudioPinned ? 'Voice recording saved for the long run 📌' : 'Reverted to 1-month default cache');
+        });
+      }
 
       card.addEventListener('click', () => {
         state.activeEntryId = entry.id;
+        state.selectedCalDate = entry.dateIso;
         loadEntryIntoCanvas(entry.id);
         navigateTo('screenCanvas');
       });
@@ -1344,13 +1582,33 @@
   }
 
   function updateSanctuaryHub() {
-    const today = new Date();
-    const formatted = today.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    const selectedIso = state.selectedCalDate || getLocalTodayIso();
+    const parts = selectedIso.split('-');
+    const selectedDateObj = new Date(parts[0], parts[1] - 1, parts[2]);
+    const formatted = selectedDateObj.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     if (DOM.hubDayName) DOM.hubDayName.textContent = formatted;
+
+    if (DOM.inputActiveJournalDate && DOM.inputActiveJournalDate.value !== selectedIso) {
+      DOM.inputActiveJournalDate.value = selectedIso;
+    }
+
+    const existingForDate = state.entries.find(e => e.dateIso === selectedIso);
+    const isToday = selectedIso === getLocalTodayIso();
+    if (DOM.sanctuaryDateStatus) {
+      if (existingForDate) {
+        DOM.sanctuaryDateStatus.textContent = isToday ? 'Today • Saved 📖' : 'Entry Found 📖';
+      } else {
+        DOM.sanctuaryDateStatus.textContent = isToday ? 'Today • Ready' : 'Backfill Ready ✨';
+      }
+    }
 
     const userName = state.config.userName || 'Laya';
     if (DOM.hubGreeting) {
       DOM.hubGreeting.textContent = `Hello ${userName} ✨`;
+    }
+
+    if (DOM.hubThemeBadge) {
+      DOM.hubThemeBadge.textContent = state.config.theme === 'theme-vibrant' ? 'VIBRANT' : 'SIMPLE';
     }
 
     const langNames = {
@@ -1359,11 +1617,18 @@
       'en-IN': 'English (India)',
       'hi-IN': 'हिंदी (Hindi)',
       'ta-IN': 'தமிழ் (Tamil)',
-      'te-IN': 'తెలుగు (Telugu)'
+      'te-IN': 'తెలుగు (Telugu)',
+      'de-DE': 'Deutsch (German)'
     };
     const activeLang = state.config.speechLang || 'en-ml';
     if (DOM.hubLangCaption) {
-      DOM.hubLangCaption.textContent = `Live speech recognition transcribing in ${langNames[activeLang] || 'English'}`;
+      DOM.hubLangCaption.textContent = `Tap mic to open journal page & speak in ${langNames[activeLang] || 'English'}`;
+    }
+
+    // Update Manifestation notification reminder text
+    if (DOM.sanctuaryReminderText && state.manifestations && state.manifestations.length > 0) {
+      const m = state.manifestations[0];
+      DOM.sanctuaryReminderText.textContent = `Reminder: "${m.title}" (${m.targetDate}) — stay mindful today ✨`;
     }
 
     if (DOM.btnRecentGlance && state.entries.length > 0) {
@@ -1509,19 +1774,24 @@
      EVENT BINDINGS
      ========================================================================== */
   function bindEvents() {
-    // Front Diary Cover Page Turn Interaction (Tactile Burgundy Leather Book)
+    // Front Diary Cover Page Turn Interaction (Tactile Leather Book)
     function handleCoverOpen(action = 'start') {
       if (DOM.diaryCoverCard) {
         DOM.diaryCoverCard.classList.add('cover-opening');
         setTimeout(() => {
           DOM.diaryCoverCard.classList.remove('cover-opening');
           if (action === 'login') {
-            navigateTo('screenLock');
-          } else {
-            if (!state.config.onboarded) {
-              navigateTo('screenOnboarding');
+            if (state.config.onboarded) {
+              navigateTo('screenLock', { mode: 'unlock' });
             } else {
+              navigateTo('screenOnboarding', { editMode: false });
+            }
+          } else {
+            if (state.config.onboarded) {
+              updateSanctuaryHub();
               navigateTo('screenSanctuary');
+            } else {
+              navigateTo('screenOnboarding', { editMode: false });
             }
           }
         }, 550);
@@ -1548,7 +1818,13 @@
       });
     }
 
-    // Screen 0A: Profile Onboarding ("THIS JOURNAL BELONGS TO" - Sketch 2)
+    // Set 1 of 3 (or Profile Edit Mode): Personal Details ("THIS JOURNAL BELONGS TO")
+    if (DOM.btnBackFromProfile) {
+      DOM.btnBackFromProfile.addEventListener('click', () => {
+        navigateTo('screenSanctuary');
+      });
+    }
+
     if (DOM.btnNextFromProfile) {
       DOM.btnNextFromProfile.addEventListener('click', () => {
         if (DOM.inputProfileName && DOM.inputProfileName.value.trim()) {
@@ -1565,15 +1841,21 @@
         }
         saveConfig();
         updateSanctuaryHub();
-        navigateTo('screenThemeSelect');
-        showToast(`Profile saved. Welcome, ${state.config.userName}!`);
+
+        if (state.profileEditMode) {
+          navigateTo('screenSanctuary');
+          showToast(`Profile updated for ${state.config.userName} ✓`);
+        } else {
+          navigateTo('screenThemeSelect');
+          showToast(`Personal details saved! Choose your journal theme.`);
+        }
       });
     }
 
     if (DOM.linkBelongsToLogin) {
       DOM.linkBelongsToLogin.addEventListener('click', (e) => {
         e.preventDefault();
-        navigateTo('screenLock');
+        navigateTo('screenLock', { mode: 'unlock' });
       });
     }
 
@@ -1583,6 +1865,8 @@
         if (file) {
           const reader = new FileReader();
           reader.onload = (event) => {
+            state.config.avatar = event.target.result;
+            saveConfig();
             if (DOM.profilePreviewImg) {
               DOM.profilePreviewImg.src = event.target.result;
               DOM.profilePreviewImg.style.display = 'block';
@@ -1590,78 +1874,104 @@
             if (DOM.avatarPlusChar) {
               DOM.avatarPlusChar.style.display = 'none';
             }
-            showToast('Profile image updated');
+            showToast('Profile image saved');
           };
           reader.readAsDataURL(file);
         }
       });
     }
 
-    // Screen 0B: Choose Your Aesthetic (Sketch 3)
+    // Set 2 of 3: Choose Journal Theme
     if (DOM.themeCardSimple) {
       DOM.themeCardSimple.addEventListener('click', () => {
         applyTheme('theme-simple');
-        showToast('Selected: 1. Simple (Minimalist Archive)');
+        updateSanctuaryHub();
+        showToast('Selected: 1. Simple Theme (Black, Beige, Brown, White)');
       });
     }
     if (DOM.themeCardVibrant) {
       DOM.themeCardVibrant.addEventListener('click', () => {
         applyTheme('theme-vibrant');
-        showToast('Selected: 2. Vibrant (Color-Block Pop Zine)');
+        updateSanctuaryHub();
+        showToast('Selected: 2. Vibrant Pastel VIBGYOR Theme');
       });
     }
     if (DOM.btnNextFromTheme) {
       DOM.btnNextFromTheme.addEventListener('click', () => {
-        state.config.onboarded = true;
-        saveConfig();
-        navigateTo('screenLock');
-        showToast('Aesthetic locked! Enter 4-digit PIN (default: 2428)');
+        navigateTo('screenLock', { mode: 'create' });
+        showToast('Set your 4-digit passcode to enter your diary!');
       });
     }
 
-    // Sanctuary Hub Date Ribbon (Sketch 6)
+    // Sanctuary Hub Top Utility Controls
+    if (DOM.btnOpenArchiveFromSanctuary) {
+      DOM.btnOpenArchiveFromSanctuary.addEventListener('click', () => {
+        renderScrapbookFeed();
+        renderCalendar(state.calYear, state.calMonth);
+        navigateTo('screenHome');
+      });
+    }
+
+    if (DOM.btnOpenManifestations) {
+      DOM.btnOpenManifestations.addEventListener('click', () => {
+        state.previousScreen = 'screenSanctuary';
+        navigateTo('screenVision');
+      });
+    }
+
+    if (DOM.sanctuaryReminderClick) {
+      DOM.sanctuaryReminderClick.addEventListener('click', () => {
+        state.previousScreen = 'screenSanctuary';
+        navigateTo('screenVision');
+      });
+    }
+
+    if (DOM.btnDismissReminder) {
+      DOM.btnDismissReminder.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (DOM.sanctuaryReminderBanner) DOM.sanctuaryReminderBanner.classList.add('hidden');
+      });
+    }
+
+    // Sanctuary Hub Date Ribbon
     if (DOM.dateRibbon) {
       DOM.dateRibbon.querySelectorAll('.date-chip').forEach(chip => {
         chip.addEventListener('click', () => {
           DOM.dateRibbon.querySelectorAll('.date-chip').forEach(c => c.classList.remove('active'));
           chip.classList.add('active');
           state.selectedCalDate = chip.dataset.date;
-          showToast(`Viewing date: ${chip.dataset.date}`);
+          updateSanctuaryHub();
+          showToast(`Selected date: ${chip.dataset.date}`);
         });
       });
     }
 
-    // Sanctuary 5-Button Bottom Dock (Sketches 5 & 6)
-    if (DOM.dockBtnHome) {
-      DOM.dockBtnHome.addEventListener('click', () => {
+    // Sanctuary 4-Option Bottom Navigation Dock (Home, Search, Profile, Tear Page)
+    if (DOM.dockSanctuaryHome) {
+      DOM.dockSanctuaryHome.addEventListener('click', () => {
+        updateSanctuaryHub();
         navigateTo('screenSanctuary');
       });
     }
-    if (DOM.dockBtnSearch) {
-      DOM.dockBtnSearch.addEventListener('click', () => {
+    if (DOM.dockSanctuarySearch) {
+      DOM.dockSanctuarySearch.addEventListener('click', () => {
+        state.previousScreen = 'screenSanctuary';
+        renderSearch();
         navigateTo('screenSearch');
         if (DOM.searchInput) DOM.searchInput.focus();
       });
     }
-    if (DOM.dockBtnStudio) {
-      DOM.dockBtnStudio.addEventListener('click', () => {
-        loadEntryIntoCanvas(state.activeEntryId);
-        navigateTo('screenCanvas');
+    if (DOM.dockSanctuaryProfile) {
+      DOM.dockSanctuaryProfile.addEventListener('click', () => {
+        navigateTo('screenOnboarding', { editMode: true });
       });
     }
-    if (DOM.dockBtnProfile) {
-      DOM.dockBtnProfile.addEventListener('click', () => {
-        navigateTo('screenOnboarding');
-      });
-    }
-    if (DOM.dockBtnKeepsakes) {
-      DOM.dockBtnKeepsakes.addEventListener('click', () => {
-        navigateTo('screenVision');
-      });
-    }
-    if (DOM.dockBtnTearPage) {
-      DOM.dockBtnTearPage.addEventListener('click', () => {
-        loadEntryIntoCanvas(state.activeEntryId);
+    if (DOM.dockSanctuaryTearPage) {
+      DOM.dockSanctuaryTearPage.addEventListener('click', () => {
+        const entry = state.entries.find(e => e.dateIso === state.selectedCalDate) || state.entries[0];
+        if (entry) {
+          loadEntryIntoCanvas(entry.id);
+        }
         openTearModal();
       });
     }
@@ -1672,11 +1982,8 @@
         const val = e.target.value;
         if (val) {
           state.selectedCalDate = val;
-          const d = new Date(val + 'T00:00:00');
-          const formatted = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-          if (DOM.canvasDateDisplay) DOM.canvasDateDisplay.textContent = formatted;
-          if (DOM.sheetDateDisplay) DOM.sheetDateDisplay.textContent = formatted;
-          showToast(`Selected date: ${formatted}. Ready to record or backfill!`);
+          updateSanctuaryHub();
+          showToast(`Active date: ${val}`);
         }
       });
     }
@@ -1684,9 +1991,11 @@
     if (DOM.btnPrevDay) {
       DOM.btnPrevDay.addEventListener('click', () => {
         const dateInput = DOM.inputActiveJournalDate;
-        let curr = new Date((dateInput && dateInput.value) ? dateInput.value + 'T00:00:00' : '2026-10-14T00:00:00');
+        const base = (dateInput && dateInput.value) ? dateInput.value : getLocalTodayIso();
+        const parts = base.split('-');
+        const curr = new Date(parts[0], parts[1] - 1, parts[2]);
         curr.setDate(curr.getDate() - 1);
-        const iso = curr.toISOString().split('T')[0];
+        const iso = `${curr.getFullYear()}-${String(curr.getMonth() + 1).padStart(2, '0')}-${String(curr.getDate()).padStart(2, '0')}`;
         if (dateInput) {
           dateInput.value = iso;
           dateInput.dispatchEvent(new Event('change'));
@@ -1697,9 +2006,11 @@
     if (DOM.btnNextDay) {
       DOM.btnNextDay.addEventListener('click', () => {
         const dateInput = DOM.inputActiveJournalDate;
-        let curr = new Date((dateInput && dateInput.value) ? dateInput.value + 'T00:00:00' : '2026-10-14T00:00:00');
+        const base = (dateInput && dateInput.value) ? dateInput.value : getLocalTodayIso();
+        const parts = base.split('-');
+        const curr = new Date(parts[0], parts[1] - 1, parts[2]);
         curr.setDate(curr.getDate() + 1);
-        const iso = curr.toISOString().split('T')[0];
+        const iso = `${curr.getFullYear()}-${String(curr.getMonth() + 1).padStart(2, '0')}-${String(curr.getDate()).padStart(2, '0')}`;
         if (dateInput) {
           dateInput.value = iso;
           dateInput.dispatchEvent(new Event('change'));
@@ -1709,7 +2020,7 @@
 
     if (DOM.btnToday) {
       DOM.btnToday.addEventListener('click', () => {
-        const todayIso = new Date().toISOString().split('T')[0];
+        const todayIso = getLocalTodayIso();
         if (DOM.inputActiveJournalDate) {
           DOM.inputActiveJournalDate.value = todayIso;
           DOM.inputActiveJournalDate.dispatchEvent(new Event('change'));
@@ -1718,19 +2029,10 @@
       });
     }
 
-    // Sanctuary Topbar Search
-    if (DOM.btnSanctuarySearch) {
-      DOM.btnSanctuarySearch.addEventListener('click', () => {
-        navigateTo('screenSearch');
-        if (DOM.searchInput) DOM.searchInput.focus();
-      });
-    }
-
-    // Sanctuary Hub (Huge Voice Recorder Gate)
+    // Sanctuary Hub (Huge Voice Recorder Gate -> Opens Journal Page for Selected Date)
     if (DOM.btnHugeMic) {
       DOM.btnHugeMic.addEventListener('click', async () => {
-        loadEntryIntoCanvas(state.activeEntryId);
-        navigateTo('screenCanvas');
+        openCanvasForDate(state.selectedCalDate);
         try {
           if (!state.isRecording) {
             await toggleSpeechRecognition();
@@ -1743,19 +2045,10 @@
 
     if (DOM.btnQuietWrite) {
       DOM.btnQuietWrite.addEventListener('click', () => {
-        loadEntryIntoCanvas(state.activeEntryId);
-        navigateTo('screenCanvas');
+        openCanvasForDate(state.selectedCalDate);
         setTimeout(() => {
-          DOM.transcriptEditor.focus();
-        }, 300);
-      });
-    }
-
-    if (DOM.btnOpenArchiveFromSanctuary) {
-      DOM.btnOpenArchiveFromSanctuary.addEventListener('click', () => {
-        renderScrapbookFeed();
-        renderCalendar(state.calYear, state.calMonth);
-        navigateTo('screenHome');
+          if (DOM.transcriptEditor) DOM.transcriptEditor.focus();
+        }, 250);
       });
     }
 
@@ -1766,52 +2059,88 @@
       });
     }
 
+    if (DOM.btnCanvasSettings) {
+      DOM.btnCanvasSettings.addEventListener('click', () => {
+        state.previousScreen = 'screenCanvas';
+        navigateTo('screenSettings');
+      });
+    }
+
     if (DOM.btnRecentGlance) {
       DOM.btnRecentGlance.addEventListener('click', () => {
-        loadEntryIntoCanvas(state.activeEntryId);
+        if (state.entries.length > 0) {
+          loadEntryIntoCanvas(state.entries[0].id);
+        }
         navigateTo('screenCanvas');
       });
     }
 
-    // Canvas Keywords Bar (User Sketch 7)
+    if (DOM.btnStopRecBanner) {
+      DOM.btnStopRecBanner.addEventListener('click', () => {
+        if (state.isRecording) {
+          stopRecording();
+        }
+      });
+    }
+
+    // Canvas Keywords Bar
     if (DOM.keywordsInput) {
       DOM.keywordsInput.addEventListener('change', (e) => {
         const entry = state.entries.find(entryItem => entryItem.id === state.activeEntryId);
         if (entry) {
-          const tags = e.target.value.split(/\s+/).filter(t => t.startsWith('#'));
+          const tags = e.target.value
+            .split(/[\s,]+/)
+            .filter(Boolean)
+            .map(t => t.startsWith('#') ? t : '#' + t);
           if (tags.length > 0) {
             entry.tags = tags;
             renderTags(entry.tags);
             saveEntries();
-            showToast('Keywords updated on canvas');
+            showToast('Keywords indexed for date search');
           }
         }
       });
     }
 
-    // Audio Margin Pill Swipe-to-Save (User Sketch 6 & 7)
+    // Audio Margin Pill Swipe-to-Save Slider ("Another Day Kept")
     if (DOM.audioSwipeSaveTrack) {
+      let dragStartX = 0;
+      let isDraggingSwipe = false;
+
       DOM.audioSwipeSaveTrack.addEventListener('click', () => {
-        DOM.audioSwipeSaveTrack.classList.add('swiped');
-        saveActivePageToState();
-        showToast('Remembered / Another day kept ✨');
-        setTimeout(() => {
-          DOM.audioSwipeSaveTrack.classList.remove('swiped');
-        }, 1600);
+        commitAnotherDayKept();
       });
+
+      DOM.audioSwipeSaveTrack.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) {
+          dragStartX = e.touches[0].clientX;
+          isDraggingSwipe = true;
+        }
+      }, { passive: true });
+
+      DOM.audioSwipeSaveTrack.addEventListener('touchend', (e) => {
+        if (!isDraggingSwipe) return;
+        isDraggingSwipe = false;
+        const diff = e.changedTouches[0].clientX - dragStartX;
+        if (diff > 20) {
+          commitAnotherDayKept();
+        }
+      }, { passive: true });
     }
 
     // Settings Theme Toggle Cards
     if (DOM.btnSetThemeSimple) {
       DOM.btnSetThemeSimple.addEventListener('click', () => {
         applyTheme('theme-simple');
-        showToast('Switched to Simple (Minimalist Archive)');
+        updateSanctuaryHub();
+        showToast('Switched to Simple Theme (Black, Beige, Brown, White)');
       });
     }
     if (DOM.btnSetThemeVibrant) {
       DOM.btnSetThemeVibrant.addEventListener('click', () => {
         applyTheme('theme-vibrant');
-        showToast('Switched to Vibrant (Color-Block Pop Zine)');
+        updateSanctuaryHub();
+        showToast('Switched to Vibrant Pastel VIBGYOR Theme ✨');
       });
     }
 
@@ -1851,9 +2180,16 @@
       });
     });
 
+    if (DOM.btnPinBackspace) {
+      DOM.btnPinBackspace.addEventListener('click', () => {
+        state.pinInput = state.pinInput.slice(0, -1);
+        updatePinDisplay();
+      });
+    }
+
     // Hint & Biometric
     DOM.btnPinHint.addEventListener('click', () => {
-      DOM.pinFeedback.textContent = `Hint: ${state.config.passcodeHint}`;
+      DOM.pinFeedback.textContent = `Hint: ${state.config.passcodeHint} (PIN: ${state.config.passcode})`;
     });
 
     DOM.btnBiometric.addEventListener('click', () => {
@@ -1913,32 +2249,44 @@
       renderCalendar(state.calYear, state.calMonth);
     });
 
+    if (DOM.btnBackFromArchive) {
+      DOM.btnBackFromArchive.addEventListener('click', () => {
+        updateSanctuaryHub();
+        navigateTo('screenSanctuary');
+      });
+    }
+
     DOM.btnOpenSelectedDay.addEventListener('click', () => {
-      loadEntryIntoCanvas(state.activeEntryId);
-      navigateTo('screenCanvas');
+      openCanvasForDate(state.selectedCalDate);
     });
 
-    // Dock Navigation
-    DOM.dockBtnHome.addEventListener('click', () => {
-      navigateTo('screenHome');
-    });
+    // Archive Dock Navigation
+    if (DOM.dockArchiveHome) {
+      DOM.dockArchiveHome.addEventListener('click', () => {
+        updateSanctuaryHub();
+        navigateTo('screenSanctuary');
+      });
+    }
 
-    DOM.dockBtnRecord.addEventListener('click', async () => {
-      // Create or open today's entry
-      loadEntryIntoCanvas(state.activeEntryId);
-      navigateTo('screenCanvas');
-      try {
-        if (!state.isRecording) {
-          await toggleSpeechRecognition();
+    if (DOM.dockArchiveRecord) {
+      DOM.dockArchiveRecord.addEventListener('click', async () => {
+        openCanvasForDate(getLocalTodayIso());
+        try {
+          if (!state.isRecording) {
+            await toggleSpeechRecognition();
+          }
+        } catch (e) {
+          console.warn('Auto-start mic:', e);
         }
-      } catch (e) {
-        console.warn('Auto-start mic:', e);
-      }
-    });
+      });
+    }
 
-    DOM.dockBtnVision.addEventListener('click', () => {
-      navigateTo('screenVision');
-    });
+    if (DOM.dockArchiveVision) {
+      DOM.dockArchiveVision.addEventListener('click', () => {
+        state.previousScreen = 'screenHome';
+        navigateTo('screenVision');
+      });
+    }
 
     // Canvas Topbar Actions
     DOM.btnBackToHome.addEventListener('click', () => {
@@ -2164,43 +2512,65 @@
     });
 
     // Search Events
-    DOM.btnOpenSearch.addEventListener('click', () => {
-      navigateTo('screenSearch');
-      DOM.searchInput.focus();
-    });
+    if (DOM.btnOpenSearch) {
+      DOM.btnOpenSearch.addEventListener('click', () => {
+        state.previousScreen = state.currentScreen || 'screenSanctuary';
+        renderSearch();
+        navigateTo('screenSearch');
+        if (DOM.searchInput) DOM.searchInput.focus();
+      });
+    }
 
-    DOM.btnCloseSearch.addEventListener('click', () => {
-      navigateTo('screenHome');
-    });
+    if (DOM.btnCloseSearch) {
+      DOM.btnCloseSearch.addEventListener('click', () => {
+        navigateTo(state.previousScreen === 'screenHome' ? 'screenHome' : 'screenSanctuary');
+      });
+    }
 
-    DOM.searchInput.addEventListener('input', (e) => {
-      renderSearch(e.target.value);
-    });
+    if (DOM.searchInput) {
+      DOM.searchInput.addEventListener('input', () => renderSearch());
+    }
 
-    DOM.btnClearSearch.addEventListener('click', () => {
-      DOM.searchInput.value = '';
-      renderSearch('');
-    });
+    if (DOM.searchFilterYear) DOM.searchFilterYear.addEventListener('change', () => renderSearch());
+    if (DOM.searchFilterMonth) DOM.searchFilterMonth.addEventListener('change', () => renderSearch());
+    if (DOM.searchFilterDay) DOM.searchFilterDay.addEventListener('input', () => renderSearch());
+    if (DOM.searchFilterHour) DOM.searchFilterHour.addEventListener('change', () => renderSearch());
+
+    if (DOM.btnClearSearch) {
+      DOM.btnClearSearch.addEventListener('click', () => {
+        if (DOM.searchInput) DOM.searchInput.value = '';
+        if (DOM.searchFilterYear) DOM.searchFilterYear.value = 'all';
+        if (DOM.searchFilterMonth) DOM.searchFilterMonth.value = 'all';
+        if (DOM.searchFilterDay) DOM.searchFilterDay.value = '';
+        if (DOM.searchFilterHour) DOM.searchFilterHour.value = 'all';
+        renderSearch();
+      });
+    }
 
     DOM.filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         DOM.filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        renderSearch(DOM.searchInput.value, btn.dataset.time);
+        renderSearch(undefined, btn.dataset.time);
       });
     });
 
     DOM.tagFilterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
+        const wasActive = btn.classList.contains('active');
         DOM.tagFilterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        renderSearch(DOM.searchInput.value, 'all', btn.dataset.tag);
+        if (!wasActive) {
+          btn.classList.add('active');
+          renderSearch(undefined, undefined, btn.dataset.tag);
+        } else {
+          renderSearch(undefined, undefined, '');
+        }
       });
     });
 
     // Vision Atelier Events
     DOM.btnCloseVision.addEventListener('click', () => {
-      navigateTo('screenHome');
+      navigateTo(state.previousScreen === 'screenHome' ? 'screenHome' : 'screenSanctuary');
     });
 
     DOM.btnCycleWhisper.addEventListener('click', () => {
